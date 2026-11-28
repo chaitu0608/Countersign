@@ -1,0 +1,152 @@
+[
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "052026",
+  "filing_date": "2026-06-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.95,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "062026",
+  "filing_date": "2026-07-19",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.92,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "072026",
+  "filing_date": "2026-08-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.94,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "082026",
+  "filing_date": "2026-09-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.95,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "092026",
+  "filing_date": "2026-11-13",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.93,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "ret_period": "102026",
+  "filing_date": "2026-11-18",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2581355.93,
+    "iamt": 0.0,
+    "camt": 232322.04,
+    "samt": 232322.04,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 163995.25,
+     "samt": 163995.25,
+     "csamt": 0.0
+    }
+   ]
+  }
+ }
+]

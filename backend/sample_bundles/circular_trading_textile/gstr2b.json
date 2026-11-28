@@ -1,0 +1,1328 @@
+[
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "052026",
+   "gendt": "14-06-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/29313",
+        "dt": "15-05-2026",
+        "val": 155300.8,
+        "txval": 131610.85,
+        "igst": 0.0,
+        "cgst": 11844.98,
+        "sgst": 11844.98,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/65489",
+        "dt": "26-05-2026",
+        "val": 346027.69,
+        "txval": 293243.8,
+        "igst": 0.0,
+        "cgst": 26391.94,
+        "sgst": 26391.94,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36BBZCS9886G1Z2",
+      "trdnm": "Om Logistics",
+      "inv": [
+       {
+        "inum": "S/00097",
+        "dt": "08-05-2026",
+        "val": 222676.73,
+        "txval": 188709.09,
+        "igst": 0.0,
+        "cgst": 16983.82,
+        "sgst": 16983.82,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19HLBCY8822Z1ZC",
+      "trdnm": "Bharat Traders",
+      "inv": [
+       {
+        "inum": "S/93283",
+        "dt": "08-05-2026",
+        "val": 209652.81,
+        "txval": 177671.87,
+        "igst": 0.0,
+        "cgst": 15990.47,
+        "sgst": 15990.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/04693",
+        "dt": "11-05-2026",
+        "val": 88428.53,
+        "txval": 74939.43,
+        "igst": 0.0,
+        "cgst": 6744.55,
+        "sgst": 6744.55,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/27625",
+        "dt": "16-05-2026",
+        "val": 106256.73,
+        "txval": 90048.08,
+        "igst": 0.0,
+        "cgst": 8104.32,
+        "sgst": 8104.32,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/38788",
+        "dt": "25-05-2026",
+        "val": 490493.19,
+        "txval": 415672.2,
+        "igst": 0.0,
+        "cgst": 37410.5,
+        "sgst": 37410.5,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29LLVCP1488E1Z0",
+      "trdnm": "Laxmi Textiles",
+      "inv": [
+       {
+        "inum": "S/58261",
+        "dt": "16-05-2026",
+        "val": 164799.61,
+        "txval": 139660.69,
+        "igst": 0.0,
+        "cgst": 12569.46,
+        "sgst": 12569.46,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/96383",
+        "dt": "19-05-2026",
+        "val": 299542.32,
+        "txval": 253849.42,
+        "igst": 0.0,
+        "cgst": 22846.45,
+        "sgst": 22846.45,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/66053",
+        "dt": "07-05-2026",
+        "val": 73806.05,
+        "txval": 62547.5,
+        "igst": 0.0,
+        "cgst": 5629.27,
+        "sgst": 5629.27,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/16240",
+        "dt": "11-05-2026",
+        "val": 253972.3,
+        "txval": 215230.76,
+        "igst": 0.0,
+        "cgst": 19370.77,
+        "sgst": 19370.77,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27EUSCJ7079N1ZG",
+      "trdnm": "Ganesh Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/50185",
+        "dt": "24-05-2026",
+        "val": 215258.9,
+        "txval": 182422.8,
+        "igst": 0.0,
+        "cgst": 16418.05,
+        "sgst": 16418.05,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/41649",
+        "dt": "04-05-2026",
+        "val": 137847.54,
+        "txval": 116819.95,
+        "igst": 0.0,
+        "cgst": 10513.8,
+        "sgst": 10513.8,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/89705",
+        "dt": "01-05-2026",
+        "val": 697531.66,
+        "txval": 591128.53,
+        "igst": 0.0,
+        "cgst": 53201.57,
+        "sgst": 53201.57,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 264019.95,
+       "sgst": 264019.95,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "062026",
+   "gendt": "14-07-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "23RPCCW9697N1Z7",
+      "trdnm": "Orient Industries LLP",
+      "inv": [
+       {
+        "inum": "S/01708",
+        "dt": "13-06-2026",
+        "val": 237379.24,
+        "txval": 201168.85,
+        "igst": 0.0,
+        "cgst": 18105.19,
+        "sgst": 18105.19,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/85554",
+        "dt": "24-06-2026",
+        "val": 117247.22,
+        "txval": 99362.05,
+        "igst": 0.0,
+        "cgst": 8942.58,
+        "sgst": 8942.58,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/44782",
+        "dt": "23-06-2026",
+        "val": 142994.48,
+        "txval": 121181.76,
+        "igst": 0.0,
+        "cgst": 10906.36,
+        "sgst": 10906.36,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/43891",
+        "dt": "01-06-2026",
+        "val": 170398.41,
+        "txval": 144405.43,
+        "igst": 0.0,
+        "cgst": 12996.49,
+        "sgst": 12996.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/04730",
+        "dt": "17-06-2026",
+        "val": 163887.67,
+        "txval": 138887.86,
+        "igst": 0.0,
+        "cgst": 12499.91,
+        "sgst": 12499.91,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/78588",
+        "dt": "18-06-2026",
+        "val": 397338.36,
+        "txval": 336727.42,
+        "igst": 0.0,
+        "cgst": 30305.47,
+        "sgst": 30305.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36BBZCS9886G1Z2",
+      "trdnm": "Om Logistics",
+      "inv": [
+       {
+        "inum": "S/71002",
+        "dt": "13-06-2026",
+        "val": 160801.6,
+        "txval": 136272.54,
+        "igst": 0.0,
+        "cgst": 12264.53,
+        "sgst": 12264.53,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/73602",
+        "dt": "27-06-2026",
+        "val": 564347.14,
+        "txval": 478260.29,
+        "igst": 0.0,
+        "cgst": 43043.43,
+        "sgst": 43043.43,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19HLBCY8822Z1ZC",
+      "trdnm": "Bharat Traders",
+      "inv": [
+       {
+        "inum": "S/69920",
+        "dt": "14-06-2026",
+        "val": 185065.78,
+        "txval": 156835.41,
+        "igst": 0.0,
+        "cgst": 14115.18,
+        "sgst": 14115.18,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/41218",
+        "dt": "14-06-2026",
+        "val": 656614.79,
+        "txval": 556453.21,
+        "igst": 0.0,
+        "cgst": 50080.79,
+        "sgst": 50080.79,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/89909",
+        "dt": "25-06-2026",
+        "val": 231965.5,
+        "txval": 196580.93,
+        "igst": 0.0,
+        "cgst": 17692.28,
+        "sgst": 17692.28,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/83980",
+        "dt": "12-06-2026",
+        "val": 193422.58,
+        "txval": 163917.44,
+        "igst": 0.0,
+        "cgst": 14752.57,
+        "sgst": 14752.57,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/27088",
+        "dt": "10-06-2026",
+        "val": 218260.1,
+        "txval": 184966.19,
+        "igst": 0.0,
+        "cgst": 16646.96,
+        "sgst": 16646.96,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 262351.74,
+       "sgst": 262351.74,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "072026",
+   "gendt": "14-08-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "23RPCCW9697N1Z7",
+      "trdnm": "Orient Industries LLP",
+      "inv": [
+       {
+        "inum": "S/55977",
+        "dt": "24-07-2026",
+        "val": 204131.14,
+        "txval": 172992.49,
+        "igst": 0.0,
+        "cgst": 15569.33,
+        "sgst": 15569.33,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/07928",
+        "dt": "12-07-2026",
+        "val": 694429.74,
+        "txval": 588499.78,
+        "igst": 0.0,
+        "cgst": 52964.98,
+        "sgst": 52964.98,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27EUSCJ7079N1ZG",
+      "trdnm": "Ganesh Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/20586",
+        "dt": "29-07-2026",
+        "val": 236973.11,
+        "txval": 200824.67,
+        "igst": 0.0,
+        "cgst": 18074.22,
+        "sgst": 18074.22,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/97599",
+        "dt": "14-07-2026",
+        "val": 190012.67,
+        "txval": 161027.69,
+        "igst": 0.0,
+        "cgst": 14492.49,
+        "sgst": 14492.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/73010",
+        "dt": "13-07-2026",
+        "val": 896916.83,
+        "txval": 760099.01,
+        "igst": 0.0,
+        "cgst": 68408.91,
+        "sgst": 68408.91,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/22949",
+        "dt": "06-07-2026",
+        "val": 266084.7,
+        "txval": 225495.51,
+        "igst": 0.0,
+        "cgst": 20294.6,
+        "sgst": 20294.6,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/72181",
+        "dt": "29-07-2026",
+        "val": 114170.31,
+        "txval": 96754.5,
+        "igst": 0.0,
+        "cgst": 8707.91,
+        "sgst": 8707.91,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/84665",
+        "dt": "25-07-2026",
+        "val": 894216.11,
+        "txval": 757810.26,
+        "igst": 0.0,
+        "cgst": 68202.93,
+        "sgst": 68202.93,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/31171",
+        "dt": "20-07-2026",
+        "val": 366841.87,
+        "txval": 310882.94,
+        "igst": 0.0,
+        "cgst": 27979.47,
+        "sgst": 27979.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/30278",
+        "dt": "26-07-2026",
+        "val": 249786.19,
+        "txval": 211683.21,
+        "igst": 0.0,
+        "cgst": 19051.49,
+        "sgst": 19051.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/91260",
+        "dt": "28-07-2026",
+        "val": 631406.76,
+        "txval": 535090.47,
+        "igst": 0.0,
+        "cgst": 48158.14,
+        "sgst": 48158.14,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 361904.45,
+       "sgst": 361904.45,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "082026",
+   "gendt": "14-09-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "23RPCCW9697N1Z7",
+      "trdnm": "Orient Industries LLP",
+      "inv": [
+       {
+        "inum": "S/45736",
+        "dt": "22-08-2026",
+        "val": 266004.99,
+        "txval": 225427.96,
+        "igst": 0.0,
+        "cgst": 20288.51,
+        "sgst": 20288.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/51116",
+        "dt": "11-08-2026",
+        "val": 339812.03,
+        "txval": 287976.3,
+        "igst": 0.0,
+        "cgst": 25917.87,
+        "sgst": 25917.87,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/19404",
+        "dt": "14-08-2026",
+        "val": 420567.61,
+        "txval": 356413.23,
+        "igst": 0.0,
+        "cgst": 32077.19,
+        "sgst": 32077.19,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/30619",
+        "dt": "19-08-2026",
+        "val": 179495.26,
+        "txval": 152114.63,
+        "igst": 0.0,
+        "cgst": 13690.32,
+        "sgst": 13690.32,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/64314",
+        "dt": "24-08-2026",
+        "val": 899857.52,
+        "txval": 762591.12,
+        "igst": 0.0,
+        "cgst": 68633.2,
+        "sgst": 68633.2,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/24569",
+        "dt": "08-08-2026",
+        "val": 137298.23,
+        "txval": 116354.43,
+        "igst": 0.0,
+        "cgst": 10471.9,
+        "sgst": 10471.9,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/69999",
+        "dt": "31-08-2026",
+        "val": 304425.06,
+        "txval": 257987.34,
+        "igst": 0.0,
+        "cgst": 23218.86,
+        "sgst": 23218.86,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27EUSCJ7079N1ZG",
+      "trdnm": "Ganesh Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/93104",
+        "dt": "03-08-2026",
+        "val": 159892.08,
+        "txval": 135501.76,
+        "igst": 0.0,
+        "cgst": 12195.16,
+        "sgst": 12195.16,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/58885",
+        "dt": "02-08-2026",
+        "val": 796356.48,
+        "txval": 674878.37,
+        "igst": 0.0,
+        "cgst": 60739.06,
+        "sgst": 60739.06,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29LLVCP1488E1Z0",
+      "trdnm": "Laxmi Textiles",
+      "inv": [
+       {
+        "inum": "S/39056",
+        "dt": "03-08-2026",
+        "val": 604184.3,
+        "txval": 512020.59,
+        "igst": 0.0,
+        "cgst": 46081.86,
+        "sgst": 46081.86,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 313313.91,
+       "sgst": 313313.91,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "092026",
+   "gendt": "14-10-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "19HLBCY8822Z1ZC",
+      "trdnm": "Bharat Traders",
+      "inv": [
+       {
+        "inum": "S/26913",
+        "dt": "18-09-2026",
+        "val": 187310.3,
+        "txval": 158737.54,
+        "igst": 0.0,
+        "cgst": 14286.38,
+        "sgst": 14286.38,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/98223",
+        "dt": "24-09-2026",
+        "val": 180476.21,
+        "txval": 152945.94,
+        "igst": 0.0,
+        "cgst": 13765.14,
+        "sgst": 13765.14,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/20849",
+        "dt": "12-09-2026",
+        "val": 120558.0,
+        "txval": 102167.8,
+        "igst": 0.0,
+        "cgst": 9195.1,
+        "sgst": 9195.1,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/89927",
+        "dt": "23-09-2026",
+        "val": 369796.83,
+        "txval": 313387.15,
+        "igst": 0.0,
+        "cgst": 28204.85,
+        "sgst": 28204.85,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/67107",
+        "dt": "13-09-2026",
+        "val": 193166.73,
+        "txval": 163700.62,
+        "igst": 0.0,
+        "cgst": 14733.06,
+        "sgst": 14733.06,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23RPCCW9697N1Z7",
+      "trdnm": "Orient Industries LLP",
+      "inv": [
+       {
+        "inum": "S/23496",
+        "dt": "02-09-2026",
+        "val": 124425.57,
+        "txval": 105445.4,
+        "igst": 0.0,
+        "cgst": 9490.08,
+        "sgst": 9490.08,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/13813",
+        "dt": "21-09-2026",
+        "val": 188470.92,
+        "txval": 159721.12,
+        "igst": 0.0,
+        "cgst": 14374.9,
+        "sgst": 14374.9,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/12816",
+        "dt": "15-09-2026",
+        "val": 61980.56,
+        "txval": 52525.9,
+        "igst": 0.0,
+        "cgst": 4727.33,
+        "sgst": 4727.33,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/34863",
+        "dt": "03-09-2026",
+        "val": 138041.53,
+        "txval": 116984.35,
+        "igst": 0.0,
+        "cgst": 10528.59,
+        "sgst": 10528.59,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/08169",
+        "dt": "14-09-2026",
+        "val": 646927.2,
+        "txval": 548243.39,
+        "igst": 0.0,
+        "cgst": 49341.9,
+        "sgst": 49341.9,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/60800",
+        "dt": "17-09-2026",
+        "val": 138556.49,
+        "txval": 117420.75,
+        "igst": 0.0,
+        "cgst": 10567.87,
+        "sgst": 10567.87,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29LLVCP1488E1Z0",
+      "trdnm": "Laxmi Textiles",
+      "inv": [
+       {
+        "inum": "S/10728",
+        "dt": "15-09-2026",
+        "val": 99761.14,
+        "txval": 84543.34,
+        "igst": 0.0,
+        "cgst": 7608.9,
+        "sgst": 7608.9,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27EUSCJ7079N1ZG",
+      "trdnm": "Ganesh Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/23272",
+        "dt": "22-09-2026",
+        "val": 139558.51,
+        "txval": 118269.92,
+        "igst": 0.0,
+        "cgst": 10644.3,
+        "sgst": 10644.3,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/95468",
+        "dt": "04-09-2026",
+        "val": 148175.3,
+        "txval": 125572.29,
+        "igst": 0.0,
+        "cgst": 11301.5,
+        "sgst": 11301.5,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/92044",
+        "dt": "20-09-2026",
+        "val": 100685.48,
+        "txval": 85326.68,
+        "igst": 0.0,
+        "cgst": 7679.4,
+        "sgst": 7679.4,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/19043",
+        "dt": "21-09-2026",
+        "val": 198903.54,
+        "txval": 168562.32,
+        "igst": 0.0,
+        "cgst": 15170.61,
+        "sgst": 15170.61,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 231619.9,
+       "sgst": 231619.9,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "24WMWFE7183L1ZJ",
+   "rtnprd": "102026",
+   "gendt": "14-11-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27LRMCR6930X1ZC",
+      "trdnm": "Vinayak Impex Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/44655",
+        "dt": "11-10-2026",
+        "val": 178054.27,
+        "txval": 150893.45,
+        "igst": 0.0,
+        "cgst": 13580.41,
+        "sgst": 13580.41,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/30918",
+        "dt": "26-10-2026",
+        "val": 684700.66,
+        "txval": 580254.8,
+        "igst": 0.0,
+        "cgst": 52222.93,
+        "sgst": 52222.93,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36BBZCS9886G1Z2",
+      "trdnm": "Om Logistics",
+      "inv": [
+       {
+        "inum": "S/21787",
+        "dt": "16-10-2026",
+        "val": 266084.57,
+        "txval": 225495.4,
+        "igst": 0.0,
+        "cgst": 20294.58,
+        "sgst": 20294.58,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/99287",
+        "dt": "04-10-2026",
+        "val": 226804.04,
+        "txval": 192206.81,
+        "igst": 0.0,
+        "cgst": 17298.62,
+        "sgst": 17298.62,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27SBJCU5671J1Z2",
+      "trdnm": "Supreme Castings",
+      "inv": [
+       {
+        "inum": "S/57690",
+        "dt": "30-10-2026",
+        "val": 167774.11,
+        "txval": 142181.45,
+        "igst": 0.0,
+        "cgst": 12796.33,
+        "sgst": 12796.33,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/46173",
+        "dt": "15-10-2026",
+        "val": 169802.29,
+        "txval": 143900.25,
+        "igst": 0.0,
+        "cgst": 12951.02,
+        "sgst": 12951.02,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19HLBCY8822Z1ZC",
+      "trdnm": "Bharat Traders",
+      "inv": [
+       {
+        "inum": "S/25730",
+        "dt": "31-10-2026",
+        "val": 98072.96,
+        "txval": 83112.68,
+        "igst": 0.0,
+        "cgst": 7480.14,
+        "sgst": 7480.14,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UDYCB5859U1ZA",
+      "trdnm": "Orient Hardware & Co",
+      "inv": [
+       {
+        "inum": "S/63387",
+        "dt": "20-10-2026",
+        "val": 195680.54,
+        "txval": 165830.97,
+        "igst": 0.0,
+        "cgst": 14924.78,
+        "sgst": 14924.78,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29LLVCP1488E1Z0",
+      "trdnm": "Laxmi Textiles",
+      "inv": [
+       {
+        "inum": "S/91683",
+        "dt": "25-10-2026",
+        "val": 135047.29,
+        "txval": 114446.86,
+        "igst": 0.0,
+        "cgst": 10300.22,
+        "sgst": 10300.22,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/29214",
+        "dt": "11-10-2026",
+        "val": 695476.19,
+        "txval": 589386.6,
+        "igst": 0.0,
+        "cgst": 53044.79,
+        "sgst": 53044.79,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/34931",
+        "dt": "10-10-2026",
+        "val": 199039.53,
+        "txval": 168677.57,
+        "igst": 0.0,
+        "cgst": 15180.98,
+        "sgst": 15180.98,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27TMZCX7620G1ZB",
+      "trdnm": "Galaxy Traders Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/63226",
+        "dt": "07-10-2026",
+        "val": 190679.92,
+        "txval": 161593.15,
+        "igst": 0.0,
+        "cgst": 14543.39,
+        "sgst": 14543.39,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27EUSCJ7079N1ZG",
+      "trdnm": "Ganesh Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/54213",
+        "dt": "13-10-2026",
+        "val": 316023.26,
+        "txval": 267816.33,
+        "igst": 0.0,
+        "cgst": 24103.47,
+        "sgst": 24103.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 268721.66,
+       "sgst": 268721.66,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+]

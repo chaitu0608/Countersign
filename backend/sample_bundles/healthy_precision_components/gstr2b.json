@@ -1,0 +1,956 @@
+[
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "052026",
+   "gendt": "14-06-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "08MWPCF4000R1ZJ",
+      "trdnm": "Krishna Electricals",
+      "inv": [
+       {
+        "inum": "S/44161",
+        "dt": "31-05-2026",
+        "val": 123526.03,
+        "txval": 104683.08,
+        "igst": 0.0,
+        "cgst": 9421.48,
+        "sgst": 9421.48,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/46182",
+        "dt": "22-05-2026",
+        "val": 252704.81,
+        "txval": 214156.62,
+        "igst": 0.0,
+        "cgst": 19274.1,
+        "sgst": 19274.1,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36JXECN1816W1Z5",
+      "trdnm": "Navkar Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/86634",
+        "dt": "24-05-2026",
+        "val": 245237.58,
+        "txval": 207828.46,
+        "igst": 0.0,
+        "cgst": 18704.56,
+        "sgst": 18704.56,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/61116",
+        "dt": "25-05-2026",
+        "val": 74778.61,
+        "txval": 63371.7,
+        "igst": 0.0,
+        "cgst": 5703.45,
+        "sgst": 5703.45,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/59797",
+        "dt": "24-05-2026",
+        "val": 201143.8,
+        "txval": 170460.85,
+        "igst": 0.0,
+        "cgst": 15341.48,
+        "sgst": 15341.48,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27BTCCH4189M1ZE",
+      "trdnm": "Parshva Enterprises & Co",
+      "inv": [
+       {
+        "inum": "S/61629",
+        "dt": "28-05-2026",
+        "val": 86551.31,
+        "txval": 73348.57,
+        "igst": 0.0,
+        "cgst": 6601.37,
+        "sgst": 6601.37,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "03DMCCZ1193M1Z8",
+      "trdnm": "National Enterprises Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/79183",
+        "dt": "15-05-2026",
+        "val": 152265.41,
+        "txval": 129038.48,
+        "igst": 0.0,
+        "cgst": 11613.47,
+        "sgst": 11613.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/96366",
+        "dt": "31-05-2026",
+        "val": 255427.92,
+        "txval": 216464.34,
+        "igst": 0.0,
+        "cgst": 19481.79,
+        "sgst": 19481.79,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/58350",
+        "dt": "09-05-2026",
+        "val": 220364.52,
+        "txval": 186749.59,
+        "igst": 0.0,
+        "cgst": 16807.47,
+        "sgst": 16807.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.15,
+       "sgst": 122949.15,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "062026",
+   "gendt": "14-07-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/47123",
+        "dt": "17-06-2026",
+        "val": 154120.48,
+        "txval": 130610.58,
+        "igst": 0.0,
+        "cgst": 11754.95,
+        "sgst": 11754.95,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/64935",
+        "dt": "16-06-2026",
+        "val": 378374.79,
+        "txval": 320656.6,
+        "igst": 0.0,
+        "cgst": 28859.1,
+        "sgst": 28859.1,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "03DMCCZ1193M1Z8",
+      "trdnm": "National Enterprises Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/82439",
+        "dt": "25-06-2026",
+        "val": 102476.11,
+        "txval": 86844.16,
+        "igst": 0.0,
+        "cgst": 7815.98,
+        "sgst": 7815.98,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08MWPCF4000R1ZJ",
+      "trdnm": "Krishna Electricals",
+      "inv": [
+       {
+        "inum": "S/19909",
+        "dt": "02-06-2026",
+        "val": 136473.42,
+        "txval": 115655.44,
+        "igst": 0.0,
+        "cgst": 10408.99,
+        "sgst": 10408.99,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/58729",
+        "dt": "19-06-2026",
+        "val": 128467.33,
+        "txval": 108870.62,
+        "igst": 0.0,
+        "cgst": 9798.35,
+        "sgst": 9798.35,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/75058",
+        "dt": "23-06-2026",
+        "val": 335698.0,
+        "txval": 284489.83,
+        "igst": 0.0,
+        "cgst": 25604.08,
+        "sgst": 25604.08,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27BTCCH4189M1ZE",
+      "trdnm": "Parshva Enterprises & Co",
+      "inv": [
+       {
+        "inum": "S/84621",
+        "dt": "10-06-2026",
+        "val": 221339.9,
+        "txval": 187576.19,
+        "igst": 0.0,
+        "cgst": 16881.85,
+        "sgst": 16881.85,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36JXECN1816W1Z5",
+      "trdnm": "Navkar Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/11877",
+        "dt": "24-06-2026",
+        "val": 155049.96,
+        "txval": 131398.27,
+        "igst": 0.0,
+        "cgst": 11825.84,
+        "sgst": 11825.84,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.15,
+       "sgst": 122949.15,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "072026",
+   "gendt": "14-08-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/04031",
+        "dt": "13-07-2026",
+        "val": 176626.51,
+        "txval": 149683.48,
+        "igst": 0.0,
+        "cgst": 13471.51,
+        "sgst": 13471.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/11898",
+        "dt": "03-07-2026",
+        "val": 271105.05,
+        "txval": 229750.04,
+        "igst": 0.0,
+        "cgst": 20677.51,
+        "sgst": 20677.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27BTCCH4189M1ZE",
+      "trdnm": "Parshva Enterprises & Co",
+      "inv": [
+       {
+        "inum": "S/32661",
+        "dt": "11-07-2026",
+        "val": 571675.89,
+        "txval": 484471.09,
+        "igst": 0.0,
+        "cgst": 43602.4,
+        "sgst": 43602.4,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "33JAWCR7243M1Z0",
+      "trdnm": "Parshva Engineering LLP",
+      "inv": [
+       {
+        "inum": "S/35721",
+        "dt": "21-07-2026",
+        "val": 240382.13,
+        "txval": 203713.67,
+        "igst": 0.0,
+        "cgst": 18334.23,
+        "sgst": 18334.23,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08YGNCV8929G1ZB",
+      "trdnm": "National Hardware",
+      "inv": [
+       {
+        "inum": "S/90192",
+        "dt": "29-07-2026",
+        "val": 352210.44,
+        "txval": 298483.42,
+        "igst": 0.0,
+        "cgst": 26863.51,
+        "sgst": 26863.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.16,
+       "sgst": 122949.16,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "082026",
+   "gendt": "14-09-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "08MWPCF4000R1ZJ",
+      "trdnm": "Krishna Electricals",
+      "inv": [
+       {
+        "inum": "S/59512",
+        "dt": "24-08-2026",
+        "val": 196088.47,
+        "txval": 166176.67,
+        "igst": 0.0,
+        "cgst": 14955.9,
+        "sgst": 14955.9,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "33JAWCR7243M1Z0",
+      "trdnm": "Parshva Engineering LLP",
+      "inv": [
+       {
+        "inum": "S/29128",
+        "dt": "02-08-2026",
+        "val": 206167.18,
+        "txval": 174717.95,
+        "igst": 0.0,
+        "cgst": 15724.61,
+        "sgst": 15724.61,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/98373",
+        "dt": "28-08-2026",
+        "val": 143371.79,
+        "txval": 121501.52,
+        "igst": 0.0,
+        "cgst": 10935.14,
+        "sgst": 10935.14,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/03292",
+        "dt": "13-08-2026",
+        "val": 251643.35,
+        "txval": 213257.08,
+        "igst": 0.0,
+        "cgst": 19193.13,
+        "sgst": 19193.13,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "03DMCCZ1193M1Z8",
+      "trdnm": "National Enterprises Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/08538",
+        "dt": "31-08-2026",
+        "val": 108801.17,
+        "txval": 92204.38,
+        "igst": 0.0,
+        "cgst": 8298.4,
+        "sgst": 8298.4,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/44270",
+        "dt": "02-08-2026",
+        "val": 146734.73,
+        "txval": 124351.47,
+        "igst": 0.0,
+        "cgst": 11191.63,
+        "sgst": 11191.63,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/13636",
+        "dt": "20-08-2026",
+        "val": 349842.59,
+        "txval": 296476.77,
+        "igst": 0.0,
+        "cgst": 26682.91,
+        "sgst": 26682.91,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27BTCCH4189M1ZE",
+      "trdnm": "Parshva Enterprises & Co",
+      "inv": [
+       {
+        "inum": "S/71886",
+        "dt": "01-08-2026",
+        "val": 209350.71,
+        "txval": 177415.86,
+        "igst": 0.0,
+        "cgst": 15967.42,
+        "sgst": 15967.42,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.14,
+       "sgst": 122949.14,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "092026",
+   "gendt": "14-10-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "36JXECN1816W1Z5",
+      "trdnm": "Navkar Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/80098",
+        "dt": "02-09-2026",
+        "val": 250665.78,
+        "txval": 212428.63,
+        "igst": 0.0,
+        "cgst": 19118.58,
+        "sgst": 19118.58,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/12820",
+        "dt": "05-09-2026",
+        "val": 174242.92,
+        "txval": 147663.49,
+        "igst": 0.0,
+        "cgst": 13289.72,
+        "sgst": 13289.72,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08MWPCF4000R1ZJ",
+      "trdnm": "Krishna Electricals",
+      "inv": [
+       {
+        "inum": "S/23220",
+        "dt": "17-09-2026",
+        "val": 81209.77,
+        "txval": 68821.84,
+        "igst": 0.0,
+        "cgst": 6193.97,
+        "sgst": 6193.97,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/99280",
+        "dt": "14-09-2026",
+        "val": 115744.71,
+        "txval": 98088.74,
+        "igst": 0.0,
+        "cgst": 8827.99,
+        "sgst": 8827.99,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/88073",
+        "dt": "22-09-2026",
+        "val": 149284.53,
+        "txval": 126512.31,
+        "igst": 0.0,
+        "cgst": 11386.11,
+        "sgst": 11386.11,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08YGNCV8929G1ZB",
+      "trdnm": "National Hardware",
+      "inv": [
+       {
+        "inum": "S/54088",
+        "dt": "04-09-2026",
+        "val": 221319.07,
+        "txval": 187558.53,
+        "igst": 0.0,
+        "cgst": 16880.27,
+        "sgst": 16880.27,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/26258",
+        "dt": "25-09-2026",
+        "val": 206418.8,
+        "txval": 174931.19,
+        "igst": 0.0,
+        "cgst": 15743.81,
+        "sgst": 15743.81,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "03DMCCZ1193M1Z8",
+      "trdnm": "National Enterprises Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/54818",
+        "dt": "04-09-2026",
+        "val": 95061.97,
+        "txval": 80560.99,
+        "igst": 0.0,
+        "cgst": 7250.49,
+        "sgst": 7250.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "33JAWCR7243M1Z0",
+      "trdnm": "Parshva Engineering LLP",
+      "inv": [
+       {
+        "inum": "S/15431",
+        "dt": "06-09-2026",
+        "val": 99738.99,
+        "txval": 84524.57,
+        "igst": 0.0,
+        "cgst": 7607.21,
+        "sgst": 7607.21,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/20533",
+        "dt": "16-09-2026",
+        "val": 218313.45,
+        "txval": 185011.4,
+        "igst": 0.0,
+        "cgst": 16651.03,
+        "sgst": 16651.03,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.15,
+       "sgst": 122949.15,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27LVBCU3405P1ZE",
+   "rtnprd": "102026",
+   "gendt": "14-11-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "23TBNCV1429R1ZK",
+      "trdnm": "Mahalaxmi Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/58450",
+        "dt": "22-10-2026",
+        "val": 89361.75,
+        "txval": 75730.3,
+        "igst": 0.0,
+        "cgst": 6815.73,
+        "sgst": 6815.73,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/41667",
+        "dt": "06-10-2026",
+        "val": 144768.81,
+        "txval": 122685.43,
+        "igst": 0.0,
+        "cgst": 11041.69,
+        "sgst": 11041.69,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/44376",
+        "dt": "20-10-2026",
+        "val": 75780.31,
+        "txval": 64220.6,
+        "igst": 0.0,
+        "cgst": 5779.85,
+        "sgst": 5779.85,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36JXECN1816W1Z5",
+      "trdnm": "Navkar Fasteners LLP",
+      "inv": [
+       {
+        "inum": "S/23233",
+        "dt": "24-10-2026",
+        "val": 258979.05,
+        "txval": 219473.77,
+        "igst": 0.0,
+        "cgst": 19752.64,
+        "sgst": 19752.64,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "19RTHCE4136J1ZK",
+      "trdnm": "Vinayak Electricals LLP",
+      "inv": [
+       {
+        "inum": "S/18797",
+        "dt": "23-10-2026",
+        "val": 117298.17,
+        "txval": 99405.23,
+        "igst": 0.0,
+        "cgst": 8946.47,
+        "sgst": 8946.47,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/60446",
+        "dt": "23-10-2026",
+        "val": 226770.43,
+        "txval": 192178.33,
+        "igst": 0.0,
+        "cgst": 17296.05,
+        "sgst": 17296.05,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/33127",
+        "dt": "14-10-2026",
+        "val": 94245.35,
+        "txval": 79868.94,
+        "igst": 0.0,
+        "cgst": 7188.2,
+        "sgst": 7188.2,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "03DMCCZ1193M1Z8",
+      "trdnm": "National Enterprises Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/70732",
+        "dt": "23-10-2026",
+        "val": 209212.37,
+        "txval": 177298.62,
+        "igst": 0.0,
+        "cgst": 15956.88,
+        "sgst": 15956.88,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27BTCCH4189M1ZE",
+      "trdnm": "Parshva Enterprises & Co",
+      "inv": [
+       {
+        "inum": "S/88226",
+        "dt": "10-10-2026",
+        "val": 250355.09,
+        "txval": 212165.33,
+        "igst": 0.0,
+        "cgst": 19094.88,
+        "sgst": 19094.88,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08YGNCV8929G1ZB",
+      "trdnm": "National Hardware",
+      "inv": [
+       {
+        "inum": "S/11502",
+        "dt": "03-10-2026",
+        "val": 145228.69,
+        "txval": 123075.16,
+        "igst": 0.0,
+        "cgst": 11076.76,
+        "sgst": 11076.76,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 122949.15,
+       "sgst": 122949.15,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+]

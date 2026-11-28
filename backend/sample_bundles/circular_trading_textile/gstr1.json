@@ -1,0 +1,3194 @@
+[
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "052026",
+  "filing_date": "2026-07-01",
+  "b2b": [
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/0001",
+      "idt": "31-05-2026",
+      "val": 120356.46,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 101997.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9179.73,
+         "samt": 9179.73,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0003",
+      "idt": "02-05-2026",
+      "val": 179405.05,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152038.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13683.43,
+         "samt": 13683.43,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0004",
+      "idt": "12-05-2026",
+      "val": 69139.37,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 58592.69,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5273.34,
+         "samt": 5273.34,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0007",
+      "idt": "05-05-2026",
+      "val": 84842.25,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 71900.21,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6471.02,
+         "samt": 6471.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0009",
+      "idt": "13-05-2026",
+      "val": 126374.15,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 107096.74,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9638.7,
+         "samt": 9638.7,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0012",
+      "idt": "08-05-2026",
+      "val": 117757.49,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 99794.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8981.5,
+         "samt": 8981.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27TMZCX7620G1ZB",
+    "x_trdnm": "Galaxy Traders Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0002",
+      "idt": "12-05-2026",
+      "val": 129677.3,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 109896.02,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9890.64,
+         "samt": 9890.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0005",
+      "idt": "24-05-2026",
+      "val": 144856.68,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 122759.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11048.39,
+         "samt": 11048.39,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0008",
+      "idt": "26-05-2026",
+      "val": 151835.64,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 128674.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11580.68,
+         "samt": 11580.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0013",
+      "idt": "20-05-2026",
+      "val": 152586.22,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 129310.36,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11637.93,
+         "samt": 11637.93,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/B556",
+      "idt": "25-05-2026",
+      "val": 493555.63,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 418267.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 37644.07,
+         "samt": 37644.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2605/0006",
+      "idt": "08-05-2026",
+      "val": 221333.25,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 187570.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16881.35,
+         "samt": 16881.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0010",
+      "idt": "23-05-2026",
+      "val": 169800.6,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 143898.81,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12950.9,
+         "samt": 12950.9,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2605/0011",
+      "idt": "13-05-2026",
+      "val": 189994.08,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 161011.93,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14491.08,
+         "samt": 14491.08,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0014",
+      "idt": "21-05-2026",
+      "val": 133324.53,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 112986.89,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10168.82,
+         "samt": 10168.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0015",
+      "idt": "14-05-2026",
+      "val": 208716.94,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 176878.76,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15919.09,
+         "samt": 15919.09,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/B137",
+      "idt": "01-05-2026",
+      "val": 700000.0,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 593220.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53389.83,
+         "samt": 53389.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/B865",
+      "idt": "19-05-2026",
+      "val": 300000.0,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 254237.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22881.35,
+         "samt": 22881.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/B221",
+      "idt": "26-05-2026",
+      "val": 348279.83,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 295152.4,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 26563.72,
+         "samt": 26563.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33PHLCN4057S1Z0",
+    "x_trdnm": "Annapurna Engineering LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/C001",
+      "idt": "22-05-2026",
+      "val": 298613.93,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 253062.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22775.64,
+         "samt": 22775.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/C003",
+      "idt": "08-05-2026",
+      "val": 782462.6,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 663103.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 59679.35,
+         "samt": 59679.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/C005",
+      "idt": "01-05-2026",
+      "val": 398340.58,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 337576.76,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 30381.91,
+         "samt": 30381.91,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09WQPCT2112K1Z2",
+    "x_trdnm": "Mahalaxmi Polymers Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/C002",
+      "idt": "04-05-2026",
+      "val": 696604.68,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 590342.95,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53130.86,
+         "samt": 53130.86,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/C006",
+      "idt": "19-05-2026",
+      "val": 163810.58,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 138822.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12494.02,
+         "samt": 12494.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33VGYCN7771S1ZF",
+    "x_trdnm": "Shree Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/C004",
+      "idt": "09-05-2026",
+      "val": 200000.0,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 169491.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15254.24,
+         "samt": 15254.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "062026",
+  "filing_date": "2026-07-11",
+  "b2b": [
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2606/0016",
+      "idt": "28-06-2026",
+      "val": 192685.72,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 163292.98,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14696.37,
+         "samt": 14696.37,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0020",
+      "idt": "17-06-2026",
+      "val": 170162.16,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 144205.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12978.47,
+         "samt": 12978.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0022",
+      "idt": "09-06-2026",
+      "val": 399266.16,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 338361.15,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 30452.51,
+         "samt": 30452.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/B714",
+      "idt": "27-06-2026",
+      "val": 565417.91,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 479167.72,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 43125.1,
+         "samt": 43125.1,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2606/0017",
+      "idt": "06-06-2026",
+      "val": 161571.61,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 136925.09,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12323.26,
+         "samt": 12323.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0025",
+      "idt": "19-06-2026",
+      "val": 180727.44,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 153158.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13784.3,
+         "samt": 13784.3,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27TMZCX7620G1ZB",
+    "x_trdnm": "Galaxy Traders Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0018",
+      "idt": "16-06-2026",
+      "val": 165203.24,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 140002.75,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12600.25,
+         "samt": 12600.25,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0023",
+      "idt": "14-06-2026",
+      "val": 237829.84,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 201550.71,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18139.56,
+         "samt": 18139.56,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0024",
+      "idt": "15-06-2026",
+      "val": 189208.62,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 160346.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14431.17,
+         "samt": 14431.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/B621",
+      "idt": "14-06-2026",
+      "val": 658072.6,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 557688.64,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 50191.98,
+         "samt": 50191.98,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2606/0019",
+      "idt": "19-06-2026",
+      "val": 256567.32,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 217429.93,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19568.69,
+         "samt": 19568.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/B646",
+      "idt": "12-06-2026",
+      "val": 193842.56,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 164273.36,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14784.6,
+         "samt": 14784.6,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2606/0021",
+      "idt": "13-06-2026",
+      "val": 246777.9,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 209133.81,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18822.04,
+         "samt": 18822.04,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/B100",
+      "idt": "18-06-2026",
+      "val": 400000.0,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 338983.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 30508.47,
+         "samt": 30508.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09WQPCT2112K1Z2",
+    "x_trdnm": "Mahalaxmi Polymers Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/C007",
+      "idt": "09-06-2026",
+      "val": 500489.85,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 424143.94,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38172.96,
+         "samt": 38172.96,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/C011",
+      "idt": "12-06-2026",
+      "val": 200000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 169491.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15254.24,
+         "samt": 15254.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33VGYCN7771S1ZF",
+    "x_trdnm": "Shree Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/C008",
+      "idt": "17-06-2026",
+      "val": 700000.0,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 593220.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53389.83,
+         "samt": 53389.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09UKMCF7538A1Z7",
+    "x_trdnm": "Vinayak Auto Components Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/C009",
+      "idt": "15-06-2026",
+      "val": 572847.81,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 485464.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 43691.78,
+         "samt": 43691.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/C012",
+      "idt": "18-06-2026",
+      "val": 179485.63,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152106.47,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13689.58,
+         "samt": 13689.58,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33PHLCN4057S1Z0",
+    "x_trdnm": "Annapurna Engineering LLP",
+    "inv": [
+     {
+      "inum": "INV/2606/C010",
+      "idt": "24-06-2026",
+      "val": 209879.0,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 177863.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16007.72,
+         "samt": 16007.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "072026",
+  "filing_date": "2026-09-03",
+  "b2b": [
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2607/0026",
+      "idt": "10-07-2026",
+      "val": 156024.41,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 132224.08,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11900.17,
+         "samt": 11900.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0031",
+      "idt": "04-07-2026",
+      "val": 206808.04,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 175261.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15773.5,
+         "samt": 15773.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0034",
+      "idt": "12-07-2026",
+      "val": 335348.59,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 284193.72,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25577.44,
+         "samt": 25577.44,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/B951",
+      "idt": "13-07-2026",
+      "val": 900000.0,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 762711.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 68644.07,
+         "samt": 68644.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2607/0027",
+      "idt": "15-07-2026",
+      "val": 100808.78,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 85431.17,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7688.81,
+         "samt": 7688.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0030",
+      "idt": "18-07-2026",
+      "val": 155164.78,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 131495.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11834.6,
+         "samt": 11834.6,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0032",
+      "idt": "14-07-2026",
+      "val": 99696.52,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 84488.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7603.97,
+         "samt": 7603.97,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/B879",
+      "idt": "12-07-2026",
+      "val": 698867.32,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 592260.44,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53303.44,
+         "samt": 53303.44,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/B111",
+      "idt": "28-07-2026",
+      "val": 632170.23,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 535737.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 48216.38,
+         "samt": 48216.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/B116",
+      "idt": "25-07-2026",
+      "val": 900000.0,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 762711.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 68644.07,
+         "samt": 68644.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0028",
+      "idt": "11-07-2026",
+      "val": 281275.56,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 238369.12,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21453.22,
+         "samt": 21453.22,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27TMZCX7620G1ZB",
+    "x_trdnm": "Galaxy Traders Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0029",
+      "idt": "04-07-2026",
+      "val": 272108.14,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 230600.12,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20754.01,
+         "samt": 20754.01,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2607/0033",
+      "idt": "29-07-2026",
+      "val": 227420.69,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 192729.4,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17345.65,
+         "samt": 17345.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0035",
+      "idt": "24-07-2026",
+      "val": 365344.48,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 309613.97,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 27865.26,
+         "samt": 27865.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09WQPCT2112K1Z2",
+    "x_trdnm": "Mahalaxmi Polymers Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/C013",
+      "idt": "28-07-2026",
+      "val": 409282.51,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 346849.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 31216.47,
+         "samt": 31216.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/C015",
+      "idt": "28-07-2026",
+      "val": 800000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 677966.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 61016.95,
+         "samt": 61016.95,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/C017",
+      "idt": "25-07-2026",
+      "val": 787047.36,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 666989.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 60029.04,
+         "samt": 60029.04,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09UKMCF7538A1Z7",
+    "x_trdnm": "Vinayak Auto Components Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/C014",
+      "idt": "08-07-2026",
+      "val": 714079.43,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 605152.06,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 54463.68,
+         "samt": 54463.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/C016",
+      "idt": "26-07-2026",
+      "val": 800000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 677966.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 61016.95,
+         "samt": 61016.95,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/C018",
+      "idt": "24-07-2026",
+      "val": 900000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 762711.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 68644.07,
+         "samt": 68644.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "082026",
+  "filing_date": "2026-09-11",
+  "b2b": [
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2608/0036",
+      "idt": "13-08-2026",
+      "val": 154491.94,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 130925.37,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11783.28,
+         "samt": 11783.28,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0040",
+      "idt": "10-08-2026",
+      "val": 442829.55,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 375279.28,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 33775.14,
+         "samt": 33775.14,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27TMZCX7620G1ZB",
+    "x_trdnm": "Galaxy Traders Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/0037",
+      "idt": "07-08-2026",
+      "val": 276930.14,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 234686.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21121.79,
+         "samt": 21121.79,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/B327",
+      "idt": "02-08-2026",
+      "val": 800000.0,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 677966.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 61016.95,
+         "samt": 61016.95,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2608/0038",
+      "idt": "13-08-2026",
+      "val": 398670.62,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 337856.46,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 30407.08,
+         "samt": 30407.08,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0039",
+      "idt": "16-08-2026",
+      "val": 340755.2,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 288775.59,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25989.81,
+         "samt": 25989.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0042",
+      "idt": "01-08-2026",
+      "val": 460495.21,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 390250.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 35122.51,
+         "samt": 35122.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2608/0041",
+      "idt": "30-08-2026",
+      "val": 125827.33,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 106633.33,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9597.0,
+         "samt": 9597.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/B751",
+      "idt": "24-08-2026",
+      "val": 900000.0,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 762711.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 68644.07,
+         "samt": 68644.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/B550",
+      "idt": "19-08-2026",
+      "val": 180050.31,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152585.01,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13732.65,
+         "samt": 13732.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/B133",
+      "idt": "03-08-2026",
+      "val": 607657.25,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 514963.77,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 46346.74,
+         "samt": 46346.74,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33PHLCN4057S1Z0",
+    "x_trdnm": "Annapurna Engineering LLP",
+    "inv": [
+     {
+      "inum": "INV/2608/C019",
+      "idt": "01-08-2026",
+      "val": 604718.06,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 512472.93,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 46122.57,
+         "samt": 46122.57,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/C023",
+      "idt": "27-08-2026",
+      "val": 477753.95,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 404876.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 36438.86,
+         "samt": 36438.86,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/C024",
+      "idt": "13-08-2026",
+      "val": 896288.89,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 759566.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 68361.01,
+         "samt": 68361.01,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09UKMCF7538A1Z7",
+    "x_trdnm": "Vinayak Auto Components Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/C020",
+      "idt": "17-08-2026",
+      "val": 600000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 508474.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 45762.71,
+         "samt": 45762.71,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/C021",
+      "idt": "26-08-2026",
+      "val": 499472.1,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 423281.44,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38095.33,
+         "samt": 38095.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/C022",
+      "idt": "18-08-2026",
+      "val": 401517.03,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 340268.67,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 30624.18,
+         "samt": 30624.18,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "092026",
+  "filing_date": "2026-10-10",
+  "b2b": [
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2609/0043",
+      "idt": "18-09-2026",
+      "val": 99171.86,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 84043.95,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7563.95,
+         "samt": 7563.95,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0044",
+      "idt": "06-09-2026",
+      "val": 251483.37,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 213121.5,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19180.94,
+         "samt": 19180.94,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0048",
+      "idt": "24-09-2026",
+      "val": 166087.51,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 140752.13,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12667.69,
+         "samt": 12667.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0051",
+      "idt": "17-09-2026",
+      "val": 212539.91,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 180118.57,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16210.67,
+         "samt": 16210.67,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0053",
+      "idt": "25-09-2026",
+      "val": 147315.02,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 124843.24,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11235.89,
+         "samt": 11235.89,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0054",
+      "idt": "06-09-2026",
+      "val": 95038.4,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 80541.02,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7248.69,
+         "samt": 7248.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0055",
+      "idt": "25-09-2026",
+      "val": 136155.89,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 115386.35,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10384.77,
+         "samt": 10384.77,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/B830",
+      "idt": "21-09-2026",
+      "val": 200000.0,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 169491.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15254.24,
+         "samt": 15254.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2609/0045",
+      "idt": "02-09-2026",
+      "val": 185604.06,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 157291.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14156.24,
+         "samt": 14156.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0050",
+      "idt": "18-09-2026",
+      "val": 89601.95,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 75933.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6834.05,
+         "samt": 6834.05,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0056",
+      "idt": "30-09-2026",
+      "val": 83369.25,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 70651.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6358.67,
+         "samt": 6358.67,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2609/0046",
+      "idt": "30-09-2026",
+      "val": 132507.24,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 112294.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10106.49,
+         "samt": 10106.49,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0057",
+      "idt": "16-09-2026",
+      "val": 66153.88,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 56062.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5045.64,
+         "samt": 5045.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/B129",
+      "idt": "14-09-2026",
+      "val": 651175.53,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 551843.67,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 49665.93,
+         "samt": 49665.93,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JHZCC1003M1ZA",
+    "x_trdnm": "Pioneer Polymers",
+    "inv": [
+     {
+      "inum": "INV/2609/0047",
+      "idt": "05-09-2026",
+      "val": 217382.24,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 184222.24,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16580.0,
+         "samt": 16580.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0049",
+      "idt": "20-09-2026",
+      "val": 157107.68,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 133142.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11982.79,
+         "samt": 11982.79,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0052",
+      "idt": "16-09-2026",
+      "val": 160481.71,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 136001.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12240.13,
+         "samt": 12240.13,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/B997",
+      "idt": "23-09-2026",
+      "val": 369913.27,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 313485.82,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 28213.72,
+         "samt": 28213.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/B687",
+      "idt": "13-09-2026",
+      "val": 193693.59,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 164147.11,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14773.24,
+         "samt": 14773.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09WQPCT2112K1Z2",
+    "x_trdnm": "Mahalaxmi Polymers Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/C025",
+      "idt": "01-09-2026",
+      "val": 798803.26,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 676951.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 60925.67,
+         "samt": 60925.67,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/C026",
+      "idt": "15-09-2026",
+      "val": 298929.32,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 253329.93,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22799.69,
+         "samt": 22799.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/C029",
+      "idt": "17-09-2026",
+      "val": 499499.08,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 423304.3,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38097.39,
+         "samt": 38097.39,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/C030",
+      "idt": "18-09-2026",
+      "val": 498735.81,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 422657.47,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38039.17,
+         "samt": 38039.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33PHLCN4057S1Z0",
+    "x_trdnm": "Annapurna Engineering LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/C027",
+      "idt": "27-09-2026",
+      "val": 241018.73,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 204253.16,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18382.78,
+         "samt": 18382.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09UKMCF7538A1Z7",
+    "x_trdnm": "Vinayak Auto Components Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/C028",
+      "idt": "16-09-2026",
+      "val": 599349.67,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 507923.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 45713.11,
+         "samt": 45713.11,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "fp": "102026",
+  "filing_date": "2026-11-10",
+  "b2b": [
+   {
+    "ctin": "36BBZCS9886G1Z2",
+    "x_trdnm": "Om Logistics",
+    "inv": [
+     {
+      "inum": "INV/2610/0058",
+      "idt": "09-10-2026",
+      "val": 175771.68,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 148959.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13406.32,
+         "samt": 13406.32,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0061",
+      "idt": "05-10-2026",
+      "val": 83272.45,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 70569.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6351.29,
+         "samt": 6351.29,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0063",
+      "idt": "10-10-2026",
+      "val": 96323.16,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 81629.8,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7346.68,
+         "samt": 7346.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0065",
+      "idt": "07-10-2026",
+      "val": 68565.37,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 58106.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5229.56,
+         "samt": 5229.56,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0073",
+      "idt": "03-10-2026",
+      "val": 95051.29,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 80551.94,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7249.68,
+         "samt": 7249.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0076",
+      "idt": "22-10-2026",
+      "val": 112689.42,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 95499.51,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8594.95,
+         "samt": 8594.95,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27TMZCX7620G1ZB",
+    "x_trdnm": "Galaxy Traders Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0059",
+      "idt": "10-10-2026",
+      "val": 120105.49,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 101784.31,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9160.59,
+         "samt": 9160.59,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33BQGCY9470W1Z0",
+    "x_trdnm": "Laxmi Traders LLP",
+    "inv": [
+     {
+      "inum": "INV/2610/0060",
+      "idt": "30-10-2026",
+      "val": 80896.74,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 68556.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6170.09,
+         "samt": 6170.09,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0062",
+      "idt": "18-10-2026",
+      "val": 141159.39,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 119626.6,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10766.4,
+         "samt": 10766.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0064",
+      "idt": "15-10-2026",
+      "val": 164838.11,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 139693.31,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12572.4,
+         "samt": 12572.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0070",
+      "idt": "06-10-2026",
+      "val": 177326.65,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 150276.82,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13524.92,
+         "samt": 13524.92,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27GMGCM8495V1ZG",
+    "x_trdnm": "Apex Industries & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0066",
+      "idt": "21-10-2026",
+      "val": 76803.18,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 65087.44,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5857.87,
+         "samt": 5857.87,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0068",
+      "idt": "08-10-2026",
+      "val": 43769.79,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 37093.04,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 3338.38,
+         "samt": 3338.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0071",
+      "idt": "23-10-2026",
+      "val": 168058.6,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 142422.54,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12818.03,
+         "samt": 12818.03,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0075",
+      "idt": "01-10-2026",
+      "val": 136380.14,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 115576.39,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10401.88,
+         "samt": 10401.88,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/B695",
+      "idt": "10-10-2026",
+      "val": 200000.0,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 169491.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15254.24,
+         "samt": 15254.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03UBBCZ8216B1ZF",
+    "x_trdnm": "Precision Synthetics",
+    "inv": [
+     {
+      "inum": "INV/2610/0067",
+      "idt": "16-10-2026",
+      "val": 89734.81,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 76046.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6844.18,
+         "samt": 6844.18,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0069",
+      "idt": "07-10-2026",
+      "val": 155748.6,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 131990.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11879.13,
+         "samt": 11879.13,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/B528",
+      "idt": "13-10-2026",
+      "val": 317294.82,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 268893.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24200.45,
+         "samt": 24200.45,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/B438",
+      "idt": "26-10-2026",
+      "val": 686950.15,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 582161.15,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 52394.5,
+         "samt": 52394.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/B547",
+      "idt": "11-10-2026",
+      "val": 700000.0,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 593220.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53389.83,
+         "samt": 53389.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JHZCC1003M1ZA",
+    "x_trdnm": "Pioneer Polymers",
+    "inv": [
+     {
+      "inum": "INV/2610/0072",
+      "idt": "21-10-2026",
+      "val": 168280.81,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 142610.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12834.98,
+         "samt": 12834.98,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0074",
+      "idt": "03-10-2026",
+      "val": 45224.31,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 38325.69,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 3449.31,
+         "samt": 3449.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09UKMCF7538A1Z7",
+    "x_trdnm": "Vinayak Auto Components Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/C031",
+      "idt": "22-10-2026",
+      "val": 759177.39,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 643370.67,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 57903.36,
+         "samt": 57903.36,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/C033",
+      "idt": "14-10-2026",
+      "val": 623464.68,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 528359.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 47552.39,
+         "samt": 47552.39,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09EEXCX9371D1Z7",
+    "x_trdnm": "Vardhman Electricals",
+    "inv": [
+     {
+      "inum": "INV/2610/C032",
+      "idt": "21-10-2026",
+      "val": 563882.1,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 477866.19,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 43007.96,
+         "samt": 43007.96,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "33PHLCN4057S1Z0",
+    "x_trdnm": "Annapurna Engineering LLP",
+    "inv": [
+     {
+      "inum": "INV/2610/C034",
+      "idt": "13-10-2026",
+      "val": 696727.85,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 590447.33,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 53140.26,
+         "samt": 53140.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/C035",
+      "idt": "17-10-2026",
+      "val": 600283.24,
+      "pos": "33",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 508714.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 45784.32,
+         "samt": 45784.32,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09WQPCT2112K1Z2",
+    "x_trdnm": "Mahalaxmi Polymers Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/C036",
+      "idt": "21-10-2026",
+      "val": 500000.0,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 423728.81,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38135.6,
+         "samt": 38135.6,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

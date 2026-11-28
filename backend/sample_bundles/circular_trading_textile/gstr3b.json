@@ -1,0 +1,152 @@
+[
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "052026",
+  "filing_date": "2026-07-14",
+  "sup_details": {
+   "osup_det": {
+    "txval": 5577684.62,
+    "iamt": 0.0,
+    "camt": 501991.61,
+    "samt": 501991.61,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 337945.54,
+     "samt": 337945.54,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "062026",
+  "filing_date": "2026-07-19",
+  "sup_details": {
+   "osup_det": {
+    "txval": 5406809.64,
+    "iamt": 0.0,
+    "camt": 486612.86,
+    "samt": 486612.86,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 335810.23,
+     "samt": 335810.23,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "072026",
+  "filing_date": "2026-09-11",
+  "sup_details": {
+   "osup_det": {
+    "txval": 8255463.42,
+    "iamt": 0.0,
+    "camt": 742991.71,
+    "samt": 742991.71,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 463237.7,
+     "samt": 463237.7,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "082026",
+  "filing_date": "2026-09-18",
+  "sup_details": {
+   "osup_det": {
+    "txval": 6921574.21,
+    "iamt": 0.0,
+    "camt": 622941.68,
+    "samt": 622941.68,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 401041.81,
+     "samt": 401041.81,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "092026",
+  "filing_date": "2026-10-18",
+  "sup_details": {
+   "osup_det": {
+    "txval": 5551795.13,
+    "iamt": 0.0,
+    "camt": 499661.54,
+    "samt": 499661.54,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 296473.48,
+     "samt": 296473.48,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "24WMWFE7183L1ZJ",
+  "ret_period": "102026",
+  "filing_date": "2026-11-20",
+  "sup_details": {
+   "osup_det": {
+    "txval": 6650661.21,
+    "iamt": 0.0,
+    "camt": 598559.51,
+    "samt": 598559.51,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 343963.72,
+     "samt": 343963.72,
+     "csamt": 0.0
+    }
+   ]
+  }
+ }
+]

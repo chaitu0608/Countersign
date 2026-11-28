@@ -1,0 +1,22 @@
+{
+ "key": "commingled_kirana_distributor",
+ "name": "Navkar FMCG Distributors",
+ "city": "Thane",
+ "sector": "FMCG distribution",
+ "constitution": "Proprietorship",
+ "gstin": "27KJCPV5110U1ZK",
+ "pan": "KJCPV5110U",
+ "bank": "HDFC",
+ "opening_balance": 1715201.93,
+ "period": [
+  "2026-05-01",
+  "2026-10-31"
+ ],
+ "synthetic": true,
+ "truth": {
+  "stress_label": 0,
+  "circular": false,
+  "tampered_pdf": false,
+  "top_buyer_share": 0.18
+ }
+}

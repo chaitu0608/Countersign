@@ -1,0 +1,246 @@
+{
+ "synthetic_data": true,
+ "generated_at": "2026-11-28T19:55:09",
+ "categorizer": {
+  "model": "MiniLM-L6-v2 (SVD-32, fit on train) + behavioral -> LightGBM, isotonic CalibratedClassifierCV (GroupKFold by entity)",
+  "split": {
+   "train_entities": 32,
+   "val_entities": 8,
+   "test_entities": 20,
+   "train_txns": 9638,
+   "val_txns": 2791,
+   "test_txns": 4847,
+   "entity_overlap": 0
+  },
+  "val": {
+   "macro_f1": 0.9992,
+   "accuracy": 0.9993,
+   "per_class_recall": {
+    "OPERATING_REVENUE": 0.9988,
+    "SUPPLIER_COGS": 1.0,
+    "PROPRIETOR_PERSONAL_DRAWING": 1.0,
+    "CIRCULAR_SELF_TRANSFER": 1.0,
+    "INFORMAL_EMI_OBLIGATION": 1.0,
+    "STATUTORY_TAX_GST": 1.0
+   },
+   "per_class_f1": {
+    "OPERATING_REVENUE": 0.9994,
+    "SUPPLIER_COGS": 1.0,
+    "PROPRIETOR_PERSONAL_DRAWING": 1.0,
+    "CIRCULAR_SELF_TRANSFER": 0.9956,
+    "INFORMAL_EMI_OBLIGATION": 1.0,
+    "STATUTORY_TAX_GST": 1.0
+   },
+   "roc_auc_ovr_macro": 1.0,
+   "brier_multiclass": 0.0057,
+   "confusion_matrix": {
+    "labels": [
+     "OPERATING_REVENUE",
+     "SUPPLIER_COGS",
+     "PROPRIETOR_PERSONAL_DRAWING",
+     "CIRCULAR_SELF_TRANSFER",
+     "INFORMAL_EMI_OBLIGATION",
+     "STATUTORY_TAX_GST"
+    ],
+    "matrix": [
+     [
+      1632,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      529,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      234,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      226,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      96,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      72
+     ]
+    ]
+   },
+   "n": 2791
+  },
+  "test": {
+   "macro_f1": 0.9887,
+   "accuracy": 0.995,
+   "per_class_recall": {
+    "OPERATING_REVENUE": 0.9949,
+    "SUPPLIER_COGS": 0.9926,
+    "PROPRIETOR_PERSONAL_DRAWING": 1.0,
+    "CIRCULAR_SELF_TRANSFER": 0.9771,
+    "INFORMAL_EMI_OBLIGATION": 1.0,
+    "STATUTORY_TAX_GST": 1.0
+   },
+   "per_class_f1": {
+    "OPERATING_REVENUE": 0.9968,
+    "SUPPLIER_COGS": 0.9963,
+    "PROPRIETOR_PERSONAL_DRAWING": 0.9946,
+    "CIRCULAR_SELF_TRANSFER": 0.9446,
+    "INFORMAL_EMI_OBLIGATION": 1.0,
+    "STATUTORY_TAX_GST": 1.0
+   },
+   "roc_auc_ovr_macro": 0.9999,
+   "brier_multiclass": 0.0114,
+   "confusion_matrix": {
+    "labels": [
+     "OPERATING_REVENUE",
+     "SUPPLIER_COGS",
+     "PROPRIETOR_PERSONAL_DRAWING",
+     "CIRCULAR_SELF_TRANSFER",
+     "INFORMAL_EMI_OBLIGATION",
+     "STATUTORY_TAX_GST"
+    ],
+    "matrix": [
+     [
+      2359,
+      0,
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      1205,
+      9,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      834,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      128,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      117,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      180
+     ]
+    ]
+   },
+   "n": 4847
+  },
+  "train_seconds": 398.6,
+  "ablation_test_macro_f1": {
+   "text_only": {
+    "macro_f1": 0.7185,
+    "circular_recall": 0.1221
+   },
+   "behavioral_only": {
+    "macro_f1": 0.9941,
+    "circular_recall": 0.9771
+   }
+  }
+ },
+ "gate": {
+  "macro_f1_min": 0.88,
+  "circular_recall_min": 0.85,
+  "macro_f1": 0.9887,
+  "circular_recall": 0.9771,
+  "passed": true
+ },
+ "model_version": "ks2-05155146e417",
+ "score_model": {
+  "model": "LightGBM binary (depth 3, monotone constraints on all 15 features) on cash-flow, GST and forensic features; score = 600 + 57.7 * log-odds(no stress)",
+  "target": "synthetic 12-month stress label: Bernoulli(sigmoid(2.0 * latent_risk - 8.0)) from generator parameters (not real repayment data)",
+  "train_entities": 240,
+  "score_extra_entities": 200,
+  "train_windows": 1655,
+  "test_windows": 135,
+  "test_entities": 20,
+  "test_window_roc_auc": 0.6905,
+  "test_window_brier": 0.2388,
+  "test_entity_roc_auc": 0.7024,
+  "test_entity_brier": 0.2359,
+  "test_stress_rate": 0.3,
+  "test_entity_roc_auc_95ci": [
+   0.448,
+   0.923
+  ],
+  "groupcv_entities": 240,
+  "groupcv_entity_roc_auc": 0.7808,
+  "groupcv_entity_brier": 0.1956,
+  "groupcv_base_rate_brier": 0.2437,
+  "shap_max_additivity_error": 4.547473508864641e-13
+ },
+ "forecaster": {
+  "model": "LightGBM quantile regression (alpha 0.1/0.5/0.9) on revenue-scaled 90-day NOCF",
+  "train_samples": 492,
+  "calibration_samples": 134,
+  "test_samples": 312,
+  "conformal_adjustment_ratio": 0.1541,
+  "target_coverage": 0.8,
+  "p10_p90_coverage": 0.7051,
+  "pinball_p10": 286613.25,
+  "pinball_p50": 622404.76,
+  "pinball_p90": 266546.98,
+  "mae_p50_inr": 1244809.52,
+  "mae_naive_inr": 3155246.8
+ },
+ "pdf_forensics": {
+  "tampered_n": 42,
+  "clean_n": 218,
+  "tampered_max_score": 0,
+  "clean_min_score": 100,
+  "separation": true
+ },
+ "downstream_seconds": 384.1
+}

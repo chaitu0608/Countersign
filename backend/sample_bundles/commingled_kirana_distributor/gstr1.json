@@ -1,0 +1,2519 @@
+[
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "052026",
+  "filing_date": "2026-06-10",
+  "b2b": [
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/0001",
+      "idt": "25-05-2026",
+      "val": 104477.81,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 88540.52,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7968.65,
+         "samt": 7968.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2605/0002",
+      "idt": "19-05-2026",
+      "val": 278201.84,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 235764.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21218.78,
+         "samt": 21218.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19PBKCP8205D1Z6",
+    "x_trdnm": "Parshva Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/0003",
+      "idt": "25-05-2026",
+      "val": 322655.7,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 273437.03,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24609.33,
+         "samt": 24609.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0011",
+      "idt": "29-05-2026",
+      "val": 314433.07,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 266468.7,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 23982.19,
+         "samt": 23982.19,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0014",
+      "idt": "15-05-2026",
+      "val": 199351.51,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 168941.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15204.77,
+         "samt": 15204.77,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZEJCD7756P1ZG",
+    "x_trdnm": "Krishna Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/0004",
+      "idt": "03-05-2026",
+      "val": 336234.05,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 284944.11,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25644.97,
+         "samt": 25644.97,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0009",
+      "idt": "11-05-2026",
+      "val": 102620.47,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 86966.5,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7826.98,
+         "samt": 7826.98,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/0005",
+      "idt": "22-05-2026",
+      "val": 276350.88,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 234195.66,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21077.61,
+         "samt": 21077.61,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0012",
+      "idt": "26-05-2026",
+      "val": 163490.45,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 138551.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12469.61,
+         "samt": 12469.61,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0006",
+      "idt": "28-05-2026",
+      "val": 101325.67,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 85869.21,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7728.23,
+         "samt": 7728.23,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0007",
+      "idt": "23-05-2026",
+      "val": 107963.38,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 91494.39,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8234.5,
+         "samt": 8234.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19DSFCY8830U1ZA",
+    "x_trdnm": "Laxmi Mills",
+    "inv": [
+     {
+      "inum": "INV/2605/0008",
+      "idt": "14-05-2026",
+      "val": 222678.52,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 188710.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16983.96,
+         "samt": 16983.96,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03JBPCU6720D1ZJ",
+    "x_trdnm": "Supreme Castings",
+    "inv": [
+     {
+      "inum": "INV/2605/0010",
+      "idt": "08-05-2026",
+      "val": 353804.2,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 299834.07,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 26985.06,
+         "samt": 26985.06,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0013",
+      "idt": "31-05-2026",
+      "val": 162412.47,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 137637.69,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12387.39,
+         "samt": 12387.39,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "062026",
+  "filing_date": "2026-07-10",
+  "b2b": [
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2606/0015",
+      "idt": "08-06-2026",
+      "val": 73474.94,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 62266.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5604.02,
+         "samt": 5604.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0022",
+      "idt": "07-06-2026",
+      "val": 144492.0,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 122450.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11020.58,
+         "samt": 11020.58,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2606/0016",
+      "idt": "13-06-2026",
+      "val": 135967.18,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 115226.42,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10370.38,
+         "samt": 10370.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0032",
+      "idt": "18-06-2026",
+      "val": 144582.76,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 122527.76,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11027.5,
+         "samt": 11027.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27NWNCT9518J1Z5",
+    "x_trdnm": "Laxmi Packaging Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0017",
+      "idt": "21-06-2026",
+      "val": 175996.68,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 149149.73,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13423.48,
+         "samt": 13423.48,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0028",
+      "idt": "27-06-2026",
+      "val": 163365.47,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 138445.31,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12460.08,
+         "samt": 12460.08,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0029",
+      "idt": "07-06-2026",
+      "val": 98077.97,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 83116.92,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7480.52,
+         "samt": 7480.52,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0030",
+      "idt": "05-06-2026",
+      "val": 159774.57,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 135402.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12186.19,
+         "samt": 12186.19,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2606/0018",
+      "idt": "04-06-2026",
+      "val": 132613.82,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 112384.59,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10114.61,
+         "samt": 10114.61,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0019",
+      "idt": "25-06-2026",
+      "val": 158209.24,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 134075.63,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12066.81,
+         "samt": 12066.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0021",
+      "idt": "05-06-2026",
+      "val": 81961.27,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 69458.7,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6251.28,
+         "samt": 6251.28,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0024",
+      "idt": "02-06-2026",
+      "val": 195145.73,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 165377.74,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14884.0,
+         "samt": 14884.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0025",
+      "idt": "17-06-2026",
+      "val": 239725.3,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 203157.03,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18284.13,
+         "samt": 18284.13,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0027",
+      "idt": "06-06-2026",
+      "val": 192834.15,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 163418.77,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14707.69,
+         "samt": 14707.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19DSFCY8830U1ZA",
+    "x_trdnm": "Laxmi Mills",
+    "inv": [
+     {
+      "inum": "INV/2606/0020",
+      "idt": "07-06-2026",
+      "val": 230738.98,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 195541.51,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17598.74,
+         "samt": 17598.74,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0026",
+      "idt": "14-06-2026",
+      "val": 176283.46,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 149392.76,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13445.35,
+         "samt": 13445.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27ASCCE6821L1ZC",
+    "x_trdnm": "Siddhi Logistics",
+    "inv": [
+     {
+      "inum": "INV/2606/0023",
+      "idt": "27-06-2026",
+      "val": 135034.81,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 114436.28,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10299.26,
+         "samt": 10299.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0031",
+      "idt": "23-06-2026",
+      "val": 249505.77,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 211445.57,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19030.1,
+         "samt": 19030.1,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZEJCD7756P1ZG",
+    "x_trdnm": "Krishna Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2606/0033",
+      "idt": "12-06-2026",
+      "val": 158215.9,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 134081.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12067.32,
+         "samt": 12067.32,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "072026",
+  "filing_date": "2026-08-11",
+  "b2b": [
+   {
+    "ctin": "19NWSCA4536W1Z0",
+    "x_trdnm": "Navkar Logistics",
+    "inv": [
+     {
+      "inum": "INV/2607/0034",
+      "idt": "18-07-2026",
+      "val": 234677.07,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 198878.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17899.1,
+         "samt": 17899.1,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0051",
+      "idt": "14-07-2026",
+      "val": 75380.15,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 63881.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5749.34,
+         "samt": 5749.34,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0052",
+      "idt": "20-07-2026",
+      "val": 210055.33,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 178012.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16021.17,
+         "samt": 16021.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2607/0035",
+      "idt": "15-07-2026",
+      "val": 195479.97,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 165660.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14909.49,
+         "samt": 14909.49,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0036",
+      "idt": "03-07-2026",
+      "val": 185978.05,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 157608.52,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14184.76,
+         "samt": 14184.76,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0037",
+      "idt": "22-07-2026",
+      "val": 117019.5,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 99169.07,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8925.22,
+         "samt": 8925.22,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0043",
+      "idt": "18-07-2026",
+      "val": 142934.99,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 121131.35,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10901.82,
+         "samt": 10901.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03JBPCU6720D1ZJ",
+    "x_trdnm": "Supreme Castings",
+    "inv": [
+     {
+      "inum": "INV/2607/0038",
+      "idt": "06-07-2026",
+      "val": 183877.1,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 155828.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14024.52,
+         "samt": 14024.52,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27NWNCT9518J1Z5",
+    "x_trdnm": "Laxmi Packaging Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0039",
+      "idt": "07-07-2026",
+      "val": 181540.05,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 153847.5,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13846.27,
+         "samt": 13846.27,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0046",
+      "idt": "27-07-2026",
+      "val": 197384.06,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 167274.63,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15054.72,
+         "samt": 15054.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0048",
+      "idt": "28-07-2026",
+      "val": 131717.64,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 111625.12,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10046.26,
+         "samt": 10046.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0050",
+      "idt": "26-07-2026",
+      "val": 102717.21,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 87048.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7834.36,
+         "samt": 7834.36,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2607/0040",
+      "idt": "16-07-2026",
+      "val": 80955.52,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 68606.37,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6174.57,
+         "samt": 6174.57,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0041",
+      "idt": "26-07-2026",
+      "val": 89702.13,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 76018.75,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6841.69,
+         "samt": 6841.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0045",
+      "idt": "18-07-2026",
+      "val": 80523.73,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 68240.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6141.64,
+         "samt": 6141.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27ASCCE6821L1ZC",
+    "x_trdnm": "Siddhi Logistics",
+    "inv": [
+     {
+      "inum": "INV/2607/0042",
+      "idt": "14-07-2026",
+      "val": 167694.72,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 142114.17,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12790.27,
+         "samt": 12790.27,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0044",
+      "idt": "14-07-2026",
+      "val": 265113.25,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 224672.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20220.5,
+         "samt": 20220.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19PBKCP8205D1Z6",
+    "x_trdnm": "Parshva Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2607/0047",
+      "idt": "19-07-2026",
+      "val": 138432.27,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 117315.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10558.4,
+         "samt": 10558.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZXFCS4424E1Z6",
+    "x_trdnm": "Vinayak Chemicals Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0049",
+      "idt": "18-07-2026",
+      "val": 264817.28,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 224421.42,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20197.93,
+         "samt": 20197.93,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "082026",
+  "filing_date": "2026-09-10",
+  "b2b": [
+   {
+    "ctin": "19NWSCA4536W1Z0",
+    "x_trdnm": "Navkar Logistics",
+    "inv": [
+     {
+      "inum": "INV/2608/0053",
+      "idt": "31-08-2026",
+      "val": 254819.88,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 215949.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19435.42,
+         "samt": 19435.42,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2608/0054",
+      "idt": "02-08-2026",
+      "val": 129476.97,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 109726.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9875.36,
+         "samt": 9875.36,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0056",
+      "idt": "29-08-2026",
+      "val": 127828.23,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 108329.01,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9749.61,
+         "samt": 9749.61,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2608/0055",
+      "idt": "24-08-2026",
+      "val": 192238.9,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 162914.32,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14662.29,
+         "samt": 14662.29,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0063",
+      "idt": "12-08-2026",
+      "val": 325970.41,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 276246.11,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24862.15,
+         "samt": 24862.15,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0064",
+      "idt": "17-08-2026",
+      "val": 204551.17,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 173348.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15601.36,
+         "samt": 15601.36,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27ASCCE6821L1ZC",
+    "x_trdnm": "Siddhi Logistics",
+    "inv": [
+     {
+      "inum": "INV/2608/0057",
+      "idt": "16-08-2026",
+      "val": 314574.9,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 266588.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 23993.0,
+         "samt": 23993.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0066",
+      "idt": "19-08-2026",
+      "val": 242476.7,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 205488.73,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18493.99,
+         "samt": 18493.99,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/0058",
+      "idt": "12-08-2026",
+      "val": 106506.07,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 90259.38,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8123.35,
+         "samt": 8123.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0061",
+      "idt": "23-08-2026",
+      "val": 204722.25,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 173493.43,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15614.41,
+         "samt": 15614.41,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19DSFCY8830U1ZA",
+    "x_trdnm": "Laxmi Mills",
+    "inv": [
+     {
+      "inum": "INV/2608/0059",
+      "idt": "19-08-2026",
+      "val": 205322.87,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 174002.43,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15660.22,
+         "samt": 15660.22,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZEJCD7756P1ZG",
+    "x_trdnm": "Krishna Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2608/0060",
+      "idt": "29-08-2026",
+      "val": 112828.01,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 95616.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8605.52,
+         "samt": 8605.52,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0062",
+      "idt": "17-08-2026",
+      "val": 320017.71,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 271201.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24408.13,
+         "samt": 24408.13,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZXFCS4424E1Z6",
+    "x_trdnm": "Vinayak Chemicals Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/0065",
+      "idt": "08-08-2026",
+      "val": 304665.95,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 258191.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 23237.24,
+         "samt": 23237.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "092026",
+  "filing_date": "2026-10-27",
+  "b2b": [
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0067",
+      "idt": "11-09-2026",
+      "val": 126653.73,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 107333.67,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9660.03,
+         "samt": 9660.03,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0074",
+      "idt": "20-09-2026",
+      "val": 142317.85,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 120608.35,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10854.75,
+         "samt": 10854.75,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0075",
+      "idt": "07-09-2026",
+      "val": 72692.51,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 61603.82,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5544.35,
+         "samt": 5544.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0083",
+      "idt": "27-09-2026",
+      "val": 250075.68,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 211928.54,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19073.57,
+         "samt": 19073.57,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0084",
+      "idt": "10-09-2026",
+      "val": 135345.59,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 114699.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10322.97,
+         "samt": 10322.97,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZEJCD7756P1ZG",
+    "x_trdnm": "Krishna Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0068",
+      "idt": "17-09-2026",
+      "val": 236880.42,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 200746.12,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18067.15,
+         "samt": 18067.15,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19PBKCP8205D1Z6",
+    "x_trdnm": "Parshva Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0069",
+      "idt": "05-09-2026",
+      "val": 190518.45,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 161456.31,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14531.07,
+         "samt": 14531.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0070",
+      "idt": "06-09-2026",
+      "val": 100904.71,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 85512.47,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7696.12,
+         "samt": 7696.12,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0071",
+      "idt": "15-09-2026",
+      "val": 262259.05,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 222253.43,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20002.81,
+         "samt": 20002.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0076",
+      "idt": "17-09-2026",
+      "val": 245536.98,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 208082.19,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18727.4,
+         "samt": 18727.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27NWNCT9518J1Z5",
+    "x_trdnm": "Laxmi Packaging Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/0072",
+      "idt": "30-09-2026",
+      "val": 240979.59,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 204219.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18379.8,
+         "samt": 18379.8,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2609/0073",
+      "idt": "27-09-2026",
+      "val": 170860.9,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 144797.37,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13031.76,
+         "samt": 13031.76,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0079",
+      "idt": "01-09-2026",
+      "val": 93357.74,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 79116.73,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7120.51,
+         "samt": 7120.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/0077",
+      "idt": "12-09-2026",
+      "val": 226564.98,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 192004.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17280.38,
+         "samt": 17280.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2609/0078",
+      "idt": "09-09-2026",
+      "val": 74954.48,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 63520.75,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5716.86,
+         "samt": 5716.86,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19DSFCY8830U1ZA",
+    "x_trdnm": "Laxmi Mills",
+    "inv": [
+     {
+      "inum": "INV/2609/0080",
+      "idt": "21-09-2026",
+      "val": 195579.82,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 165745.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14917.1,
+         "samt": 14917.1,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03JBPCU6720D1ZJ",
+    "x_trdnm": "Supreme Castings",
+    "inv": [
+     {
+      "inum": "INV/2609/0081",
+      "idt": "14-09-2026",
+      "val": 68396.47,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 57963.11,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5216.68,
+         "samt": 5216.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0082",
+      "idt": "22-09-2026",
+      "val": 212121.05,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 179763.6,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16178.73,
+         "samt": 16178.73,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27KJCPV5110U1ZK",
+  "fp": "102026",
+  "filing_date": "2026-11-09",
+  "b2b": [
+   {
+    "ctin": "29SYYCK5787M1Z0",
+    "x_trdnm": "Shakti Mills Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0085",
+      "idt": "13-10-2026",
+      "val": 61509.77,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 52126.92,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 4691.43,
+         "samt": 4691.43,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0089",
+      "idt": "24-10-2026",
+      "val": 261004.38,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 221190.15,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19907.12,
+         "samt": 19907.12,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0093",
+      "idt": "15-10-2026",
+      "val": 224688.65,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 190414.11,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17137.27,
+         "samt": 17137.27,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0098",
+      "idt": "10-10-2026",
+      "val": 155212.86,
+      "pos": "29",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 131536.32,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11838.27,
+         "samt": 11838.27,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08WTWCM5771U1ZG",
+    "x_trdnm": "Shakti Mills LLP",
+    "inv": [
+     {
+      "inum": "INV/2610/0086",
+      "idt": "13-10-2026",
+      "val": 142757.21,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 120980.69,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10888.26,
+         "samt": 10888.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0087",
+      "idt": "16-10-2026",
+      "val": 112198.91,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 95083.82,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8557.55,
+         "samt": 8557.55,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0092",
+      "idt": "09-10-2026",
+      "val": 205857.21,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 174455.26,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15700.98,
+         "samt": 15700.98,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0096",
+      "idt": "31-10-2026",
+      "val": 202957.11,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 171997.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15479.78,
+         "samt": 15479.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0100",
+      "idt": "03-10-2026",
+      "val": 84326.17,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 71462.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6431.65,
+         "samt": 6431.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19NWSCA4536W1Z0",
+    "x_trdnm": "Navkar Logistics",
+    "inv": [
+     {
+      "inum": "INV/2610/0088",
+      "idt": "10-10-2026",
+      "val": 247728.0,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 209938.98,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18894.51,
+         "samt": 18894.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36HVQCN4652H1ZF",
+    "x_trdnm": "Om Hardware & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0090",
+      "idt": "14-10-2026",
+      "val": 79073.15,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 67011.14,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6031.01,
+         "samt": 6031.01,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0097",
+      "idt": "09-10-2026",
+      "val": 104802.89,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 88816.01,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7993.44,
+         "samt": 7993.44,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0102",
+      "idt": "11-10-2026",
+      "val": 90070.24,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 76330.71,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6869.77,
+         "samt": 6869.77,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24RGMCX4836E1Z1",
+    "x_trdnm": "Ganesh Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2610/0091",
+      "idt": "04-10-2026",
+      "val": 140143.04,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 118765.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10688.88,
+         "samt": 10688.88,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0095",
+      "idt": "27-10-2026",
+      "val": 233556.63,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 197929.35,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17813.64,
+         "samt": 17813.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0099",
+      "idt": "09-10-2026",
+      "val": 91574.82,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 77605.78,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6984.52,
+         "samt": 6984.52,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZXFCS4424E1Z6",
+    "x_trdnm": "Vinayak Chemicals Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0094",
+      "idt": "21-10-2026",
+      "val": 239687.24,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 203124.78,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18281.23,
+         "samt": 18281.23,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27NWNCT9518J1Z5",
+    "x_trdnm": "Laxmi Packaging Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0101",
+      "idt": "03-10-2026",
+      "val": 117396.69,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 99488.72,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8953.99,
+         "samt": 8953.99,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23ZEJCD7756P1ZG",
+    "x_trdnm": "Krishna Electricals LLP",
+    "inv": [
+     {
+      "inum": "INV/2610/0103",
+      "idt": "06-10-2026",
+      "val": 251455.04,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 213097.49,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19178.78,
+         "samt": 19178.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

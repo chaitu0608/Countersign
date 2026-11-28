@@ -1,0 +1,734 @@
+[
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "052026",
+   "gendt": "14-06-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27LBHCZ9279A1Z0",
+      "trdnm": "Apex Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/44378",
+        "dt": "25-05-2026",
+        "val": 210722.68,
+        "txval": 178578.54,
+        "igst": 0.0,
+        "cgst": 16072.07,
+        "sgst": 16072.07,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/47987",
+        "dt": "19-05-2026",
+        "val": 371116.63,
+        "txval": 314505.62,
+        "igst": 0.0,
+        "cgst": 28305.51,
+        "sgst": 28305.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36XYECH1564W1Z3",
+      "trdnm": "Vardhman Fasteners",
+      "inv": [
+       {
+        "inum": "S/97709",
+        "dt": "08-05-2026",
+        "val": 393952.09,
+        "txval": 333857.7,
+        "igst": 0.0,
+        "cgst": 30047.19,
+        "sgst": 30047.19,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/52067",
+        "dt": "11-05-2026",
+        "val": 271527.42,
+        "txval": 230107.98,
+        "igst": 0.0,
+        "cgst": 20709.72,
+        "sgst": 20709.72,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/96673",
+        "dt": "09-05-2026",
+        "val": 285068.85,
+        "txval": 241583.77,
+        "igst": 0.0,
+        "cgst": 21742.54,
+        "sgst": 21742.54,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/49777",
+        "dt": "20-05-2026",
+        "val": 329218.25,
+        "txval": 278998.52,
+        "igst": 0.0,
+        "cgst": 25109.87,
+        "sgst": 25109.87,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08WCTCU2581Q1Z3",
+      "trdnm": "Om Industries Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/56150",
+        "dt": "17-05-2026",
+        "val": 238394.09,
+        "txval": 202028.89,
+        "igst": 0.0,
+        "cgst": 18182.6,
+        "sgst": 18182.6,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "062026",
+   "gendt": "14-07-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27GLECL1925B1ZH",
+      "trdnm": "Krishna Hardware Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/09427",
+        "dt": "11-06-2026",
+        "val": 690271.79,
+        "txval": 584976.09,
+        "igst": 0.0,
+        "cgst": 52647.85,
+        "sgst": 52647.85,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36XYECH1564W1Z3",
+      "trdnm": "Vardhman Fasteners",
+      "inv": [
+       {
+        "inum": "S/55425",
+        "dt": "19-06-2026",
+        "val": 563371.73,
+        "txval": 477433.67,
+        "igst": 0.0,
+        "cgst": 42969.03,
+        "sgst": 42969.03,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "33EHSCX1582M1ZJ",
+      "trdnm": "Supreme Electricals Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/87399",
+        "dt": "10-06-2026",
+        "val": 846356.47,
+        "txval": 717251.25,
+        "igst": 0.0,
+        "cgst": 64552.61,
+        "sgst": 64552.61,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "072026",
+   "gendt": "14-08-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "24NJBCY3709B1Z4",
+      "trdnm": "Orient Packaging LLP",
+      "inv": [
+       {
+        "inum": "S/70235",
+        "dt": "15-07-2026",
+        "val": 634318.31,
+        "txval": 537557.89,
+        "igst": 0.0,
+        "cgst": 48380.21,
+        "sgst": 48380.21,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "33EHSCX1582M1ZJ",
+      "trdnm": "Supreme Electricals Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/36854",
+        "dt": "04-07-2026",
+        "val": 210819.56,
+        "txval": 178660.64,
+        "igst": 0.0,
+        "cgst": 16079.46,
+        "sgst": 16079.46,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/54102",
+        "dt": "14-07-2026",
+        "val": 208625.64,
+        "txval": 176801.39,
+        "igst": 0.0,
+        "cgst": 15912.12,
+        "sgst": 15912.12,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27LBHCZ9279A1Z0",
+      "trdnm": "Apex Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/12684",
+        "dt": "22-07-2026",
+        "val": 268520.91,
+        "txval": 227560.09,
+        "igst": 0.0,
+        "cgst": 20480.41,
+        "sgst": 20480.41,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08WCTCU2581Q1Z3",
+      "trdnm": "Om Industries Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/68627",
+        "dt": "19-07-2026",
+        "val": 359193.26,
+        "txval": 304401.07,
+        "igst": 0.0,
+        "cgst": 27396.1,
+        "sgst": 27396.1,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/44422",
+        "dt": "06-07-2026",
+        "val": 418522.33,
+        "txval": 354679.94,
+        "igst": 0.0,
+        "cgst": 31921.19,
+        "sgst": 31921.19,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "082026",
+   "gendt": "14-09-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "08WCTCU2581Q1Z3",
+      "trdnm": "Om Industries Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/09385",
+        "dt": "28-08-2026",
+        "val": 222930.4,
+        "txval": 188924.07,
+        "igst": 0.0,
+        "cgst": 17003.17,
+        "sgst": 17003.17,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/44241",
+        "dt": "24-08-2026",
+        "val": 531510.66,
+        "txval": 450432.76,
+        "igst": 0.0,
+        "cgst": 40538.95,
+        "sgst": 40538.95,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24NJBCY3709B1Z4",
+      "trdnm": "Orient Packaging LLP",
+      "inv": [
+       {
+        "inum": "S/83203",
+        "dt": "03-08-2026",
+        "val": 449105.58,
+        "txval": 380597.95,
+        "igst": 0.0,
+        "cgst": 34253.82,
+        "sgst": 34253.82,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/72126",
+        "dt": "22-08-2026",
+        "val": 335586.39,
+        "txval": 284395.25,
+        "igst": 0.0,
+        "cgst": 25595.57,
+        "sgst": 25595.57,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36XYECH1564W1Z3",
+      "trdnm": "Vardhman Fasteners",
+      "inv": [
+       {
+        "inum": "S/74072",
+        "dt": "30-08-2026",
+        "val": 560866.96,
+        "txval": 475310.98,
+        "igst": 0.0,
+        "cgst": 42777.99,
+        "sgst": 42777.99,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "092026",
+   "gendt": "14-10-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27LBHCZ9279A1Z0",
+      "trdnm": "Apex Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/83011",
+        "dt": "13-09-2026",
+        "val": 332684.16,
+        "txval": 281935.73,
+        "igst": 0.0,
+        "cgst": 25374.22,
+        "sgst": 25374.22,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/66230",
+        "dt": "03-09-2026",
+        "val": 191240.43,
+        "txval": 162068.16,
+        "igst": 0.0,
+        "cgst": 14586.14,
+        "sgst": 14586.14,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27GLECL1925B1ZH",
+      "trdnm": "Krishna Hardware Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/39622",
+        "dt": "10-09-2026",
+        "val": 330493.36,
+        "txval": 280079.12,
+        "igst": 0.0,
+        "cgst": 25207.12,
+        "sgst": 25207.12,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/08410",
+        "dt": "18-09-2026",
+        "val": 289820.52,
+        "txval": 245610.61,
+        "igst": 0.0,
+        "cgst": 22104.96,
+        "sgst": 22104.96,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/39773",
+        "dt": "09-09-2026",
+        "val": 243658.85,
+        "txval": 206490.55,
+        "igst": 0.0,
+        "cgst": 18584.15,
+        "sgst": 18584.15,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36XYECH1564W1Z3",
+      "trdnm": "Vardhman Fasteners",
+      "inv": [
+       {
+        "inum": "S/03642",
+        "dt": "14-09-2026",
+        "val": 165173.3,
+        "txval": 139977.37,
+        "igst": 0.0,
+        "cgst": 12597.97,
+        "sgst": 12597.97,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/09554",
+        "dt": "16-09-2026",
+        "val": 182664.66,
+        "txval": 154800.56,
+        "igst": 0.0,
+        "cgst": 13932.05,
+        "sgst": 13932.05,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24NJBCY3709B1Z4",
+      "trdnm": "Orient Packaging LLP",
+      "inv": [
+       {
+        "inum": "S/95912",
+        "dt": "14-09-2026",
+        "val": 187825.78,
+        "txval": 159174.39,
+        "igst": 0.0,
+        "cgst": 14325.69,
+        "sgst": 14325.69,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/64519",
+        "dt": "06-09-2026",
+        "val": 176438.96,
+        "txval": 149524.54,
+        "igst": 0.0,
+        "cgst": 13457.21,
+        "sgst": 13457.21,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "29WABPT5606U1Z7",
+   "rtnprd": "102026",
+   "gendt": "14-11-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27LBHCZ9279A1Z0",
+      "trdnm": "Apex Polymers & Co",
+      "inv": [
+       {
+        "inum": "S/79283",
+        "dt": "21-10-2026",
+        "val": 165859.01,
+        "txval": 140558.48,
+        "igst": 0.0,
+        "cgst": 12650.26,
+        "sgst": 12650.26,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/72726",
+        "dt": "29-10-2026",
+        "val": 122384.35,
+        "txval": 103715.55,
+        "igst": 0.0,
+        "cgst": 9334.4,
+        "sgst": 9334.4,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/97548",
+        "dt": "10-10-2026",
+        "val": 329970.27,
+        "txval": 279635.82,
+        "igst": 0.0,
+        "cgst": 25167.22,
+        "sgst": 25167.22,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "36XYECH1564W1Z3",
+      "trdnm": "Vardhman Fasteners",
+      "inv": [
+       {
+        "inum": "S/38145",
+        "dt": "01-10-2026",
+        "val": 284457.24,
+        "txval": 241065.46,
+        "igst": 0.0,
+        "cgst": 21695.89,
+        "sgst": 21695.89,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/30015",
+        "dt": "17-10-2026",
+        "val": 110119.12,
+        "txval": 93321.29,
+        "igst": 0.0,
+        "cgst": 8398.92,
+        "sgst": 8398.92,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/86872",
+        "dt": "07-10-2026",
+        "val": 328697.32,
+        "txval": 278557.05,
+        "igst": 0.0,
+        "cgst": 25070.13,
+        "sgst": 25070.13,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24NJBCY3709B1Z4",
+      "trdnm": "Orient Packaging LLP",
+      "inv": [
+       {
+        "inum": "S/17982",
+        "dt": "31-10-2026",
+        "val": 217684.5,
+        "txval": 184478.39,
+        "igst": 0.0,
+        "cgst": 16603.06,
+        "sgst": 16603.06,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "08WCTCU2581Q1Z3",
+      "trdnm": "Om Industries Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/79787",
+        "dt": "06-10-2026",
+        "val": 364115.43,
+        "txval": 308572.4,
+        "igst": 0.0,
+        "cgst": 27771.51,
+        "sgst": 27771.51,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/83165",
+        "dt": "12-10-2026",
+        "val": 176712.75,
+        "txval": 149756.57,
+        "igst": 0.0,
+        "cgst": 13478.09,
+        "sgst": 13478.09,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160169.49,
+       "sgst": 160169.49,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,1994 @@
+[
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "052026",
+  "filing_date": "2026-06-11",
+  "b2b": [
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2605/0001",
+      "idt": "21-05-2026",
+      "val": 130517.65,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 110608.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9954.74,
+         "samt": 9954.74,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0003",
+      "idt": "11-05-2026",
+      "val": 212459.57,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 180050.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16204.55,
+         "samt": 16204.55,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19WSDCN4174Q1ZE",
+    "x_trdnm": "National Polymers & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/0002",
+      "idt": "27-05-2026",
+      "val": 196473.49,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 166502.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14985.26,
+         "samt": 14985.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0006",
+      "idt": "13-05-2026",
+      "val": 196690.55,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 166686.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15001.82,
+         "samt": 15001.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0007",
+      "idt": "05-05-2026",
+      "val": 154956.73,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 131319.26,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11818.74,
+         "samt": 11818.74,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0016",
+      "idt": "24-05-2026",
+      "val": 68496.22,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 58047.64,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5224.29,
+         "samt": 5224.29,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24SNQCP3742U1ZH",
+    "x_trdnm": "Mahalaxmi Textiles & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/0004",
+      "idt": "05-05-2026",
+      "val": 219585.46,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 186089.37,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16748.04,
+         "samt": 16748.04,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0008",
+      "idt": "04-05-2026",
+      "val": 220881.91,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 187188.06,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16846.92,
+         "samt": 16846.92,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/0005",
+      "idt": "26-05-2026",
+      "val": 59367.31,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 50311.28,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 4528.02,
+         "samt": 4528.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0011",
+      "idt": "05-05-2026",
+      "val": 67596.84,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 57285.46,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5155.69,
+         "samt": 5155.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0012",
+      "idt": "25-05-2026",
+      "val": 214307.68,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 181616.68,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16345.5,
+         "samt": 16345.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0014",
+      "idt": "14-05-2026",
+      "val": 128256.55,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 108691.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9782.28,
+         "samt": 9782.28,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09YFTCU1962C1ZE",
+    "x_trdnm": "Precision Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0009",
+      "idt": "16-05-2026",
+      "val": 104677.39,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 88709.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7983.87,
+         "samt": 7983.87,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0013",
+      "idt": "10-05-2026",
+      "val": 206418.12,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 174930.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15743.75,
+         "samt": 15743.75,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2605/0010",
+      "idt": "20-05-2026",
+      "val": 61062.59,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 51747.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 4657.31,
+         "samt": 4657.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0017",
+      "idt": "21-05-2026",
+      "val": 213678.06,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 181083.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16297.48,
+         "samt": 16297.48,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36JCACT7323M1ZA",
+    "x_trdnm": "Balaji Fasteners LLP",
+    "inv": [
+     {
+      "inum": "INV/2605/0015",
+      "idt": "04-05-2026",
+      "val": 144573.91,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 122520.26,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11026.83,
+         "samt": 11026.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "062026",
+  "filing_date": "2026-07-10",
+  "b2b": [
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2606/0018",
+      "idt": "03-06-2026",
+      "val": 416518.32,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 352981.63,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 31768.35,
+         "samt": 31768.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0020",
+      "idt": "10-06-2026",
+      "val": 156828.7,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 132905.68,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11961.51,
+         "samt": 11961.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0025",
+      "idt": "14-06-2026",
+      "val": 330087.57,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 279735.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25176.17,
+         "samt": 25176.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2606/0019",
+      "idt": "14-06-2026",
+      "val": 419883.32,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 355833.32,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 32025.0,
+         "samt": 32025.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0022",
+      "idt": "01-06-2026",
+      "val": 134152.84,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 113688.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10232.0,
+         "samt": 10232.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2606/0021",
+      "idt": "20-06-2026",
+      "val": 179416.69,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152048.04,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13684.33,
+         "samt": 13684.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09YFTCU1962C1ZE",
+    "x_trdnm": "Precision Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0023",
+      "idt": "19-06-2026",
+      "val": 368314.39,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 312130.84,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 28091.78,
+         "samt": 28091.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19WSDCN4174Q1ZE",
+    "x_trdnm": "National Polymers & Co",
+    "inv": [
+     {
+      "inum": "INV/2606/0024",
+      "idt": "25-06-2026",
+      "val": 438767.32,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 371836.71,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 33465.31,
+         "samt": 33465.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0026",
+      "idt": "10-06-2026",
+      "val": 156030.85,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 132229.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11900.66,
+         "samt": 11900.66,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "072026",
+  "filing_date": "2026-08-09",
+  "b2b": [
+   {
+    "ctin": "24SNQCP3742U1ZH",
+    "x_trdnm": "Mahalaxmi Textiles & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0027",
+      "idt": "30-07-2026",
+      "val": 95768.55,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 81159.79,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7304.38,
+         "samt": 7304.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0028",
+      "idt": "17-07-2026",
+      "val": 104666.21,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 88700.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7983.02,
+         "samt": 7983.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0030",
+      "idt": "26-07-2026",
+      "val": 151264.46,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 128190.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11537.12,
+         "samt": 11537.12,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0033",
+      "idt": "09-07-2026",
+      "val": 142954.23,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 121147.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10903.29,
+         "samt": 10903.29,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0029",
+      "idt": "13-07-2026",
+      "val": 284101.35,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 240763.86,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21668.74,
+         "samt": 21668.74,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0032",
+      "idt": "04-07-2026",
+      "val": 163957.45,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 138946.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12505.23,
+         "samt": 12505.23,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0034",
+      "idt": "25-07-2026",
+      "val": 222167.34,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 188277.41,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16944.97,
+         "samt": 16944.97,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0039",
+      "idt": "04-07-2026",
+      "val": 281702.86,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 238731.24,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21485.81,
+         "samt": 21485.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0040",
+      "idt": "14-07-2026",
+      "val": 237108.67,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 200939.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18084.56,
+         "samt": 18084.56,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2607/0031",
+      "idt": "05-07-2026",
+      "val": 254508.16,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 215684.88,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19411.64,
+         "samt": 19411.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19WSDCN4174Q1ZE",
+    "x_trdnm": "National Polymers & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0035",
+      "idt": "01-07-2026",
+      "val": 219806.72,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 186276.88,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16764.92,
+         "samt": 16764.92,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0037",
+      "idt": "12-07-2026",
+      "val": 113407.03,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 96107.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8649.69,
+         "samt": 8649.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0036",
+      "idt": "20-07-2026",
+      "val": 137673.96,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 116672.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10500.56,
+         "samt": 10500.56,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23MYMCB6380M1Z4",
+    "x_trdnm": "Unique Chemicals & Co",
+    "inv": [
+     {
+      "inum": "INV/2607/0038",
+      "idt": "28-07-2026",
+      "val": 190912.99,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 161790.67,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14561.16,
+         "samt": 14561.16,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "082026",
+  "filing_date": "2026-09-11",
+  "b2b": [
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2608/0041",
+      "idt": "20-08-2026",
+      "val": 335630.83,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 284432.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25598.96,
+         "samt": 25598.96,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0046",
+      "idt": "23-08-2026",
+      "val": 80540.49,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 68254.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6142.92,
+         "samt": 6142.92,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0048",
+      "idt": "17-08-2026",
+      "val": 338189.26,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 286601.07,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25794.1,
+         "samt": 25794.1,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0050",
+      "idt": "15-08-2026",
+      "val": 125728.65,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 106549.7,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9589.48,
+         "samt": 9589.48,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0042",
+      "idt": "26-08-2026",
+      "val": 146000.56,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 123729.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11135.64,
+         "samt": 11135.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23MYMCB6380M1Z4",
+    "x_trdnm": "Unique Chemicals & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0043",
+      "idt": "16-08-2026",
+      "val": 220706.65,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 187039.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16833.56,
+         "samt": 16833.56,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "19WSDCN4174Q1ZE",
+    "x_trdnm": "National Polymers & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0044",
+      "idt": "12-08-2026",
+      "val": 88246.29,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 74784.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6730.65,
+         "samt": 6730.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0047",
+      "idt": "04-08-2026",
+      "val": 87903.44,
+      "pos": "19",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 74494.44,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6704.5,
+         "samt": 6704.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36JCACT7323M1ZA",
+    "x_trdnm": "Balaji Fasteners LLP",
+    "inv": [
+     {
+      "inum": "INV/2608/0045",
+      "idt": "23-08-2026",
+      "val": 131546.85,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 111480.38,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10033.24,
+         "samt": 10033.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0051",
+      "idt": "27-08-2026",
+      "val": 148819.3,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 126118.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11350.62,
+         "samt": 11350.62,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24SNQCP3742U1ZH",
+    "x_trdnm": "Mahalaxmi Textiles & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0049",
+      "idt": "22-08-2026",
+      "val": 176930.6,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 149941.19,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13494.7,
+         "samt": 13494.7,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0052",
+      "idt": "03-08-2026",
+      "val": 180083.73,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152613.33,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13735.2,
+         "samt": 13735.2,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2608/0053",
+      "idt": "16-08-2026",
+      "val": 326380.08,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 276593.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24893.4,
+         "samt": 24893.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0054",
+      "idt": "29-08-2026",
+      "val": 213293.26,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 180757.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16268.13,
+         "samt": 16268.13,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "092026",
+  "filing_date": "2026-10-09",
+  "b2b": [
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2609/0055",
+      "idt": "08-09-2026",
+      "val": 137414.43,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 116452.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10480.76,
+         "samt": 10480.76,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0059",
+      "idt": "02-09-2026",
+      "val": 248238.81,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 210371.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18933.47,
+         "samt": 18933.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24SNQCP3742U1ZH",
+    "x_trdnm": "Mahalaxmi Textiles & Co",
+    "inv": [
+     {
+      "inum": "INV/2609/0056",
+      "idt": "25-09-2026",
+      "val": 65026.12,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 55106.88,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 4959.62,
+         "samt": 4959.62,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "36JCACT7323M1ZA",
+    "x_trdnm": "Balaji Fasteners LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0057",
+      "idt": "13-09-2026",
+      "val": 150558.88,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 127592.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11483.31,
+         "samt": 11483.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0062",
+      "idt": "14-09-2026",
+      "val": 118315.31,
+      "pos": "36",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 100267.21,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9024.05,
+         "samt": 9024.05,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2609/0058",
+      "idt": "24-09-2026",
+      "val": 243279.73,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 206169.26,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18555.24,
+         "samt": 18555.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0061",
+      "idt": "03-09-2026",
+      "val": 62497.74,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 52964.19,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 4766.77,
+         "samt": 4766.77,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0065",
+      "idt": "30-09-2026",
+      "val": 155946.39,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 132157.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11894.22,
+         "samt": 11894.22,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2609/0060",
+      "idt": "11-09-2026",
+      "val": 248106.23,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 210259.52,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18923.35,
+         "samt": 18923.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0064",
+      "idt": "26-09-2026",
+      "val": 255753.57,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 216740.31,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19506.63,
+         "samt": 19506.63,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0066",
+      "idt": "07-09-2026",
+      "val": 139208.79,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 117973.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10617.62,
+         "samt": 10617.62,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0067",
+      "idt": "20-09-2026",
+      "val": 163169.54,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 138279.27,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12445.14,
+         "samt": 12445.14,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "09YFTCU1962C1ZE",
+    "x_trdnm": "Precision Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/0063",
+      "idt": "25-09-2026",
+      "val": 246715.26,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 209080.73,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18817.26,
+         "samt": 18817.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0068",
+      "idt": "23-09-2026",
+      "val": 104264.16,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 88359.46,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7952.35,
+         "samt": 7952.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0069",
+      "idt": "15-09-2026",
+      "val": 192516.75,
+      "pos": "09",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 163149.79,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14683.48,
+         "samt": 14683.48,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24XVZCM2329Y1Z9",
+    "x_trdnm": "Vinayak Impex",
+    "inv": [
+     {
+      "inum": "INV/2609/0070",
+      "idt": "08-09-2026",
+      "val": 68988.28,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 58464.64,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5261.82,
+         "samt": 5261.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "fp": "102026",
+  "filing_date": "2026-11-08",
+  "b2b": [
+   {
+    "ctin": "27CFTCC4378G1ZA",
+    "x_trdnm": "National Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0071",
+      "idt": "10-10-2026",
+      "val": 224093.33,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 189909.6,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17091.87,
+         "samt": 17091.87,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0074",
+      "idt": "13-10-2026",
+      "val": 229162.07,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 194205.14,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17478.47,
+         "samt": 17478.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0075",
+      "idt": "01-10-2026",
+      "val": 131968.06,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 111837.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10065.36,
+         "samt": 10065.36,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0076",
+      "idt": "08-10-2026",
+      "val": 192581.18,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 163204.39,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14688.4,
+         "samt": 14688.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0081",
+      "idt": "24-10-2026",
+      "val": 230865.75,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 195648.94,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17608.4,
+         "samt": 17608.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08UYVCM5853B1ZB",
+    "x_trdnm": "Mahalaxmi Logistics & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0072",
+      "idt": "04-10-2026",
+      "val": 107551.29,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 91145.16,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8203.07,
+         "samt": 8203.07,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24DNFCH5960L1Z1",
+    "x_trdnm": "Precision Steel Works",
+    "inv": [
+     {
+      "inum": "INV/2610/0073",
+      "idt": "14-10-2026",
+      "val": 264938.17,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 224523.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20207.15,
+         "samt": 20207.15,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0078",
+      "idt": "14-10-2026",
+      "val": 179397.15,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 152031.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13682.83,
+         "samt": 13682.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0080",
+      "idt": "31-10-2026",
+      "val": 252933.42,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 214350.36,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19291.53,
+         "samt": 19291.53,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24SNQCP3742U1ZH",
+    "x_trdnm": "Mahalaxmi Textiles & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0077",
+      "idt": "11-10-2026",
+      "val": 266138.44,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 225541.05,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20298.69,
+         "samt": 20298.69,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "23MYMCB6380M1Z4",
+    "x_trdnm": "Unique Chemicals & Co",
+    "inv": [
+     {
+      "inum": "INV/2610/0079",
+      "idt": "21-10-2026",
+      "val": 231703.89,
+      "pos": "23",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 196359.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17672.33,
+         "samt": 17672.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24XVZCM2329Y1Z9",
+    "x_trdnm": "Vinayak Impex",
+    "inv": [
+     {
+      "inum": "INV/2610/0082",
+      "idt": "08-10-2026",
+      "val": 288667.28,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 244633.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22016.99,
+         "samt": 22016.99,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

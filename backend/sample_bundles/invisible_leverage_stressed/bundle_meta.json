@@ -1,0 +1,22 @@
+{
+ "key": "invisible_leverage_stressed",
+ "name": "Shetty Precision Fabricators",
+ "city": "Bengaluru",
+ "sector": "Fabrication",
+ "constitution": "Proprietorship",
+ "gstin": "29WABPT5606U1Z7",
+ "pan": "WABPT5606U",
+ "bank": "KOTAK",
+ "opening_balance": 1267091.66,
+ "period": [
+  "2026-05-01",
+  "2026-10-31"
+ ],
+ "synthetic": true,
+ "truth": {
+  "stress_label": 1,
+  "circular": false,
+  "tampered_pdf": true,
+  "top_buyer_share": 0.68
+ }
+}

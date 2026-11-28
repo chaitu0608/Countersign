@@ -1,0 +1,152 @@
+[
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "052026",
+  "filing_date": "2026-06-18",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.85,
+    "iamt": 0.0,
+    "camt": 198305.09,
+    "samt": 198305.09,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.15,
+     "samt": 122949.15,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "062026",
+  "filing_date": "2026-07-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.83,
+    "iamt": 0.0,
+    "camt": 198305.08,
+    "samt": 198305.08,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.15,
+     "samt": 122949.15,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "072026",
+  "filing_date": "2026-08-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.82,
+    "iamt": 0.0,
+    "camt": 198305.08,
+    "samt": 198305.08,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.16,
+     "samt": 122949.16,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "082026",
+  "filing_date": "2026-09-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.82,
+    "iamt": 0.0,
+    "camt": 198305.08,
+    "samt": 198305.08,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.14,
+     "samt": 122949.14,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "092026",
+  "filing_date": "2026-10-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.82,
+    "iamt": 0.0,
+    "camt": 198305.08,
+    "samt": 198305.08,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.15,
+     "samt": 122949.15,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "27LVBCU3405P1ZE",
+  "ret_period": "102026",
+  "filing_date": "2026-11-19",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2203389.85,
+    "iamt": 0.0,
+    "camt": 198305.09,
+    "samt": 198305.09,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 122949.15,
+     "samt": 122949.15,
+     "csamt": 0.0
+    }
+   ]
+  }
+ }
+]

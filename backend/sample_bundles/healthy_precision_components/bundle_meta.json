@@ -1,0 +1,22 @@
+{
+ "key": "healthy_precision_components",
+ "name": "Kulkarni Precision Components Pvt Ltd",
+ "city": "Pune",
+ "sector": "Auto components",
+ "constitution": "Pvt Ltd",
+ "gstin": "27LVBCU3405P1ZE",
+ "pan": "LVBCU3405P",
+ "bank": "SBI",
+ "opening_balance": 1002597.76,
+ "period": [
+  "2026-05-01",
+  "2026-10-31"
+ ],
+ "synthetic": true,
+ "truth": {
+  "stress_label": 0,
+  "circular": false,
+  "tampered_pdf": false,
+  "top_buyer_share": 0.24
+ }
+}

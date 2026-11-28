@@ -1,0 +1,968 @@
+[
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "052026",
+   "gendt": "14-06-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/58486",
+        "dt": "27-05-2026",
+        "val": 369165.34,
+        "txval": 312851.98,
+        "igst": 0.0,
+        "cgst": 28156.68,
+        "sgst": 28156.68,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/26532",
+        "dt": "07-05-2026",
+        "val": 221208.29,
+        "txval": 187464.65,
+        "igst": 0.0,
+        "cgst": 16871.82,
+        "sgst": 16871.82,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/98387",
+        "dt": "02-05-2026",
+        "val": 239526.32,
+        "txval": 202988.41,
+        "igst": 0.0,
+        "cgst": 18268.96,
+        "sgst": 18268.96,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/07428",
+        "dt": "18-05-2026",
+        "val": 164802.48,
+        "txval": 139663.12,
+        "igst": 0.0,
+        "cgst": 12569.68,
+        "sgst": 12569.68,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/02274",
+        "dt": "18-05-2026",
+        "val": 200920.55,
+        "txval": 170271.65,
+        "igst": 0.0,
+        "cgst": 15324.45,
+        "sgst": 15324.45,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/72512",
+        "dt": "22-05-2026",
+        "val": 300653.45,
+        "txval": 254791.06,
+        "igst": 0.0,
+        "cgst": 22931.19,
+        "sgst": 22931.19,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27MSPCJ2722W1Z2",
+      "trdnm": "Navkar Impex & Co",
+      "inv": [
+       {
+        "inum": "S/63713",
+        "dt": "20-05-2026",
+        "val": 226392.91,
+        "txval": 191858.4,
+        "igst": 0.0,
+        "cgst": 17267.26,
+        "sgst": 17267.26,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/30221",
+        "dt": "23-05-2026",
+        "val": 161326.44,
+        "txval": 136717.32,
+        "igst": 0.0,
+        "cgst": 12304.56,
+        "sgst": 12304.56,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27NWBCS1353P1Z4",
+      "trdnm": "Bharat Auto Components Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/93477",
+        "dt": "09-05-2026",
+        "val": 224004.21,
+        "txval": 189834.08,
+        "igst": 0.0,
+        "cgst": 17085.06,
+        "sgst": 17085.06,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.66,
+       "sgst": 160779.66,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "062026",
+   "gendt": "14-07-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/46849",
+        "dt": "10-06-2026",
+        "val": 182608.28,
+        "txval": 154752.78,
+        "igst": 0.0,
+        "cgst": 13927.75,
+        "sgst": 13927.75,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/31589",
+        "dt": "04-06-2026",
+        "val": 345908.96,
+        "txval": 293143.19,
+        "igst": 0.0,
+        "cgst": 26382.88,
+        "sgst": 26382.88,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/60894",
+        "dt": "24-06-2026",
+        "val": 148140.75,
+        "txval": 125543.01,
+        "igst": 0.0,
+        "cgst": 11298.87,
+        "sgst": 11298.87,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "09YHPCR3110K1Z4",
+      "trdnm": "Ganesh Hardware",
+      "inv": [
+       {
+        "inum": "S/93178",
+        "dt": "23-06-2026",
+        "val": 142819.32,
+        "txval": 121033.32,
+        "igst": 0.0,
+        "cgst": 10893.0,
+        "sgst": 10893.0,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27NWBCS1353P1Z4",
+      "trdnm": "Bharat Auto Components Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/10892",
+        "dt": "14-06-2026",
+        "val": 371358.08,
+        "txval": 314710.24,
+        "igst": 0.0,
+        "cgst": 28323.92,
+        "sgst": 28323.92,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/17887",
+        "dt": "04-06-2026",
+        "val": 349325.69,
+        "txval": 296038.72,
+        "igst": 0.0,
+        "cgst": 26643.49,
+        "sgst": 26643.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27MSPCJ2722W1Z2",
+      "trdnm": "Navkar Impex & Co",
+      "inv": [
+       {
+        "inum": "S/09086",
+        "dt": "14-06-2026",
+        "val": 423178.95,
+        "txval": 358626.23,
+        "igst": 0.0,
+        "cgst": 32276.36,
+        "sgst": 32276.36,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/51038",
+        "dt": "27-06-2026",
+        "val": 144659.95,
+        "txval": 122593.18,
+        "igst": 0.0,
+        "cgst": 11033.39,
+        "sgst": 11033.39,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.65,
+       "sgst": 160779.65,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "072026",
+   "gendt": "14-08-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/09244",
+        "dt": "04-07-2026",
+        "val": 247335.07,
+        "txval": 209605.99,
+        "igst": 0.0,
+        "cgst": 18864.54,
+        "sgst": 18864.54,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/13503",
+        "dt": "10-07-2026",
+        "val": 110957.78,
+        "txval": 94032.02,
+        "igst": 0.0,
+        "cgst": 8462.88,
+        "sgst": 8462.88,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/91753",
+        "dt": "04-07-2026",
+        "val": 390531.69,
+        "txval": 330959.06,
+        "igst": 0.0,
+        "cgst": 29786.31,
+        "sgst": 29786.31,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/81781",
+        "dt": "18-07-2026",
+        "val": 118974.03,
+        "txval": 100825.45,
+        "igst": 0.0,
+        "cgst": 9074.29,
+        "sgst": 9074.29,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27MSPCJ2722W1Z2",
+      "trdnm": "Navkar Impex & Co",
+      "inv": [
+       {
+        "inum": "S/90813",
+        "dt": "20-07-2026",
+        "val": 397780.75,
+        "txval": 337102.33,
+        "igst": 0.0,
+        "cgst": 30339.21,
+        "sgst": 30339.21,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/66030",
+        "dt": "15-07-2026",
+        "val": 394713.02,
+        "txval": 334502.56,
+        "igst": 0.0,
+        "cgst": 30105.23,
+        "sgst": 30105.23,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/40358",
+        "dt": "19-07-2026",
+        "val": 157081.48,
+        "txval": 133119.9,
+        "igst": 0.0,
+        "cgst": 11980.79,
+        "sgst": 11980.79,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "09YHPCR3110K1Z4",
+      "trdnm": "Ganesh Hardware",
+      "inv": [
+       {
+        "inum": "S/50623",
+        "dt": "17-07-2026",
+        "val": 135625.88,
+        "txval": 114937.19,
+        "igst": 0.0,
+        "cgst": 10344.34,
+        "sgst": 10344.34,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/69384",
+        "dt": "08-07-2026",
+        "val": 155000.29,
+        "txval": 131356.18,
+        "igst": 0.0,
+        "cgst": 11822.06,
+        "sgst": 11822.06,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.65,
+       "sgst": 160779.65,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "082026",
+   "gendt": "14-09-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/99221",
+        "dt": "02-08-2026",
+        "val": 136204.84,
+        "txval": 115427.83,
+        "igst": 0.0,
+        "cgst": 10388.5,
+        "sgst": 10388.5,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/62875",
+        "dt": "28-08-2026",
+        "val": 227625.49,
+        "txval": 192902.96,
+        "igst": 0.0,
+        "cgst": 17361.26,
+        "sgst": 17361.26,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "09YHPCR3110K1Z4",
+      "trdnm": "Ganesh Hardware",
+      "inv": [
+       {
+        "inum": "S/28619",
+        "dt": "18-08-2026",
+        "val": 198377.01,
+        "txval": 168116.11,
+        "igst": 0.0,
+        "cgst": 15130.45,
+        "sgst": 15130.45,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/03256",
+        "dt": "06-08-2026",
+        "val": 209007.7,
+        "txval": 177125.17,
+        "igst": 0.0,
+        "cgst": 15941.26,
+        "sgst": 15941.26,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/80364",
+        "dt": "25-08-2026",
+        "val": 136797.2,
+        "txval": 115929.83,
+        "igst": 0.0,
+        "cgst": 10433.68,
+        "sgst": 10433.68,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/61999",
+        "dt": "18-08-2026",
+        "val": 123747.77,
+        "txval": 104870.99,
+        "igst": 0.0,
+        "cgst": 9438.39,
+        "sgst": 9438.39,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/70832",
+        "dt": "26-08-2026",
+        "val": 253280.83,
+        "txval": 214644.77,
+        "igst": 0.0,
+        "cgst": 19318.03,
+        "sgst": 19318.03,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27MSPCJ2722W1Z2",
+      "trdnm": "Navkar Impex & Co",
+      "inv": [
+       {
+        "inum": "S/07725",
+        "dt": "07-08-2026",
+        "val": 82760.94,
+        "txval": 70136.39,
+        "igst": 0.0,
+        "cgst": 6312.27,
+        "sgst": 6312.27,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27NWBCS1353P1Z4",
+      "trdnm": "Bharat Auto Components Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/64348",
+        "dt": "25-08-2026",
+        "val": 181818.28,
+        "txval": 154083.29,
+        "igst": 0.0,
+        "cgst": 13867.5,
+        "sgst": 13867.5,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/12039",
+        "dt": "24-08-2026",
+        "val": 286285.09,
+        "txval": 242614.48,
+        "igst": 0.0,
+        "cgst": 21835.31,
+        "sgst": 21835.31,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/60328",
+        "dt": "15-08-2026",
+        "val": 272094.84,
+        "txval": 230588.85,
+        "igst": 0.0,
+        "cgst": 20752.99,
+        "sgst": 20752.99,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.66,
+       "sgst": 160779.66,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "092026",
+   "gendt": "14-10-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "27NWBCS1353P1Z4",
+      "trdnm": "Bharat Auto Components Pvt Ltd",
+      "inv": [
+       {
+        "inum": "S/55824",
+        "dt": "21-09-2026",
+        "val": 198610.14,
+        "txval": 168313.68,
+        "igst": 0.0,
+        "cgst": 15148.23,
+        "sgst": 15148.23,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "09YHPCR3110K1Z4",
+      "trdnm": "Ganesh Hardware",
+      "inv": [
+       {
+        "inum": "S/56277",
+        "dt": "09-09-2026",
+        "val": 378870.73,
+        "txval": 321076.89,
+        "igst": 0.0,
+        "cgst": 28896.92,
+        "sgst": 28896.92,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/23335",
+        "dt": "22-09-2026",
+        "val": 358691.48,
+        "txval": 303975.83,
+        "igst": 0.0,
+        "cgst": 27357.83,
+        "sgst": 27357.83,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/89196",
+        "dt": "23-09-2026",
+        "val": 470433.17,
+        "txval": 398672.18,
+        "igst": 0.0,
+        "cgst": 35880.5,
+        "sgst": 35880.5,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/13483",
+        "dt": "30-09-2026",
+        "val": 349804.05,
+        "txval": 296444.11,
+        "igst": 0.0,
+        "cgst": 26679.97,
+        "sgst": 26679.97,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/01047",
+        "dt": "24-09-2026",
+        "val": 234580.9,
+        "txval": 198797.37,
+        "igst": 0.0,
+        "cgst": 17891.76,
+        "sgst": 17891.76,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/42298",
+        "dt": "05-09-2026",
+        "val": 117009.53,
+        "txval": 99160.62,
+        "igst": 0.0,
+        "cgst": 8924.45,
+        "sgst": 8924.45,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.66,
+       "sgst": 160779.66,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "gstin": "27KJCPV5110U1ZK",
+   "rtnprd": "102026",
+   "gendt": "14-11-2026",
+   "docdata": {
+    "b2b": [
+     {
+      "ctin": "29PBWCN8195P1Z2",
+      "trdnm": "Shakti Castings",
+      "inv": [
+       {
+        "inum": "S/11558",
+        "dt": "11-10-2026",
+        "val": 168821.03,
+        "txval": 143068.67,
+        "igst": 0.0,
+        "cgst": 12876.18,
+        "sgst": 12876.18,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/13313",
+        "dt": "13-10-2026",
+        "val": 85608.92,
+        "txval": 72549.93,
+        "igst": 0.0,
+        "cgst": 6529.49,
+        "sgst": 6529.49,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27MSPCJ2722W1Z2",
+      "trdnm": "Navkar Impex & Co",
+      "inv": [
+       {
+        "inum": "S/27505",
+        "dt": "14-10-2026",
+        "val": 173132.23,
+        "txval": 146722.23,
+        "igst": 0.0,
+        "cgst": 13205.0,
+        "sgst": 13205.0,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "24RHTCA8577L1Z5",
+      "trdnm": "Unique Synthetics",
+      "inv": [
+       {
+        "inum": "S/39609",
+        "dt": "19-10-2026",
+        "val": 280652.8,
+        "txval": 237841.36,
+        "igst": 0.0,
+        "cgst": 21405.72,
+        "sgst": 21405.72,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/72904",
+        "dt": "06-10-2026",
+        "val": 269468.42,
+        "txval": 228363.07,
+        "igst": 0.0,
+        "cgst": 20552.67,
+        "sgst": 20552.67,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "09YHPCR3110K1Z4",
+      "trdnm": "Ganesh Hardware",
+      "inv": [
+       {
+        "inum": "S/17812",
+        "dt": "09-10-2026",
+        "val": 314952.1,
+        "txval": 266908.56,
+        "igst": 0.0,
+        "cgst": 24021.77,
+        "sgst": 24021.77,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/75186",
+        "dt": "16-10-2026",
+        "val": 314063.27,
+        "txval": 266155.31,
+        "igst": 0.0,
+        "cgst": 23953.98,
+        "sgst": 23953.98,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       },
+       {
+        "inum": "S/54945",
+        "dt": "07-10-2026",
+        "val": 279552.99,
+        "txval": 236909.31,
+        "igst": 0.0,
+        "cgst": 21321.84,
+        "sgst": 21321.84,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     },
+     {
+      "ctin": "27UHSCG2654V1Z7",
+      "trdnm": "Jai Hardware LLP",
+      "inv": [
+       {
+        "inum": "S/55948",
+        "dt": "30-10-2026",
+        "val": 221748.24,
+        "txval": 187922.24,
+        "igst": 0.0,
+        "cgst": 16913.0,
+        "sgst": 16913.0,
+        "cess": 0.0,
+        "itcavl": "Y",
+        "rsn": ""
+       }
+      ]
+     }
+    ]
+   },
+   "itcsumm": {
+    "itcavl": {
+     "nonrevsup": {
+      "b2b": {
+       "igst": 0.0,
+       "cgst": 160779.66,
+       "sgst": 160779.66,
+       "cess": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+]

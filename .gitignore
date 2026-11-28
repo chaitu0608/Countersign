@@ -1,0 +1,33 @@
+.venv/
+.hf/
+.pg/
+.run/
+node_modules/
+frontend/.next/
+frontend/test-results/
+frontend/tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+# generated data and artifacts (regenerate with backend/scripts/*)
+backend/corpus/
+backend/corpus_score_extra/
+backend/storage/
+backend/artifacts/emb_cache/
+backend/artifacts/*.joblib
+backend/artifacts/model_version.json
+# secrets and local state
+backend/artifacts/keys/
+backend/.pytest_ed25519.key
+backend/.pytest_ks.db
+.claude/.stop_attempts
+.claude/last_verify.log
+
+.env
+frontend/.env.local
+
+*.bundle
+dump.rdb
+frontend/dump.rdb
+shots/

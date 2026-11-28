@@ -1,0 +1,22 @@
+{
+ "key": "circular_trading_textile",
+ "name": "Vardhman Synthetics & Impex",
+ "city": "Surat",
+ "sector": "Textiles",
+ "constitution": "Partnership",
+ "gstin": "24WMWFE7183L1ZJ",
+ "pan": "WMWFE7183L",
+ "bank": "SBI",
+ "opening_balance": 398641.93,
+ "period": [
+  "2026-05-01",
+  "2026-10-31"
+ ],
+ "synthetic": true,
+ "truth": {
+  "stress_label": 1,
+  "circular": true,
+  "tampered_pdf": false,
+  "top_buyer_share": 0.3
+ }
+}

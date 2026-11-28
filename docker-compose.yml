@@ -1,0 +1,33 @@
+services:
+  postgres:
+    image: postgres:16
+    environment: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: khatasense }
+    ports: ["5432:5432"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U ks"], interval: 5s, retries: 20 }
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/khatasense
+      REDIS_URL: redis://redis:6379/0
+    command: sh -c "cd backend && alembic upgrade head && cd .. && uvicorn backend.app.api.main:app --host 0.0.0.0 --port 8000"
+    ports: ["8000:8000"]
+    depends_on: { postgres: { condition: service_healthy }, redis: { condition: service_started } }
+    volumes: ["./backend/artifacts:/app/backend/artifacts", "./backend/sample_bundles:/app/backend/sample_bundles", "storage:/app/backend/storage"]
+  worker:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/khatasense
+      REDIS_URL: redis://redis:6379/0
+    command: arq backend.app.worker.WorkerSettings
+    depends_on: [api]
+    volumes: ["./backend/artifacts:/app/backend/artifacts", "./backend/sample_bundles:/app/backend/sample_bundles", "storage:/app/backend/storage"]
+  web:
+    build: { context: frontend }
+    environment: { NEXT_PUBLIC_API_URL: "http://localhost:8000" }
+    ports: ["3000:3000"]
+    depends_on: [api]
+volumes:
+  storage: {}

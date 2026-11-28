@@ -1,0 +1,2045 @@
+[
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "052026",
+  "filing_date": "2026-06-19",
+  "b2b": [
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0001",
+      "idt": "30-05-2026",
+      "val": 161680.06,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 137017.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12331.53,
+         "samt": 12331.53,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0002",
+      "idt": "07-05-2026",
+      "val": 137158.07,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 116235.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10461.21,
+         "samt": 10461.21,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0003",
+      "idt": "06-05-2026",
+      "val": 143031.08,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 121212.78,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10909.15,
+         "samt": 10909.15,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0004",
+      "idt": "23-05-2026",
+      "val": 79975.47,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 67775.82,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6099.82,
+         "samt": 6099.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0005",
+      "idt": "30-05-2026",
+      "val": 143399.2,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 121524.75,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10937.23,
+         "samt": 10937.23,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0006",
+      "idt": "30-05-2026",
+      "val": 135115.26,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 114504.46,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10305.4,
+         "samt": 10305.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0007",
+      "idt": "06-05-2026",
+      "val": 278641.75,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 236137.08,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21252.33,
+         "samt": 21252.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0008",
+      "idt": "20-05-2026",
+      "val": 208984.75,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 177105.72,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15939.51,
+         "samt": 15939.51,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0009",
+      "idt": "02-05-2026",
+      "val": 129190.28,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 109483.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9853.5,
+         "samt": 9853.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0010",
+      "idt": "03-05-2026",
+      "val": 131653.9,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 111571.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10041.4,
+         "samt": 10041.4,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0011",
+      "idt": "12-05-2026",
+      "val": 195247.81,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 165464.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14891.78,
+         "samt": 14891.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0014",
+      "idt": "17-05-2026",
+      "val": 76713.36,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 65011.32,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 5851.02,
+         "samt": 5851.02,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0015",
+      "idt": "18-05-2026",
+      "val": 241118.7,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 204337.88,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18390.41,
+         "samt": 18390.41,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0016",
+      "idt": "10-05-2026",
+      "val": 86113.7,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 72977.71,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6567.99,
+         "samt": 6567.99,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27HEWCK7464H1ZA",
+    "x_trdnm": "Bharat Industries Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0012",
+      "idt": "16-05-2026",
+      "val": 99259.09,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 84117.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7570.61,
+         "samt": 7570.61,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0018",
+      "idt": "29-05-2026",
+      "val": 186656.77,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 158183.7,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14236.53,
+         "samt": 14236.53,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03TBLCK1049M1Z5",
+    "x_trdnm": "Annapurna Electricals",
+    "inv": [
+     {
+      "inum": "INV/2605/0013",
+      "idt": "31-05-2026",
+      "val": 213531.57,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 180958.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16286.31,
+         "samt": 16286.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2605/0017",
+      "idt": "08-05-2026",
+      "val": 239813.06,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 203231.41,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18290.83,
+         "samt": 18290.83,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2605/0019",
+      "idt": "30-05-2026",
+      "val": 112716.11,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 95522.13,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8596.99,
+         "samt": 8596.99,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "062026",
+  "filing_date": "2026-07-28",
+  "b2b": [
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0020",
+      "idt": "18-06-2026",
+      "val": 150486.67,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 127531.08,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11477.8,
+         "samt": 11477.8,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0022",
+      "idt": "08-06-2026",
+      "val": 249194.26,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 211181.58,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19006.34,
+         "samt": 19006.34,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0023",
+      "idt": "09-06-2026",
+      "val": 132418.5,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 112219.07,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10099.72,
+         "samt": 10099.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0026",
+      "idt": "23-06-2026",
+      "val": 134720.13,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 114169.6,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10275.26,
+         "samt": 10275.26,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0027",
+      "idt": "28-06-2026",
+      "val": 190325.4,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 161292.71,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14516.34,
+         "samt": 14516.34,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0029",
+      "idt": "22-06-2026",
+      "val": 233265.56,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 197682.68,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17791.44,
+         "samt": 17791.44,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0030",
+      "idt": "28-06-2026",
+      "val": 158301.92,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 134154.17,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12073.88,
+         "samt": 12073.88,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0032",
+      "idt": "24-06-2026",
+      "val": 251829.9,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 213415.17,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19207.37,
+         "samt": 19207.37,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0033",
+      "idt": "21-06-2026",
+      "val": 113904.49,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 96529.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 8687.63,
+         "samt": 8687.63,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0036",
+      "idt": "21-06-2026",
+      "val": 87396.24,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 74064.61,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6665.81,
+         "samt": 6665.81,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2606/0021",
+      "idt": "19-06-2026",
+      "val": 170911.46,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 144840.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13035.62,
+         "samt": 13035.62,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08VAECM8317P1ZK",
+    "x_trdnm": "Galaxy Polymers LLP",
+    "inv": [
+     {
+      "inum": "INV/2606/0024",
+      "idt": "19-06-2026",
+      "val": 214721.48,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 181967.36,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16377.06,
+         "samt": 16377.06,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0028",
+      "idt": "04-06-2026",
+      "val": 196398.29,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 166439.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14979.53,
+         "samt": 14979.53,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03TBLCK1049M1Z5",
+    "x_trdnm": "Annapurna Electricals",
+    "inv": [
+     {
+      "inum": "INV/2606/0025",
+      "idt": "02-06-2026",
+      "val": 161273.89,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 136672.79,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12300.55,
+         "samt": 12300.55,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0031",
+      "idt": "06-06-2026",
+      "val": 181351.07,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 153687.35,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13831.86,
+         "samt": 13831.86,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0034",
+      "idt": "17-06-2026",
+      "val": 126604.73,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 107292.14,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9656.3,
+         "samt": 9656.3,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0035",
+      "idt": "12-06-2026",
+      "val": 143290.49,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 121432.62,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 10928.93,
+         "samt": 10928.93,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2606/0037",
+      "idt": "30-06-2026",
+      "val": 103605.47,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 87801.25,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7902.11,
+         "samt": 7902.11,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "072026",
+  "filing_date": "2026-08-08",
+  "b2b": [
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0038",
+      "idt": "14-07-2026",
+      "val": 294339.19,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 249439.99,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22449.6,
+         "samt": 22449.6,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0039",
+      "idt": "21-07-2026",
+      "val": 247489.94,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 209737.24,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18876.35,
+         "samt": 18876.35,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0040",
+      "idt": "28-07-2026",
+      "val": 127039.44,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 107660.54,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9689.45,
+         "samt": 9689.45,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0042",
+      "idt": "04-07-2026",
+      "val": 332202.41,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 281527.47,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25337.47,
+         "samt": 25337.47,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0043",
+      "idt": "01-07-2026",
+      "val": 356653.41,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 302248.65,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 27202.38,
+         "samt": 27202.38,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0044",
+      "idt": "14-07-2026",
+      "val": 93329.19,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 79092.53,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7118.33,
+         "samt": 7118.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0045",
+      "idt": "04-07-2026",
+      "val": 188809.78,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 160008.29,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14400.75,
+         "samt": 14400.75,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0048",
+      "idt": "17-07-2026",
+      "val": 118766.68,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 100649.73,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9058.48,
+         "samt": 9058.48,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0049",
+      "idt": "01-07-2026",
+      "val": 356099.37,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 301779.13,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 27160.12,
+         "samt": 27160.12,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27HEWCK7464H1ZA",
+    "x_trdnm": "Bharat Industries Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0041",
+      "idt": "18-07-2026",
+      "val": 244312.19,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 207044.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 18633.98,
+         "samt": 18633.98,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08VAECM8317P1ZK",
+    "x_trdnm": "Galaxy Polymers LLP",
+    "inv": [
+     {
+      "inum": "INV/2607/0046",
+      "idt": "07-07-2026",
+      "val": 209063.21,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 177172.21,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15945.5,
+         "samt": 15945.5,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2607/0050",
+      "idt": "08-07-2026",
+      "val": 270601.09,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 229322.96,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20639.06,
+         "samt": 20639.06,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2607/0047",
+      "idt": "15-07-2026",
+      "val": 161294.12,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 136689.93,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12302.09,
+         "samt": 12302.09,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "082026",
+  "filing_date": "2026-09-15",
+  "b2b": [
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/0051",
+      "idt": "27-08-2026",
+      "val": 499522.97,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 423324.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 38099.21,
+         "samt": 38099.21,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0057",
+      "idt": "06-08-2026",
+      "val": 363227.42,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 307819.85,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 27703.78,
+         "samt": 27703.78,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2608/0052",
+      "idt": "10-08-2026",
+      "val": 219476.91,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 185997.38,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16739.76,
+         "samt": 16739.76,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0053",
+      "idt": "06-08-2026",
+      "val": 307390.74,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 260500.63,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 23445.06,
+         "samt": 23445.06,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0054",
+      "idt": "14-08-2026",
+      "val": 200739.62,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 170118.32,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15310.65,
+         "samt": 15310.65,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0055",
+      "idt": "30-08-2026",
+      "val": 428871.26,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 363450.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 32710.52,
+         "samt": 32710.52,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0056",
+      "idt": "26-08-2026",
+      "val": 534745.59,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 453174.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 40785.68,
+         "samt": 40785.68,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0058",
+      "idt": "04-08-2026",
+      "val": 150996.74,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 127963.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 11516.7,
+         "samt": 11516.7,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2608/0059",
+      "idt": "31-08-2026",
+      "val": 295028.72,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 250024.34,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22502.19,
+         "samt": 22502.19,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "092026",
+  "filing_date": "2026-10-15",
+  "b2b": [
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/0060",
+      "idt": "23-09-2026",
+      "val": 222964.02,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 188952.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 17005.73,
+         "samt": 17005.73,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0061",
+      "idt": "13-09-2026",
+      "val": 123512.28,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 104671.42,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9420.43,
+         "samt": 9420.43,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0063",
+      "idt": "04-09-2026",
+      "val": 182756.75,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 154878.6,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13939.08,
+         "samt": 13939.08,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0066",
+      "idt": "07-09-2026",
+      "val": 90174.51,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 76419.08,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6877.72,
+         "samt": 6877.72,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0069",
+      "idt": "14-09-2026",
+      "val": 204653.51,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 173435.18,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 15609.17,
+         "samt": 15609.17,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0070",
+      "idt": "25-09-2026",
+      "val": 161652.0,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 136993.22,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12329.39,
+         "samt": 12329.39,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0071",
+      "idt": "05-09-2026",
+      "val": 182496.44,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 154658.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13919.22,
+         "samt": 13919.22,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0072",
+      "idt": "24-09-2026",
+      "val": 284247.96,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 240888.1,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21679.93,
+         "samt": 21679.93,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0074",
+      "idt": "26-09-2026",
+      "val": 263812.49,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 223569.91,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20121.29,
+         "samt": 20121.29,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0075",
+      "idt": "18-09-2026",
+      "val": 278168.48,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 235736.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21216.24,
+         "samt": 21216.24,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0076",
+      "idt": "14-09-2026",
+      "val": 123597.4,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 104743.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9426.92,
+         "samt": 9426.92,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "03TBLCK1049M1Z5",
+    "x_trdnm": "Annapurna Electricals",
+    "inv": [
+     {
+      "inum": "INV/2609/0062",
+      "idt": "26-09-2026",
+      "val": 118663.04,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 100561.9,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9050.57,
+         "samt": 9050.57,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0067",
+      "idt": "25-09-2026",
+      "val": 100092.98,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 84824.56,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7634.21,
+         "samt": 7634.21,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0068",
+      "idt": "06-09-2026",
+      "val": 263500.37,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 223305.4,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 20097.49,
+         "samt": 20097.49,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "08VAECM8317P1ZK",
+    "x_trdnm": "Galaxy Polymers LLP",
+    "inv": [
+     {
+      "inum": "INV/2609/0064",
+      "idt": "30-09-2026",
+      "val": 131052.63,
+      "pos": "08",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 111061.55,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9995.54,
+         "samt": 9995.54,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2609/0065",
+      "idt": "11-09-2026",
+      "val": 183494.13,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 155503.5,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13995.32,
+         "samt": 13995.32,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2609/0073",
+      "idt": "03-09-2026",
+      "val": 85160.99,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 72170.33,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 6495.33,
+         "samt": 6495.33,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "fp": "102026",
+  "filing_date": "2026-12-06",
+  "b2b": [
+   {
+    "ctin": "03TBLCK1049M1Z5",
+    "x_trdnm": "Annapurna Electricals",
+    "inv": [
+     {
+      "inum": "INV/2610/0077",
+      "idt": "07-10-2026",
+      "val": 334395.35,
+      "pos": "03",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 283385.89,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 25504.73,
+         "samt": 25504.73,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24NULCR6667F1ZC",
+    "x_trdnm": "Royal Hardware Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0078",
+      "idt": "21-10-2026",
+      "val": 287753.66,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 243859.03,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 21947.31,
+         "samt": 21947.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0079",
+      "idt": "16-10-2026",
+      "val": 255536.59,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 216556.43,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 19490.08,
+         "samt": 19490.08,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0081",
+      "idt": "06-10-2026",
+      "val": 309422.23,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 262222.23,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 23600.0,
+         "samt": 23600.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0082",
+      "idt": "18-10-2026",
+      "val": 103264.73,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 87512.48,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 7876.12,
+         "samt": 7876.12,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0084",
+      "idt": "12-10-2026",
+      "val": 322371.28,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 273196.0,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 24587.64,
+         "samt": 24587.64,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0085",
+      "idt": "04-10-2026",
+      "val": 187440.42,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 158847.81,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 14296.31,
+         "samt": 14296.31,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0086",
+      "idt": "20-10-2026",
+      "val": 158211.41,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 134077.47,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 12066.97,
+         "samt": 12066.97,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0087",
+      "idt": "06-10-2026",
+      "val": 222086.47,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 188208.87,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16938.8,
+         "samt": 16938.8,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "24JSFCD4286F1ZB",
+    "x_trdnm": "Royal Fasteners Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0080",
+      "idt": "29-10-2026",
+      "val": 297410.09,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 252042.45,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 22683.82,
+         "samt": 22683.82,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0088",
+      "idt": "20-10-2026",
+      "val": 212452.56,
+      "pos": "24",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 180044.54,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 16204.01,
+         "samt": 16204.01,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ctin": "27HEWCK7464H1ZA",
+    "x_trdnm": "Bharat Industries Pvt Ltd",
+    "inv": [
+     {
+      "inum": "INV/2610/0083",
+      "idt": "31-10-2026",
+      "val": 128842.88,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 109188.88,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 9827.0,
+         "samt": 9827.0,
+         "csamt": 0.0
+        }
+       }
+      ]
+     },
+     {
+      "inum": "INV/2610/0089",
+      "idt": "29-10-2026",
+      "val": 180812.36,
+      "pos": "27",
+      "rchrg": "N",
+      "inv_typ": "R",
+      "itms": [
+       {
+        "num": 1,
+        "itm_det": {
+         "txval": 153230.81,
+         "rt": 18,
+         "iamt": 0.0,
+         "camt": 13790.77,
+         "samt": 13790.77,
+         "csamt": 0.0
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

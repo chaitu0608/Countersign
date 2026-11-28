@@ -1,0 +1,152 @@
+[
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "052026",
+  "filing_date": "2026-06-30",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.88,
+    "iamt": 0.0,
+    "camt": 228813.55,
+    "samt": 228813.55,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.97,
+     "samt": 168177.97,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "062026",
+  "filing_date": "2026-08-14",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.86,
+    "iamt": 0.0,
+    "camt": 228813.54,
+    "samt": 228813.54,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.96,
+     "samt": 168177.96,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "072026",
+  "filing_date": "2026-08-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.9,
+    "iamt": 0.0,
+    "camt": 228813.56,
+    "samt": 228813.56,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.97,
+     "samt": 168177.97,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "082026",
+  "filing_date": "2026-10-01",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.86,
+    "iamt": 0.0,
+    "camt": 228813.55,
+    "samt": 228813.55,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.96,
+     "samt": 168177.96,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "092026",
+  "filing_date": "2026-11-11",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.87,
+    "iamt": 0.0,
+    "camt": 228813.55,
+    "samt": 228813.55,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.97,
+     "samt": 168177.97,
+     "csamt": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "gstin": "29WABPT5606U1Z7",
+  "ret_period": "102026",
+  "filing_date": "2026-12-17",
+  "sup_details": {
+   "osup_det": {
+    "txval": 2542372.89,
+    "iamt": 0.0,
+    "camt": 228813.57,
+    "samt": 228813.57,
+    "csamt": 0.0
+   }
+  },
+  "itc_elg": {
+   "itc_avl": [
+    {
+     "ty": "OTH",
+     "iamt": 0.0,
+     "camt": 168177.96,
+     "samt": 168177.96,
+     "csamt": 0.0
+    }
+   ]
+  }
+ }
+]
