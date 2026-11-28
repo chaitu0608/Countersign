@@ -12,7 +12,7 @@ function watch(page: Page) {
 }
 
 async function launchDemo(page: Page, key: string): Promise<string> {
-  await page.goto("/");
+  await page.goto("/cases");
   await page.getByTestId(`launch-${key}`).click();
   await page.waitForURL(/\/cases\/[0-9a-f-]{36}$/);
   const id = page.url().split("/cases/")[1];
@@ -113,7 +113,14 @@ test("tampered stressed case end to end, then circular network and passport tamp
   await run("agents");
   await expect(page.getByTestId("console")).toContainText("Risk Agent");
 
-  // 11. API sanity from the test runner and global error budget
+  // 11. Landing page: live telemetry and point cloud
+  await page.goto("/");
+  await expect(page.getByTestId("ledger-cloud")).toBeVisible();
+  await expect(page.getByTestId("telemetry")).not.toContainText("—");
+  await page.getByTestId("landing-open-app").click();
+  await expect(page).toHaveURL(/\/cases$/);
+
+  // 12. API sanity from the test runner and global error budget
   const health = await page.request.get(`${API}/api/v1/health`);
   expect(health.status()).toBe(200);
   expect(w.serverErrors, w.serverErrors.join("\n")).toEqual([]);

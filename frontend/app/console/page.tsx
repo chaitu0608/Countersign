@@ -195,7 +195,7 @@ export default function ConsolePage() {
       }
       case "open": {
         const id = caseId;
-        const map: Record<string, string> = { dashboard: id ? `/cases/${id}` : "/", ledger: id ? `/cases/${id}/ledger` : "/", network: id ? `/cases/${id}/network` : "/", verify: "/verify", models: "/models", readiness: "/readiness", guide: "/guide", cases: "/" };
+        const map: Record<string, string> = { dashboard: id ? `/cases/${id}` : "/cases", ledger: id ? `/cases/${id}/ledger` : "/cases", network: id ? `/cases/${id}/network` : "/cases", verify: "/verify", models: "/models", readiness: "/readiness", guide: "/guide", cases: "/cases" };
         const to = map[args[0] ?? ""];
         if (!to) { out("err", "usage: open <dashboard|ledger|network|verify|models|readiness|guide>"); return; }
         router.push(to); return;

@@ -1,143 +1,182 @@
 "use client";
+/* Landing page in the survey-instrument design language (inspired by the Norrvik template by Modulify).
+   Every figure is fetched from the API; nothing here is hardcoded data. */
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useState, type DragEvent } from "react";
-import { BandBadge } from "@/components/band";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardBody, CardHeader, CardTitle } from "@/components/ui/card";
+import { useEffect, useState } from "react";
+import { LedgerCloud, type CloudPoint } from "@/components/ledger-cloud";
 import { api } from "@/lib/api";
-import type { CaseInfo, DemoBundle } from "@/lib/types";
+import type { Benchmarks, Category, Network, PortfolioResp, ResultPayload, Readiness, Txn } from "@/lib/types";
 import { lakh } from "@/lib/utils";
 
-type Slot = "bank_statement" | "bank_pdf" | "gstr1" | "gstr3b" | "gstr2b";
-const SLOTS: { key: Slot; label: string; hint: string; required: boolean }[] = [
-  { key: "bank_statement", label: "Bank statement", hint: "ReBIT AA deposit JSON or CSV", required: true },
-  { key: "bank_pdf", label: "Statement PDF", hint: "For tamper forensics", required: false },
-  { key: "gstr1", label: "GSTR-1", hint: "JSON", required: true },
-  { key: "gstr3b", label: "GSTR-3B", hint: "JSON", required: true },
-  { key: "gstr2b", label: "GSTR-2B", hint: "JSON", required: true },
-];
+const LANES: Category[] = ["OPERATING_REVENUE", "SUPPLIER_COGS", "PROPRIETOR_PERSONAL_DRAWING", "INFORMAL_EMI_OBLIGATION", "STATUTORY_TAX_GST", "CIRCULAR_SELF_TRANSFER"];
+const mono = "font-mono text-[11px] uppercase tracking-[0.14em]";
+const grp = (n: number) => Math.round(n).toLocaleString("en-IN").replace(/,/g, " ");
 
-function guessSlot(name: string): Slot | null {
-  const n = name.toLowerCase();
-  if (n.endsWith(".pdf")) return "bank_pdf";
-  if (n.includes("gstr1") || n.includes("gstr-1")) return "gstr1";
-  if (n.includes("3b")) return "gstr3b";
-  if (n.includes("2b")) return "gstr2b";
-  if (n.endsWith(".csv") || n.includes("aa") || n.includes("bank") || n.includes("deposit")) return "bank_statement";
-  return null;
-}
+interface Live { bench: Benchmarks | null; pf: PortfolioResp | null; ready: Readiness | null; focus: { id: string; name: string; city: string | null; txns: Txn[]; result: ResultPayload; net: Network } | null }
 
-export default function Home() {
-  const router = useRouter();
-  const [bundles, setBundles] = useState<DemoBundle[]>([]);
-  const [cases, setCases] = useState<CaseInfo[]>([]);
-  const [busy, setBusy] = useState<string | null>(null);
-  const [err, setErr] = useState<string | null>(null);
-  const [files, setFiles] = useState<Partial<Record<Slot, File>>>({});
-  const [name, setName] = useState("");
-  const [drag, setDrag] = useState(false);
-
-  const refresh = useCallback(() => { api.cases().then(setCases).catch((e: unknown) => setErr(String(e))); }, []);
-  useEffect(() => { api.demoBundles().then(setBundles).catch((e: unknown) => setErr(String(e))); refresh(); }, [refresh]);
+export default function Landing() {
+  const [live, setLive] = useState<Live>({ bench: null, pf: null, ready: null, focus: null });
+  const [starting, setStarting] = useState(false);
   useEffect(() => {
-    if (!cases.some((c) => c.status === "QUEUED" || c.status === "RUNNING")) return;
-    const t = setTimeout(refresh, 1500);
-    return () => clearTimeout(t);
-  }, [cases, refresh]);
+    (async () => {
+      const [bench, pf, ready] = await Promise.all([api.benchmarks().catch(() => null), api.portfolio().catch(() => null), api.readiness().catch(() => null)]);
+      let focus: Live["focus"] = null;
+      const pick = pf?.borrowers.slice().sort((a, b) => b.circular_share - a.circular_share)[0];
+      if (pick) {
+        const [t, r, n] = await Promise.all([api.transactions(pick.case_id), api.result(pick.case_id), api.network(pick.case_id)]);
+        focus = { id: pick.case_id, name: pick.name, city: pick.city, txns: t.transactions, result: r, net: n };
+      }
+      setLive({ bench, pf, ready, focus });
+    })();
+  }, []);
 
-  const launch = async (key: string) => {
-    setBusy(key); setErr(null);
-    try { const r = await api.createDemo(key); router.push(`/cases/${r.id}`); } catch (e) { setErr(e instanceof Error ? e.message : String(e)); setBusy(null); }
-  };
-  const onDrop = (e: DragEvent<HTMLDivElement>) => {
-    e.preventDefault(); setDrag(false);
-    const next = { ...files };
-    Array.from(e.dataTransfer.files).forEach((f) => { const s = guessSlot(f.name); if (s) next[s] = f; });
-    setFiles(next);
-  };
-  const ready = SLOTS.every((s) => !s.required || files[s.key]) && name.trim().length > 1;
-  const submit = async () => {
-    const fd = new FormData();
-    fd.append("name", name.trim());
-    SLOTS.forEach((s) => { const f = files[s.key]; if (f) fd.append(s.key, f); });
-    setBusy("upload"); setErr(null);
-    try { const r = await api.upload(fd); router.push(`/cases/${r.id}`); } catch (e) { setErr(e instanceof Error ? e.message : String(e)); setBusy(null); }
-  };
+  const f = live.focus;
+  const t0 = f ? new Date(f.txns[0]?.ts ?? 0).getTime() : 0;
+  const points: CloudPoint[] = f ? f.txns.map((t) => ({ day: (new Date(t.ts).getTime() - t0) / 86_400_000, logAmount: Math.log10(Math.max(1, t.amount)), lane: LANES.indexOf(t.category), accent: t.category === "CIRCULAR_SELF_TRANSFER" })) : [];
+  const loop = f?.net.cycles[0];
+  const b = live.bench;
+  const runDemo = async () => { setStarting(true); const r = await api.createDemo("circular_trading_textile"); window.location.href = `/cases/${r.id}`; };
 
   return (
-    <div className="space-y-5">
-      <div>
-        <h1 className="text-[20px] font-semibold">Case intake</h1>
-        <p className="mt-0.5 text-[12.5px] text-muted">Bank statement and GST returns in; categorized ledger, GST triangulation, forensics, score and a signed passport out.</p>
-      </div>
-      {err ? <p className="rounded-md border border-red-200 bg-red-50 px-3 py-2 text-[12px] text-stress">{err}</p> : null}
+    <div className="min-h-screen bg-[#0A0908] text-[#ECE6D8]" style={{ fontFamily: '"Inter Tight", Inter, system-ui, sans-serif' }}>
+      {/* header */}
+      <header className="fixed inset-x-0 top-0 z-40 h-14 border-b border-[#26231F] bg-[#0A0908]/90 backdrop-blur">
+        <div className="flex h-full items-center justify-between px-6 lg:px-12">
+          <Link href="/" className="text-[15px] font-medium tracking-[0.16em]">KHATASENSE</Link>
+          <nav className={`hidden gap-8 text-[#8A8478] md:flex ${mono}`}>
+            {[["Platform", "/guide", "01"], ["Console", "/console", "02"], ["Portfolio", "/portfolio", "03"], ["Verify", "/verify", "04"], ["Model card", "/models", "05"]].map(([l, h, n]) => (
+              <Link key={h} href={h} className="transition-colors duration-[420ms] ease-[cubic-bezier(.16,1,.3,1)] hover:text-[#ECE6D8]">{l}<sup className="ml-1 text-[9px]">{n}</sup></Link>
+            ))}
+          </nav>
+          <div className={`flex items-center gap-4 ${mono}`}>
+            <span className="hidden items-center gap-2 sm:flex"><span className="h-1.5 w-1.5 bg-[#86B6F0]" />{live.pf ? `${live.pf.count} borrowers live` : "connecting"}</span>
+            <Link href="/cases" className="border border-[#26231F] px-4 py-2.5 transition-colors hover:border-[#ECE6D8]" data-testid="landing-open-app">Open app</Link>
+          </div>
+        </div>
+      </header>
 
-      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
-        <Card>
-          <CardHeader><CardTitle>Demo cases</CardTitle><span className="text-[11px] text-muted">Synthetic 6-month bundles, run through the live pipeline</span></CardHeader>
-          <div className="divide-y divide-line">
-            {bundles.map((b) => (
-              <div key={b.key} className="flex items-center justify-between gap-3 px-4 py-3" data-testid={`demo-${b.key}`}>
-                <div className="min-w-0">
-                  <div className="font-medium">{b.name}</div>
-                  <div className="text-[11.5px] text-muted">{b.sector} · {b.city} · <span className="num">{b.gstin}</span></div>
-                  <div className="num mt-0.5 text-[11px] text-muted">{b.files.length} files · {b.period[0]} → {b.period[1]}</div>
-                </div>
-                <Button variant="primary" size="sm" onClick={() => launch(b.key)} disabled={busy !== null} data-testid={`launch-${b.key}`}>{busy === b.key ? "Starting…" : "Run analysis"}</Button>
-              </div>
+      {/* hero */}
+      <section className="relative h-[100svh] min-h-[680px] overflow-hidden pt-14">
+        <div className="absolute inset-0 pt-14">{points.length ? <LedgerCloud points={points} lanes={LANES.length} /> : null}</div>
+        {/* ruler rail */}
+        <div className="pointer-events-none absolute bottom-[72px] left-0 top-14 hidden w-6 border-r border-[#26231F] md:block">
+          {Array.from({ length: 16 }).map((_, i) => (
+            <div key={i} className="absolute left-0 flex items-center" style={{ top: `${6 + i * 6}%` }}>
+              <span className="block h-px w-2 bg-[#6F6A60]" />{i % 3 === 0 ? <span className="ml-1 font-mono text-[9px] text-[#6F6A60]">{String(i + 6).padStart(2, "0")}</span> : null}
+            </div>
+          ))}
+        </div>
+        <div className={`pointer-events-none absolute left-6 top-20 md:left-12 ${mono}`}>
+          <div>FIG. 01 / {f ? f.name.toUpperCase() : "LEDGER"} / POINT CLOUD</div>
+          <div className="text-[#6F6A60]">{f ? `${f.txns.length} TRANSACTIONS · ${f.result.metrics.period_start} → ${f.result.metrics.period_end}` : "AWAITING FIRST CASE"}</div>
+        </div>
+        <div className={`pointer-events-none absolute right-6 top-20 text-right md:right-12 ${mono}`}>
+          <div>X DAY · Y LOG ₹ · Z CATEGORY</div>
+          <div className="text-[#6F6A60]"><span className="text-[#86B6F0]">■</span> CIRCULAR TRANSFERS</div>
+        </div>
+        {f && loop ? (
+          <div className={`pointer-events-none absolute right-6 top-[38%] hidden border border-[#26231F] bg-[#11100E]/90 px-3 py-2 md:right-24 md:block ${mono}`}>
+            <span className="text-[#86B6F0]">FLAG-01</span> CIRCULAR LOOP · {loop.kind} · {lakh(loop.total_inr)}
+          </div>
+        ) : null}
+        {f ? (
+          <div className={`pointer-events-none absolute right-6 top-[46%] hidden border border-[#26231F] bg-[#11100E]/90 px-3 py-2 md:right-40 md:block ${mono}`}>
+            <span className="text-[#86B6F0]">FLAG-02</span> ITC 3B VS 2B · Δ {f.result.reconciliation.itc_mismatch_pct ?? 0}%
+          </div>
+        ) : null}
+
+        <div className="relative z-10 flex h-[calc(100%-72px)] flex-col justify-center px-6 md:px-12">
+          <div className={`text-[#86B6F0] ${mono}`}>(01) Underwrite / MSME / Live ledger</div>
+          <h1 className="mt-5 max-w-[640px] text-[clamp(38px,5vw,64px)] font-medium leading-[0.98] tracking-[-0.03em]">
+            Every rupee,<br /><span className="text-[#6F6A60]">measured and sealed.</span>
+          </h1>
+          <p className="mt-6 max-w-[38ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">
+            KhataSense reads a small business&apos;s bank statement and GST returns, strips out circular money and hidden loans, stress-tests the cash flow, and seals the result so a partner bank can verify it to the rupee.
+          </p>
+          <div className="mt-9 flex flex-wrap items-center gap-6">
+            <Link href={f ? `/cases/${f.id}` : "/cases"} className="flex h-12 items-stretch" data-testid="landing-cta">
+              <span className={`flex items-center bg-[#ECE6D8] px-5 text-[#0A0908] ${mono}`}>Open this case</span>
+              <span className="flex w-12 items-center justify-center bg-[#86B6F0] text-[#0A0908]">→</span>
+            </Link>
+            {f ? null : <button onClick={runDemo} disabled={starting} className={`border-b border-[#ECE6D8] pb-1 ${mono}`}>{starting ? "Starting…" : "Run a demo case ↗"}</button>}
+            <Link href="/console" className={`border-b border-[#ECE6D8] pb-1 ${mono}`}>Try the console ↗</Link>
+          </div>
+        </div>
+
+        {/* telemetry bar */}
+        <div className="absolute inset-x-0 bottom-0 z-10 grid h-[72px] grid-cols-2 border-t border-[#26231F] bg-[#11100E]/90 md:grid-cols-6" data-testid="telemetry">
+          {[
+            ["Categorizer macro-F1", b ? b.categorizer.test.macro_f1.toFixed(4) : "—"],
+            ["Circular recall", b ? b.categorizer.test.per_class_recall.CIRCULAR_SELF_TRANSFER.toFixed(4) : "—"],
+            ["Tampered PDF score", b ? `${String(b.pdf_forensics.tampered_max_score)} / 100` : "—"],
+            ["Score CV AUC", b ? String(b.score_model.groupcv_entity_roc_auc) : "—"],
+            ["Borrowers", live.pf ? String(live.pf.count) : "—"],
+            ["Exposure at risk", live.pf ? lakh(live.pf.exposure_at_risk_inr) : "—"],
+          ].map(([k, v], i) => (
+            <div key={k} className={`flex flex-col justify-center border-[#26231F] px-6 ${i > 0 ? "md:border-l" : ""} ${i > 1 ? "hidden md:flex" : ""}`}>
+              <span className={`truncate whitespace-nowrap text-[#8A8478] ${mono}`}>{k}</span>
+              <span className="mt-1 font-mono text-[14px] tracking-[0.06em] tabular-nums">{v}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* problem */}
+      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
+        <div className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
+          <div>
+            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">02</span><span className="h-px w-10 bg-[#26231F]" />Problem</div>
+            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Small-business books<br /><span className="text-[#6F6A60]">are easy to dress up.</span></h2>
+            <p className="mt-5 max-w-[40ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">A credit officer sees a PDF and some GST returns. Turnover can be inflated by sending money in circles, loans hide in UPI transfers, and PDFs get edited. KhataSense checks all of it in seconds and explains every number.</p>
+          </div>
+          <div className="self-end">
+            {[["Circular trading", "A→B→A and A→B→C→A loops within 72 hours"], ["Hidden leverage", "informal EMIs and NACH bounce clusters"], ["Document tampering", "edit history, font changes, broken balances"], ["GST mismatch", "GSTR-3B ITC above GSTR-2B, unpaid invoices > 45 days"]].map(([a, d]) => (
+              <div key={a} className={`flex justify-between gap-6 border-t border-[#26231F] py-4 last:border-b ${mono}`}><span>{a}</span><span className="text-right text-[#8A8478]">{d}</span></div>
             ))}
           </div>
-        </Card>
-
-        <Card>
-          <CardHeader><CardTitle>Upload a case</CardTitle></CardHeader>
-          <CardBody className="space-y-3">
-            <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Borrower legal name" className="h-8 w-full rounded-md border border-line px-2.5 text-[12.5px] outline-none focus:border-ink" aria-label="Borrower legal name" />
-            <div onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)} onDrop={onDrop}
-              className={`rounded-md border border-dashed px-3 py-4 text-center text-[12px] ${drag ? "border-ink bg-subtle" : "border-line"}`}>
-              Drop statement and GST files here, or pick each below
-            </div>
-            <div className="space-y-1.5">
-              {SLOTS.map((s) => (
-                <label key={s.key} className="flex items-center justify-between gap-2 text-[12px]">
-                  <span className="w-28 shrink-0">{s.label}{s.required ? "" : " (opt.)"}</span>
-                  <span className="num flex-1 truncate text-[11px] text-muted">{files[s.key]?.name ?? s.hint}</span>
-                  <input type="file" className="w-[92px] text-[11px] file:mr-1 file:rounded file:border file:border-line file:bg-card file:px-1.5 file:text-[11px]"
-                    onChange={(e) => { const f = e.target.files?.[0]; if (f) setFiles({ ...files, [s.key]: f }); }} aria-label={s.label} />
-                </label>
-              ))}
-            </div>
-            <Button variant="primary" className="w-full" disabled={!ready || busy !== null} onClick={submit}>{busy === "upload" ? "Uploading…" : "Analyze upload"}</Button>
-          </CardBody>
-        </Card>
-      </div>
-
-      <Card>
-        <CardHeader><CardTitle>Recent cases</CardTitle><span className="num text-[11px] text-muted">{cases.length}</span></CardHeader>
-        <div className="overflow-x-auto">
-          <table className="w-full text-[12.5px]">
-            <thead className="text-left text-[11px] uppercase tracking-wide text-muted">
-              <tr className="border-b border-line"><th className="px-4 py-2 font-medium">Borrower</th><th className="px-2 font-medium">Status</th><th className="px-2 text-right font-medium">Score</th><th className="px-2 text-right font-medium">DSCR</th><th className="px-2 text-right font-medium">Operating revenue</th><th className="px-2 text-right font-medium">Integrity</th><th className="px-4 font-medium">Band</th></tr>
-            </thead>
-            <tbody>
-              {cases.map((c) => (
-                <tr key={c.id} className="border-b border-line last:border-0 hover:bg-subtle">
-                  <td className="px-4 py-2"><Link href={`/cases/${c.id}`} className="font-medium hover:underline">{c.entity.name}</Link></td>
-                  <td className="px-2">{c.status === "COMPLETE" ? <Badge tone="ok">Complete</Badge> : <Badge>{c.status === "RUNNING" ? `${c.progress}%` : c.status}</Badge>}</td>
-                  <td className="num px-2 text-right">{c.summary?.credit_score ?? "—"}</td>
-                  <td className="num px-2 text-right">{c.summary ? c.summary.adjusted_dscr.toFixed(2) : "—"}</td>
-                  <td className="num px-2 text-right">{c.summary ? lakh(c.summary.true_operating_revenue_inr) : "—"}</td>
-                  <td className="num px-2 text-right">{c.summary ? c.summary.document_integrity_score : "—"}</td>
-                  <td className="px-4">{c.summary ? <BandBadge band={c.summary.ews_band} /> : null}</td>
-                </tr>
-              ))}
-              {cases.length === 0 ? <tr><td colSpan={7} className="px-4 py-6 text-center text-muted">No cases yet. Run a demo case above.</td></tr> : null}
-            </tbody>
-          </table>
         </div>
-      </Card>
+      </section>
+
+      {/* agents */}
+      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
+        <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">03</span><span className="h-px w-10 bg-[#26231F]" />Agents</div>
+        <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Ten agents per case,<br /><span className="text-[#6F6A60]">every step on the record.</span></h2>
+        <div className="mt-12 grid grid-cols-2 border-l border-t border-[#26231F] md:grid-cols-5">
+          {["Intake", "Ledger", "GST", "Network", "Anomaly", "Document", "Forecast", "Risk", "Stress", "Seal"].map((a, i) => (
+            <div key={a} className="border-b border-r border-[#26231F] bg-[rgba(236,230,216,0.035)] p-5">
+              <div className={`text-[#6F6A60] ${mono}`}>{String(i + 1).padStart(2, "0")}</div>
+              <div className="mt-6 text-[17px]">{a} agent</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* verify + honesty */}
+      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
+        <div className="grid gap-12 md:grid-cols-2">
+          <div>
+            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">04</span><span className="h-px w-10 bg-[#26231F]" />Seal</div>
+            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Change one rupee.<br /><span className="text-[#6F6A60]">The seal breaks.</span></h2>
+            <p className="mt-5 max-w-[40ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">Every transaction and GST return becomes a leaf of an Ed25519-signed Merkle tree. A co-lending partner verifies the passport and sees exactly which row was edited.</p>
+            <Link href="/verify" className={`mt-8 inline-block border-b border-[#ECE6D8] pb-1 ${mono}`}>Run the ₹1 tamper test ↗</Link>
+          </div>
+          <div>
+            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">05</span><span className="h-px w-10 bg-[#26231F]" />Honest status</div>
+            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">A working prototype,<br /><span className="text-[#6F6A60]">on synthetic data.</span></h2>
+            <div className="mt-6" data-testid="landing-readiness">
+              {live.ready ? (["READY", "PARTIAL", "MISSING"] as const).map((k) => (
+                <div key={k} className={`flex justify-between border-t border-[#26231F] py-3 last:border-b ${mono}`}><span>{k.toLowerCase()}</span><span className="tabular-nums">{live.ready?.counts[k]}</span></div>
+              )) : null}
+            </div>
+            <Link href="/readiness" className={`mt-8 inline-block border-b border-[#ECE6D8] pb-1 ${mono}`}>Read the readiness register ↗</Link>
+          </div>
+        </div>
+      </section>
+
+      <footer className={`flex flex-wrap justify-between gap-4 border-t border-[#26231F] px-6 py-8 text-[#6F6A60] md:px-12 ${mono}`}>
+        <span>KhataSense · synthetic data · not a credit decision</span>
+        <span>Design language inspired by the Norrvik template (Modulify)</span>
+      </footer>
     </div>
   );
 }
