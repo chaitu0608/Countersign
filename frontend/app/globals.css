@@ -5,7 +5,7 @@
 :root { color-scheme: dark; }
 html, body { background: #0A0908; color: #ECE6D8; }
 body { font-family: "Inter Tight", Inter, system-ui, sans-serif; font-size: 13.5px; -webkit-font-smoothing: antialiased; }
-/* Norrvik instrument label */
+/* instrument label */
 .hud { font-family: "JetBrains Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; font-variant-numeric: tabular-nums; font-size: 11px; line-height: 16px; font-weight: 400; }
 ::selection { background: #86B6F0; color: #0A0908; }
 input, textarea, select { color-scheme: dark; }

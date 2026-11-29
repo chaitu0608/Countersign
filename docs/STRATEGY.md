@@ -1,7 +1,6 @@
 # Strategy: why Countersign can be a company
 
-Built with the `beachhead-segment`, `ideal-customer-profile`, `value-proposition`, `positioning-ideas`, `pricing-strategy`
-and `pre-mortem` skills. Facts come from `RESEARCH_BRIEF.md`; everything else is labelled a hypothesis.
+Facts come from `RESEARCH_BRIEF.md`; everything else is labelled a hypothesis.
 
 ## 1. The shift we ride (verified)
 - RBI requires **banks** not to take collateral on MSE loans up to ₹20 lakh sanctioned or renewed from 1 April 2026 (MSME Lending Amendment Directions, 9 Feb 2026, rbi.org.in notification 13290). This binds banks, not NBFCs; it matters here because the bank side of a co-lent MSE loan underwrites on cash flow, not collateral.

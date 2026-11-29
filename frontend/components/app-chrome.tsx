@@ -26,7 +26,7 @@ function UserMenu() {
   );
 }
 
-const NAV: [string, string][] = [["Cases", "/cases"], ["Portfolio", "/portfolio"], ["Console", "/console"], ["Verifier", "/verify"], ["Model", "/models"], ["Readiness", "/readiness"], ["Audit", "/audit"], ["Guide", "/guide"]];
+const NAV: [string, string][] = [["Start here", "/start"], ["Cases", "/cases"], ["Portfolio", "/portfolio"], ["Console", "/console"], ["Verifier", "/verify"], ["Model", "/models"], ["Readiness", "/readiness"], ["Audit", "/audit"], ["Guide", "/guide"]];
 
 /** App chrome in the site's instrument style (header, padded main, footer). */
 export function AppHeader() {

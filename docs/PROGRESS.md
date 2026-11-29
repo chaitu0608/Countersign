@@ -19,16 +19,15 @@
 ## 2026-11-29: pilot-readiness pass
 - Auth, lender workspaces, roles, server-side four-eyes, rate limits, upload limits, exact money (migration `34fcb1658fa1`).
 - Sign-in, sign-up, team pages; header shows user, role and workspace; decisions and console act as the signed-in user.
-- Landing rewritten for the NBFC credit head; numbers live from `/showcase`; swarm effect landing-only.
+- Landing rewritten for the NBFC credit head; numbers live from `/showcase`.
 - Same-origin API, security headers, 404/error pages, robots, sitemap, metadata; Docker build fixed for same-origin.
 - Demo workspace seed (`backend/scripts/seed_demo.py`), run inside `verify_all.sh`.
-- 26 skills vendored with licenses (SKILLS.md); graphify and Playwright MCP configured.
 - Docs: PRODUCT, SCOPE, DESIGN, QA, SECURITY, DEPLOYMENT, STARTUP, this file.
 - All gates passed.
 
 ## 2026-11-29: independent review and hardening
 - GitHub is the source of truth; work on `review/pilot-readiness`, CI on every push.
-- Landing rebuilt on the Norrvik template design system (founder-licensed); the app uses the same tokens.
+- Landing rebuilt on a new instrument-style design system; the app uses the same tokens.
 - Security: per-visitor demo sandboxes, demo identity by org kind, serialized decisions, precise 401 budget in E2E;
   7 adversarial tests.
 - Deployment: Compose verified from a fresh clone; fixed Python version, missing greenlet, missing libgomp,

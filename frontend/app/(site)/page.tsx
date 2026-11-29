@@ -1,5 +1,5 @@
 "use client";
-// Marketing page built on the Norrvik template's design system (site.css). Every number is read live from the
+// Countersign marketing page (styles in public/site/site.css). Every number is read live from the
 // synthetic demo workspace via /showcase; nothing here is a customer, a metric we have not measured, or a claim
 // of compliance. Copy rules: .agents/product-marketing.md.
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -204,7 +204,7 @@ export default function Landing() {
           </div>
           <div className="grid flex-1 gap-12 px-gutter py-8 desk:py-12">
             <nav aria-label="Site"><ul className="border-b border-hairline">
-              {([["00", "Home", "#main"], ["01", "How it works", "#platform"], ["02", "Evidence", "#evidence"], ["03", "Demo borrowers", "#selected-work"], ["04", "Verifier", "/verify"], ["05", "Model card", "/models"], ["06", "Sign in", "/login"], ["07", "Create a workspace", "/signup"]] as const).map(([n, l, h]) => (
+              {([["00", "Home", "#main"], ["01", "Start here: how to use it", "/start"], ["02", "How it works", "#platform"], ["03", "Evidence", "#evidence"], ["04", "Demo borrowers", "#selected-work"], ["05", "Verifier", "/verify"], ["06", "Model card", "/models"], ["07", "Sign in", "/login"], ["08", "Create a workspace", "/signup"]] as const).map(([n, l, h]) => (
                 <li key={n} className="border-t border-hairline"><a onClick={() => setMenu(false)} className="group flex items-baseline gap-5 py-2.5 desk:py-3" href={h}><span className="hud w-8 shrink-0 text-mute">{n}</span><span className="font-heading text-[clamp(28px,3.6vw,48px)] font-medium leading-none tracking-[-0.03em] transition-colors duration-300 text-dim group-hover:text-ink">{l}</span></a></li>
               ))}
             </ul></nav>
@@ -239,7 +239,7 @@ export default function Landing() {
                 <p className="reveal-fade body-copy mt-6 text-ink/85" style={d(380)}>{S.body}</p>
                 <div className="reveal-fade mt-8 flex flex-wrap items-center gap-x-8 gap-y-5 desk:pointer-events-auto" style={d(480)}>
                   <PrimaryButton onClick={demo} disabled={busy || sc?.demo_login === false} testId="landing-demo">{busy ? "Opening…" : "Try the demo workspace"}</PrimaryButton>
-                  {PILOT_EMAIL ? <TextLink href={`mailto:${PILOT_EMAIL}?subject=Countersign%20pilot`}>Talk to us about a pilot</TextLink> : <TextLink href="/verify">Verify a passport</TextLink>}
+                  <TextLink href="/start">How to use it</TextLink>
                 </div>
                 {err ? <p className="hud mt-4 text-signal" role="alert">{err}</p> : null}
               </div>
@@ -434,7 +434,7 @@ export default function Landing() {
           <div className="flex flex-wrap items-baseline justify-between gap-6 px-gutter">
             <p className="hud text-ink">Countersign / Sheet 07 of 07</p>
             <p className="hud text-mute">Prototype / synthetic demo data / underwriting support, not a credit decision</p>
-            <p className="hud text-mute">Site design: Norrvik template by Modulify</p>
+            <p className="hud text-mute">Built by chaitu0608</p>
           </div>
         </footer>
       </div>

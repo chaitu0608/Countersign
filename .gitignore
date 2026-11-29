@@ -38,5 +38,10 @@ shots/
 graphify-out/
 *.tsbuildinfo
 frontend/test-results/
-# unlicensed swarm engine (Joel Califa): kept locally, not distributed
-.claude/skills/swarm-cursors/
+# local-only tooling (not distributed)
+.claude/skills/*
+!.claude/skills/e2e-visual-audit/
+!.claude/skills/fintech-ui-craft/
+!.claude/skills/indian-msme-forensics/
+!.claude/skills/ml-benchmark-gate/
+!.claude/skills/regulatory-and-schema-research/
