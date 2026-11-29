@@ -2,8 +2,9 @@
 // Marketing page built on the Norrvik template's design system (site.css). Every number is read live from the
 // synthetic demo workspace via /showcase; nothing here is a customer, a metric we have not measured, or a claim
 // of compliance. Copy rules: .agents/product-marketing.md.
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { LedgerScene, motionPaused, type SceneFlag, type SceneMode, type ScenePoint } from "@/components/site/ledger-scene";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { motionPaused, type SceneMode, type ScenePoint } from "@/components/site/ledger-scene";
+import { StoryFigure } from "@/components/site/story-figure";
 import { api } from "@/lib/api";
 import type { Category, Showcase, ShowcaseFile } from "@/lib/types";
 import { lakh } from "@/lib/utils";
@@ -85,7 +86,6 @@ export default function Landing() {
   const [menu, setMenu] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
-  const [readout, setReadout] = useState({ yaw: 36, pitch: 32, scan: 0 });
   const [lit, setLit] = useState(0);
   const [barOn, setBarOn] = useState(true);
   const manifestoRef = useRef<HTMLElement>(null);
@@ -96,14 +96,6 @@ export default function Landing() {
   const files = useMemo(() => sc?.files ?? [], [sc]);
   const ff: ShowcaseFile | null = focus ? files.find((f) => f.key === focus.key) ?? null : null;
   const pts: ScenePoint[] = useMemo(() => (focus ? focus.points.map(([ts, amt, cat]) => ({ ts, amt, cat })) : []), [focus]);
-  const flags: SceneFlag[] = useMemo(() => {
-    if (!ff || !focus) return [];
-    const out: SceneFlag[] = [{ id: "PDF", text: `Integrity ${ff.integrity.toFixed(0)} / 100`, pick: (_p, i) => i === Math.floor(pts.length / 3), modes: [0], side: "left" }];
-    if (ff.loop) out.push({ id: "LOOP-01", text: `${ff.loop.kind} / ${lakh(ff.loop.total_inr)}`, pick: (p) => p.cat === "CIRCULAR_SELF_TRANSFER", modes: [1] });
-    out.push({ id: "EMI", text: "Informal / UPI", pick: (p) => p.cat === "INFORMAL_EMI_OBLIGATION", modes: [2], side: "left" });
-    out.push({ id: "ROOT", text: focus.passport.merkle_root.slice(0, 16), pick: (_p, i) => i === pts.length - 1, modes: [3] });
-    return out;
-  }, [ff, focus, pts.length]);
 
   // Hero auto-advances like the template; pausable, and off under reduced motion
   useEffect(() => {
@@ -112,10 +104,6 @@ export default function Landing() {
     return () => clearInterval(id);
   }, [paused]);
   useEffect(() => { document.documentElement.dataset.motion = paused ? "paused" : "running"; }, [paused]);
-  const onYaw = useCallback((yaw: number, pitch: number, scan: number) => {
-    const y = Math.round((((yaw * 180) / Math.PI) % 360 + 360) % 360), p = Math.round((pitch * 180) / Math.PI), s = Math.round(scan * 100);
-    setReadout((r) => (r.yaw === y && r.pitch === p && r.scan === s ? r : { yaw: y, pitch: p, scan: s }));
-  }, []);
 
   // Manifesto words light up with scroll; the platform's sticky scene follows the step in view
   useEffect(() => {
@@ -226,19 +214,10 @@ export default function Landing() {
         <main id="main" tabIndex={-1} className="flex-1 outline-none">
           {/* Fig. 01: the ledger as a point cloud */}
           <section aria-label="Demo ledger" className="hero-root relative desk:h-svh desk:min-h-[640px] desk:overflow-hidden">
-            <div role="img" aria-label={`Fig. 01 / ${ff?.name ?? "Demo ledger"} / point cloud of every transaction by day, amount and category`} className="cf-stage relative mt-14 h-[55svh] min-h-[320px] w-full touch-pan-y select-none overflow-hidden bg-background desk:absolute desk:inset-0 desk:mt-0 desk:h-auto desk:min-h-0">
-              {pts.length ? <LedgerScene points={pts} mode={scene} flags={flags} onYaw={onYaw} /> : null}
-              <div className="pointer-events-none absolute inset-0 z-[2]">
-                <div className="absolute left-gutter right-gutter top-4 desk:right-auto desk:top-[84px]">
-                  <p className="hud text-ink" data-testid="landing-fig">Fig. 01 / {ff?.name ?? "Demo ledger"} / Point cloud</p>
-                  <p className="hud text-mute">Synthetic borrower / {ff?.city ?? "India"}</p>
-                </div>
-                <div className="absolute bottom-4 left-gutter desk:bottom-auto desk:left-auto desk:right-gutter desk:top-[84px] desk:text-right" aria-hidden="true">
-                  <p className="hud whitespace-nowrap text-ink">Yaw {pad(readout.yaw, 3)} / Pitch {pad(readout.pitch)}</p>
-                  <p className="hud whitespace-nowrap text-mute">Scene {pad(scene + 1)} / {pad(readout.scan, 3)}%</p>
-                </div>
-                <p className="hud absolute bottom-4 right-gutter whitespace-nowrap text-right text-mute desk:bottom-[92px]" aria-hidden="true">Drag to orbit<span className="hidden desk:inline"> / Arrows to navigate</span></p>
-              </div>
+            <div className="ks-fig" data-testid="ledger-cloud">
+              <p className="hud text-ink" data-testid="landing-fig">Fig. 01 / {ff?.name ?? "Demo borrower"} / {S.key}</p>
+              <p className="hud mb-6 text-mute">Synthetic borrower / {ff?.city ?? "India"} / six months of bank and GST data</p>
+              {ff && focus ? <StoryFigure mode={scene} ff={ff} focus={focus} /> : <p className="hud text-mute">Loading the demo file…</p>}
             </div>
 
             <div className="flex items-stretch border-b border-hairline desk:hidden">
@@ -317,8 +296,8 @@ export default function Landing() {
                 <ol className="relative">
                   {STEPS.map(([k, a, b, body], i) => (
                     <li key={k} data-step={i} aria-current={step === i ? "step" : undefined} className="border-t border-hairline desk:flex desk:min-h-svh desk:items-center desk:border-t-0">
-                      <div className="relative overflow-hidden bg-background h-60 w-full border-b border-hairline sm:h-72 desk:hidden">
-                        {pts.length ? <LedgerScene points={pts} mode={i as SceneMode} interactive={false} scanPlane={false} /> : null}
+                      <div className="relative w-full border-b border-hairline bg-background desk:hidden">
+                        {ff && focus ? <div className="p-4"><StoryFigure mode={i as SceneMode} ff={ff} focus={focus} /></div> : null}
                         <p className="hud pointer-events-none absolute left-gutter top-3 z-[2] text-mute" aria-hidden="true">{ff?.name ?? ""}</p>
                       </div>
                       <div data-reveal="in" className={`w-full px-gutter py-12 transition-opacity duration-700 ease-instrument desk:max-w-[620px] desk:py-24 ${step === i ? "" : "desk:opacity-35"}`}>
@@ -334,7 +313,7 @@ export default function Landing() {
               </div>
               <div className="relative hidden border-l border-hairline desk:block">
                 <div className="sticky top-0 h-svh">
-                  <div className="absolute inset-0 bg-background">{pts.length ? <LedgerScene points={pts} mode={step} scanPlane={false} /> : null}</div>
+                  <div className="ks-plat-fig bg-background">{ff && focus ? <StoryFigure mode={step} ff={ff} focus={focus} /> : null}</div>
                   <div className="pointer-events-none absolute inset-0 z-[2]" aria-hidden="true">
                     <p className="hud absolute left-6 top-20 text-ink">Fig. 03.{step + 1} / {STEPS[step][0]}</p>
                     <p className="hud absolute right-gutter top-20 text-right text-mute">{ff?.name ?? ""} / {ff?.city ?? ""}</p>

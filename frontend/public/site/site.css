@@ -7,4 +7,12 @@
 /* KhataSense additions (not in the template build) */
 .rotate-180{transform:rotate(180deg)}
 .grid-cols-\[2rem_minmax\(0\,1fr\)_auto\]{grid-template-columns:2rem minmax(0,1fr) auto}
+.ks-fig .hud{letter-spacing:.1em}
 .cf-stage canvas{display:block}
+/* Story figures (KhataSense) */
+.ks-fig{position:relative;margin-top:3.5rem;padding:1.5rem var(--gutter,20px) 0}
+@media (min-width:56.25rem){.ks-fig{position:absolute;right:var(--gutter,48px);top:110px;width:46vw;margin-top:0;padding:0;z-index:5}}
+.ks-plat-fig{position:absolute;left:1.5rem;right:var(--gutter,48px);top:8rem}
+.ks-cols{display:flex;align-items:flex-end;gap:4px;justify-content:center;width:100%}
+.ks-col{display:block;width:34%}
+.ks-stack{display:flex;flex-direction:column-reverse;width:34%}
