@@ -121,7 +121,7 @@ export default function Landing() {
   const demo = async () => {
     setBusy(true); setErr(null);
     try { await api.demoLogin(); window.location.href = "/cases"; }
-    catch { setErr("The demo workspace is not available on this server right now."); setBusy(false); }
+    catch { setErr("The live workspace is waking up (free hosting sleeps when idle). Try again in about a minute."); setBusy(false); }
   };
 
   // Evidence data, derived from the focus file's own transactions

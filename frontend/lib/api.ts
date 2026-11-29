@@ -51,7 +51,15 @@ export const api = {
   logout: () => req<{ ok: boolean }>("/auth/logout", { method: "POST" }),
   team: () => req<TeamMember[]>("/team"),
   invite: (body: { name: string; email: string; role: string; password: string }) => req<TeamMember>("/team", json(body)),
-  showcase: () => req<Showcase>("/showcase"),
+  // Landing data: live from the API, or the bundled snapshot of the same demo file when the API is asleep or offline.
+  showcase: async (): Promise<Showcase> => {
+    try {
+      const live = await req<Showcase>("/showcase");
+      if (live.available) return live;
+    } catch { /* fall back below */ }
+    const r = await fetch("/demo/showcase.json", { cache: "force-cache" });
+    return (await r.json()) as Showcase;
+  },
   readiness: () => req<Readiness>("/readiness"),
   benchmarks: () => req<Benchmarks>("/models/benchmarks"),
 };
