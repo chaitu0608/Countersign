@@ -51,7 +51,7 @@ function View({ id }: { id: string }) {
         <CardBody className="space-y-0" data-testid="trajectory">
           {(tr?.steps ?? []).map((s, i) => (
             <div key={s.agent} className="relative grid grid-cols-[22px_1fr] gap-3 pb-4 last:pb-0">
-              <div className="flex flex-col items-center"><div className="num flex h-5 w-5 items-center justify-center rounded-full bg-ink text-[10px] text-white">{i + 1}</div>{i < (tr?.steps.length ?? 0) - 1 ? <div className="w-px flex-1 bg-line" /> : null}</div>
+              <div className="flex flex-col items-center"><div className="num flex h-5 w-5 items-center justify-center rounded-full bg-ink text-[10px] text-canvas">{i + 1}</div>{i < (tr?.steps.length ?? 0) - 1 ? <div className="w-px flex-1 bg-line" /> : null}</div>
               <div>
                 <div className="flex items-center justify-between gap-2"><span className="font-medium">{s.agent}</span><span className="num text-[11px] text-muted">{s.duration_ms.toFixed(0)} ms</span></div>
                 <div className="text-[11.5px] text-muted">{s.role}</div>
@@ -93,7 +93,7 @@ function View({ id }: { id: string }) {
               <Button size="sm" variant="primary" disabled={!d?.you?.can_check} onClick={() => act("APPROVE")} data-testid="checker-approve">Confirm recommendation</Button>
               <Button size="sm" disabled={!d?.you?.can_check} onClick={() => act("REJECT_RECOMMENDATION")}>Return to maker</Button>
             </div>
-            {err ? <p className="rounded border border-red-200 bg-red-50 px-2 py-1 text-stress" data-testid="decision-error">{err}</p> : null}
+            {err ? <p className="rounded border border-stress/40 bg-stress/10 px-2 py-1 text-stress" data-testid="decision-error">{err}</p> : null}
           </CardBody>
         </Card>
         <Card>

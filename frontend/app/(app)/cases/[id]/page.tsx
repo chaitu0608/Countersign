@@ -42,7 +42,7 @@ function Dashboard({ id }: { id: string }) {
         <Card>
           <CardHeader><CardTitle>Net operating cash flow · 90-day forecast</CardTitle><span className="num text-[11px] text-muted">P10 {lakh(r.forecast.p10_inr)} · P50 {lakh(r.forecast.p50_inr)} · P90 {lakh(r.forecast.p90_inr)}</span></CardHeader>
           <CardBody>
-            <AreaChart data-testid="forecast-chart" className="h-56" data={fan} index="month" categories={["Actual", "P90", "P50", "P10"]} colors={["zinc", "sky", "slate", "sky"]}
+            <AreaChart data-testid="forecast-chart" className="h-56" data={fan} index="month" categories={["Actual", "P90", "P50", "P10"]} colors={["stone", "sky", "neutral", "sky"]}
               valueFormatter={(v: number) => lakh(v)} showLegend connectNulls={false} showAnimation={false} yAxisWidth={72} />
             <p className="mt-1 text-[11px] text-muted">Monthly NOCF = operating revenue − supplier COGS − tax. Forecast months show the 90-day quantiles split evenly; band widened by split-conformal calibration.</p>
           </CardBody>
@@ -111,7 +111,7 @@ function StressPanel({ id, base }: { id: string; base: StressResult }) {
           <div className="text-[11.5px]">{res.collateral_free_tier ? <Badge tone="ok">Within ₹20 L collateral-free MSE tier</Badge> : <Badge tone={res.safe_sanction_limit_inr > 0 ? "neutral" : "stress"}>{res.safe_sanction_limit_inr > 0 ? "Above collateral-free tier" : "No safe limit under stress"}</Badge>}</div>
         </div>
         <div>
-          <BarChart className="h-52" data={res.dscr_histogram.map((h) => ({ dscr: h.x.toFixed(2), paths: h.count }))} index="dscr" categories={["paths"]} colors={["zinc"]} showLegend={false} showAnimation={false} yAxisWidth={40} />
+          <BarChart className="h-52" data={res.dscr_histogram.map((h) => ({ dscr: h.x.toFixed(2), paths: h.count }))} index="dscr" categories={["paths"]} colors={["stone"]} showLegend={false} showAnimation={false} yAxisWidth={40} />
           <p className="text-[11px] text-muted">Distribution of stressed DSCR for the proposed loan of <span className="num">{inr(res.inputs.proposed_loan_inr)}</span> at <span className="num">{pct(res.inputs.stressed_rate, 2)}</span>. Safe limit: largest loan with P(DSCR ≥ 1.25) ≥ 80%.</p>
         </div>
       </CardBody>

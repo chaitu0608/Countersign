@@ -27,7 +27,7 @@ function LoginForm() {
       <form onSubmit={submit} noValidate={false}>
         <Field id="email" label="Work email" type="email" value={email} onChange={setEmail} autoComplete="email" />
         <Field id="password" label="Password" type="password" value={password} onChange={setPassword} autoComplete="current-password" />
-        {err ? <p className="mb-3 rounded border border-red-200 bg-red-50 px-2.5 py-1.5 text-[12.5px] text-stress" role="alert" data-testid="auth-error">{err}</p> : null}
+        {err ? <p className="mb-3 rounded border border-stress/40 bg-stress/10 px-2.5 py-1.5 text-[12.5px] text-stress" role="alert" data-testid="auth-error">{err}</p> : null}
         <Button variant="primary" className="w-full" disabled={busy} type="submit" data-testid="login-submit">{busy ? "Signing in…" : "Sign in"}</Button>
       </form>
       <div className="mt-4 border-t border-line pt-4">

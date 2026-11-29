@@ -72,7 +72,7 @@ export default function Home() {
         <h1 className="text-[20px] font-semibold">Case intake</h1>
         <p className="mt-0.5 text-[12.5px] text-muted">Bank statement and GST returns in; categorized ledger, GST triangulation, forensics, score and a signed passport out.</p>
       </div>
-      {err ? <p className="rounded-md border border-red-200 bg-red-50 px-3 py-2 text-[12px] text-stress">{err}</p> : null}
+      {err ? <p className="rounded-md border border-stress/40 bg-stress/10 px-3 py-2 text-[12px] text-stress">{err}</p> : null}
 
       <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
         <Card>

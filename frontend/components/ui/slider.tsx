@@ -10,7 +10,7 @@ export function Slider({ label, value, min, max, step, unit, onChange, testId }:
       </div>
       <S.Root className="relative flex h-4 w-full touch-none select-none items-center" value={[value]} min={min} max={max} step={step} onValueChange={(v) => onChange(v[0])} aria-label={label} data-testid={testId}>
         <S.Track className="relative h-1 grow rounded-full bg-line"><S.Range className="absolute h-full rounded-full bg-ink" /></S.Track>
-        <S.Thumb className="block h-3.5 w-3.5 rounded-full border border-ink bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ink/30" aria-label={label} />
+        <S.Thumb className="block h-3.5 w-3.5 rounded-full border border-ink bg-canvas focus:outline-none focus-visible:ring-2 focus-visible:ring-ink/30" aria-label={label} />
       </S.Root>
     </div>
   );

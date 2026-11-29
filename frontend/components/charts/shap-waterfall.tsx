@@ -23,7 +23,7 @@ export function ShapWaterfall({ shap }: { shap: Shap }) {
 }
 
 function Row({ label, sub, left, width, tone, pts, absolute }: { label: string; sub?: number | null; left: number; width: number; tone: "base" | "up" | "down" | "total"; pts: number; absolute?: boolean }) {
-  const color = { base: "bg-zinc-300", total: "bg-ink", up: "bg-emerald-600", down: "bg-red-600" }[tone];
+  const color = { base: "bg-dim", total: "bg-ink", up: "bg-ok", down: "bg-stress" }[tone];
   return (
     <div className="grid grid-cols-[190px_1fr_64px] items-center gap-2">
       <div className="truncate" title={label}>{label}{sub !== undefined && sub !== null ? <span className="num ml-1 text-muted">({fixed(sub, 2)})</span> : null}</div>

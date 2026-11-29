@@ -70,7 +70,7 @@ export default function VerifyPage() {
               <Button variant="primary" onClick={() => { setTamper(null); if (data) run(data); }} disabled={!data || busy} data-testid="verify-original">Verify original data</Button>
               <Button variant="danger" onClick={simulate} disabled={!data || busy} data-testid="simulate-tamper">Simulate ₹1 balance tamper</Button>
             </div>
-            {tamper ? <p className="num rounded border border-amber-200 bg-amber-50 px-2 py-1.5 text-[11.5px]">Changed {tamper.txn_id} (leaf {tamper.index}) balance {inr(tamper.before)} → {inr(tamper.after)}</p> : null}
+            {tamper ? <p className="num rounded border border-watch/40 bg-watch/10 px-2 py-1.5 text-[11.5px]">Changed {tamper.txn_id} (leaf {tamper.index}) balance {inr(tamper.before)} → {inr(tamper.after)}</p> : null}
             {result ? (
               <div className="space-y-2" data-testid="verify-result">
                 <div className="text-[15px] font-semibold">{result.valid ? <span className="text-ok">Verified: data matches the signed passport</span> : <span className="text-stress">Rejected: data does not match the signed passport</span>}</div>
@@ -80,7 +80,7 @@ export default function VerifyPage() {
                   <Check label="Underwriting metrics hash" ok={result.metrics_hash_valid} />
                 </tbody></table>
                 {result.tampered.length ? (
-                  <div className="rounded border border-red-200 bg-red-50 p-2 text-[11.5px]" data-testid="tampered-leaf">
+                  <div className="rounded border border-stress/40 bg-stress/10 p-2 text-[11.5px]" data-testid="tampered-leaf">
                     <div className="font-medium text-stress">Tampered leaf: {result.tampered[0].ref} (index {result.tampered[0].index})</div>
                     <div className="num break-all text-muted">expected {result.tampered[0].expected_hash}</div>
                     <div className="num break-all text-muted">actual&nbsp;&nbsp; {result.tampered[0].actual_hash}</div>

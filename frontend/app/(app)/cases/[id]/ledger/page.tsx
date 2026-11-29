@@ -33,7 +33,7 @@ function Ledger({ id }: { id: string }) {
 
   const columns = useMemo(() => [
     col.accessor("ts", { header: "Date", cell: (c) => <span className="num">{c.getValue().slice(0, 10)}</span> }),
-    col.accessor("narration", { header: "Narration", cell: (c) => <span className="block max-w-[420px] truncate" title={c.getValue()}>{c.getValue()}</span> }),
+    col.accessor("narration", { header: "Narration", cell: (c) => <span className="block max-w-[340px] truncate" title={c.getValue()}>{c.getValue()}</span> }),
     col.accessor("counterparty", { header: "Counterparty", cell: (c) => <span className="block max-w-[180px] truncate">{c.getValue()}</span> }),
     col.accessor("type", { header: "Dir", filterFn: inSet, cell: (c) => <span className="num text-muted">{c.getValue() === "CREDIT" ? "CR" : "DR"}</span> }),
     col.accessor("amount", { header: () => <span className="block text-right">Amount</span>, cell: (c) => <span className={cn("num block text-right", c.row.original.type === "CREDIT" ? "text-ok" : "")}>{inr(c.getValue())}</span> }),
@@ -57,18 +57,18 @@ function Ledger({ id }: { id: string }) {
   const toggle = (arr: string[], v: string, set: (x: string[]) => void) => set(arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
   return (
-    <div className="grid gap-4 xl:grid-cols-[1fr_320px]">
+    <div className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_320px]">
       <Card>
         <div className="flex flex-wrap items-center gap-1.5 border-b border-line px-3 py-2">
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search narration or counterparty" className="h-7 w-56 rounded-md border border-line px-2 text-[12px] outline-none focus:border-ink" aria-label="Search" />
           {CATS.map((c) => (
             <button key={c} onClick={() => toggle(cats, c, setCats)} data-testid={`facet-${c}`}
-              className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", cats.includes(c) ? "border-ink bg-ink text-white" : "border-line text-muted hover:text-ink")}>
+              className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", cats.includes(c) ? "border-ink bg-ink text-canvas" : "border-line text-muted hover:text-ink")}>
               {CATEGORY_LABEL[c]} <span className="num">{counts[c]}</span>
             </button>
           ))}
-          {["CREDIT", "DEBIT"].map((d) => <button key={d} onClick={() => toggle(dir, d, setDir)} className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", dir.includes(d) ? "border-ink bg-ink text-white" : "border-line text-muted")}>{d === "CREDIT" ? "Credits" : "Debits"}</button>)}
-          <button onClick={() => setLowConf(!lowConf)} className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", lowConf ? "border-ink bg-ink text-white" : "border-line text-muted")}>Confidence &lt; 80%</button>
+          {["CREDIT", "DEBIT"].map((d) => <button key={d} onClick={() => toggle(dir, d, setDir)} className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", dir.includes(d) ? "border-ink bg-ink text-canvas" : "border-line text-muted")}>{d === "CREDIT" ? "Credits" : "Debits"}</button>)}
+          <button onClick={() => setLowConf(!lowConf)} className={cn("rounded-md border px-2 py-0.5 text-[11.5px]", lowConf ? "border-ink bg-ink text-canvas" : "border-line text-muted")}>Confidence &lt; 80%</button>
           <span className="num ml-auto text-[11px] text-muted" data-testid="ledger-count">{visible.length} / {data.count}</span>
         </div>
         <div className="max-h-[70vh] overflow-auto">
@@ -80,8 +80,8 @@ function Ledger({ id }: { id: string }) {
             </thead>
             <tbody>
               {visible.slice(0, 400).map((r) => (
-                <tr key={r.id} onClick={() => setSel(r.original)} data-testid="ledger-row" className={cn("cursor-pointer border-b border-line last:border-0 hover:bg-subtle", r.original.is_circular && "bg-red-50/40")}>
-                  {r.getVisibleCells().map((c) => <td key={c.id} className="px-3 py-1.5">{flexRender(c.column.columnDef.cell, c.getContext())}</td>)}
+                <tr key={r.id} onClick={() => setSel(r.original)} data-testid="ledger-row" className={cn("cursor-pointer border-b border-line last:border-0 hover:bg-subtle", r.original.is_circular && "bg-stress/10/40")}>
+                  {r.getVisibleCells().map((c) => <td key={c.id} className="whitespace-nowrap px-3 py-1.5">{flexRender(c.column.columnDef.cell, c.getContext())}</td>)}
                 </tr>
               ))}
             </tbody>
@@ -108,7 +108,7 @@ function PdfCard({ pdf }: { pdf: PdfForensics }) {
         {pdf.forensic_flags.length === 0 ? <p className="text-ok">No structural or content anomalies found.</p> : (
           <ul className="space-y-1.5" data-testid="pdf-flags">
             {pdf.forensic_flags.slice(0, 14).map((f, i) => (
-              <li key={i} className="rounded border border-red-100 bg-red-50/50 px-2 py-1"><span className="font-medium text-stress">{f.kind}</span>{f.page ? <span className="num text-muted"> · p{f.page}</span> : null}<div className="text-[11.5px]">{f.detail}</div></li>
+              <li key={i} className="rounded border border-stress/30 bg-stress/10/50 px-2 py-1"><span className="font-medium text-stress">{f.kind}</span>{f.page ? <span className="num text-muted"> · p{f.page}</span> : null}<div className="text-[11.5px]">{f.detail}</div></li>
             ))}
           </ul>
         )}
@@ -151,7 +151,7 @@ function Drawer({ id, txn, onClose }: { id: string; txn: Txn; onClose: () => voi
               {ex.contributions.map((c) => (
                 <div key={c.feature} className="grid grid-cols-[190px_1fr_56px] items-center gap-2 py-0.5">
                   <span className="truncate" title={c.label}>{c.label}{c.value !== null ? <span className="num text-muted"> = {Number.isInteger(c.value) ? c.value : c.value.toFixed(2)}</span> : null}</span>
-                  <div className="relative h-2 rounded bg-subtle"><div className={cn("absolute h-full rounded", c.contribution >= 0 ? "left-1/2 bg-emerald-600" : "right-1/2 bg-red-600")} style={{ width: `${(Math.abs(c.contribution) / max) * 50}%` }} /></div>
+                  <div className="relative h-2 rounded bg-subtle"><div className={cn("absolute h-full rounded", c.contribution >= 0 ? "left-1/2 bg-ok" : "right-1/2 bg-stress-600")} style={{ width: `${(Math.abs(c.contribution) / max) * 50}%` }} /></div>
                   <span className="num text-right">{c.contribution >= 0 ? "+" : ""}{c.contribution.toFixed(2)}</span>
                 </div>
               ))}

@@ -23,7 +23,7 @@ export default function ReadinessPage() {
           <Badge tone="ok" className="num">{r.counts.READY} ready</Badge><Badge tone="watch" className="num">{r.counts.PARTIAL} partial</Badge><Badge tone="stress" className="num">{r.counts.MISSING} missing</Badge>
         </div>
       </div>
-      <Card className="border-amber-200 bg-amber-50/60 px-4 py-3 text-[13px] font-medium text-watch" data-testid="verdict">{r.verdict}</Card>
+      <Card className="border-watch/40 bg-watch/10/60 px-4 py-3 text-[13px] font-medium text-watch" data-testid="verdict">{r.verdict}</Card>
       {areas.map((area) => (
         <Card key={area}>
           <CardHeader><CardTitle>{area}</CardTitle></CardHeader>

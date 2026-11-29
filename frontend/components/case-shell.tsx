@@ -30,7 +30,7 @@ export function CaseShell({ id, children }: { id: string; children: (c: CaseInfo
     <div className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-3">
         <div>
-          <div className="text-[11px] uppercase tracking-wide text-muted">{c.entity.sector} · {c.entity.city}</div>
+          <div className="hud text-muted">{c.entity.sector} / {c.entity.city}</div>
           <h1 className="text-[20px] font-semibold leading-7" data-testid="entity-name">{c.entity.name}</h1>
           <div className="num mt-0.5 text-[11.5px] text-muted">GSTIN {c.entity.gstin ?? "—"} · Case {c.id.slice(0, 8)}</div>
         </div>
@@ -41,7 +41,7 @@ export function CaseShell({ id, children }: { id: string; children: (c: CaseInfo
       </div>
       <nav className="flex gap-1 text-[12.5px]">
         {tabs.map((t) => (
-          <Link key={t.href} href={t.href} className={cn("rounded-md px-2.5 py-1", path === t.href ? "bg-ink text-white" : "text-muted hover:bg-subtle hover:text-ink")}>{t.label}</Link>
+          <Link key={t.href} href={t.href} className={cn("rounded-md px-2.5 py-1", path === t.href ? "bg-ink text-canvas" : "text-muted hover:bg-subtle hover:text-ink")}>{t.label}</Link>
         ))}
       </nav>
       {c.status === "COMPLETE" ? children(c) : c.status === "FAILED" ? (

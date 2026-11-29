@@ -39,14 +39,14 @@ function View({ id }: { id: string }) {
           <CardHeader><CardTitle>GSTR-3B outward vs bank credits</CardTitle></CardHeader>
           <CardBody>
             <BarChart className="h-56" data-testid="gst-chart" data={rec.monthly.map((m) => ({ month: m.period, "GSTR-3B outward": m.gstr3b_outward_inr, "Bank operating credits": m.bank_operating_credits_inr, "Bank circular credits": m.bank_circular_credits_inr }))}
-              index="month" categories={["GSTR-3B outward", "Bank operating credits", "Bank circular credits"]} colors={["zinc", "emerald", "red"]} valueFormatter={(v: number) => lakh(v)} showAnimation={false} yAxisWidth={72} />
+              index="month" categories={["GSTR-3B outward", "Bank operating credits", "Bank circular credits"]} colors={["neutral", "stone", "sky"]} valueFormatter={(v: number) => lakh(v)} showAnimation={false} yAxisWidth={72} />
           </CardBody>
         </Card>
         <Card>
           <CardHeader><CardTitle>Input tax credit: claimed (3B) vs available (2B)</CardTitle></CardHeader>
           <CardBody>
             <BarChart className="h-56" data={rec.monthly.map((m) => ({ month: m.period, "ITC claimed in 3B": m.itc_3b_inr, "ITC available in 2B": m.itc_2b_inr }))}
-              index="month" categories={["ITC claimed in 3B", "ITC available in 2B"]} colors={["amber", "zinc"]} valueFormatter={(v: number) => lakh(v)} showAnimation={false} yAxisWidth={72} />
+              index="month" categories={["ITC claimed in 3B", "ITC available in 2B"]} colors={["stone", "neutral"]} valueFormatter={(v: number) => lakh(v)} showAnimation={false} yAxisWidth={72} />
           </CardBody>
         </Card>
       </div>
@@ -60,7 +60,7 @@ function View({ id }: { id: string }) {
             <CardHeader><CardTitle>Circular loops (≤ 72 h)</CardTitle><Badge tone={net.cycle_count ? "stress" : "ok"} className="num" data-testid="cycle-count">{net.cycle_count}</Badge></CardHeader>
             <CardBody className="max-h-[230px] space-y-2 overflow-auto text-[12px]">
               {net.cycles.length === 0 ? <p className="text-ok">No round-tripping loops detected.</p> : net.cycles.map((c, i) => (
-                <div key={i} className="rounded border border-red-100 bg-red-50/40 px-2 py-1.5" data-testid="cycle-row">
+                <div key={i} className="rounded border border-stress/30 bg-stress/10/40 px-2 py-1.5" data-testid="cycle-row">
                   <div className="flex justify-between"><Badge tone="stress">{c.kind}</Badge><span className="num">{lakh(c.total_inr)} · {c.occurrences}×</span></div>
                   <div className="mt-1 truncate text-[11.5px]" title={c.path.join(" → ")}>{c.path.join(" → ")}</div>
                   <div className="num text-[11px] text-muted">fastest return {Math.min(...c.legs.map((l) => l.hours))} h</div>
@@ -101,7 +101,7 @@ function Concentration({ rec, net }: { rec: Reconciliation; net: Network }) {
   );
 }
 
-const KIND_COLOR: Record<string, string> = { self: "#09090B", buyer: "#047857", supplier: "#52525B", circular: "#B91C1C", lender: "#B45309", personal: "#A16207", tax: "#71717A", other: "#A1A1AA" };
+const KIND_COLOR: Record<string, string> = { self: "#ECE6D8", buyer: "#8CC6A0", supplier: "#8A8478", circular: "#86B6F0", lender: "#E3B36B", personal: "#C9A46A", tax: "#6F6A60", other: "#4A463F" };
 
 function Graph({ net }: { net: Network }) {
   const { nodes, edges } = useMemo(() => {
@@ -111,23 +111,23 @@ function Graph({ net }: { net: Network }) {
     [...net.nodes].filter((n) => n.id !== "SELF").sort((a, b) => flow(b) - flow(a)).slice(0, 26).forEach((n) => keep.add(n.id));
     const list = net.nodes.filter((n) => keep.has(n.id) && n.id !== "SELF");
     const maxFlow = Math.max(1, ...list.map(flow));
-    const nodes: Node[] = [{ id: "SELF", position: { x: 0, y: 0 }, data: { label: "MSME (self)" }, style: { background: "#09090B", color: "#fff", border: "none", fontSize: 11, width: 110 } }];
+    const nodes: Node[] = [{ id: "SELF", position: { x: 0, y: 0 }, data: { label: "MSME (self)" }, style: { background: "#ECE6D8", color: "#0A0908", border: "none", borderRadius: 0, fontSize: 11, width: 110 } }];
     list.forEach((n, i) => {
       const a = (2 * Math.PI * i) / list.length;
       const rad = n.in_cycle ? 190 : 300;
       nodes.push({ id: n.id, position: { x: Math.cos(a) * rad, y: Math.sin(a) * rad }, data: { label: n.label },
-        style: { fontSize: 10, width: 120 + 40 * (flow(n) / maxFlow), border: `1.5px solid ${n.in_cycle ? "#B91C1C" : KIND_COLOR[n.kind] ?? "#A1A1AA"}`, background: n.in_cycle ? "#FEF2F2" : "#FFFFFF", color: "#09090B" } });
+        style: { fontSize: 10, width: 120 + 40 * (flow(n) / maxFlow), border: `1px solid ${n.in_cycle ? "#86B6F0" : KIND_COLOR[n.kind] ?? "#4A463F"}`, borderRadius: 0, background: n.in_cycle ? "rgba(134,182,240,0.12)" : "#11100E", color: "#ECE6D8" } });
     });
     const edges: Edge[] = net.edges.filter((e) => keep.has(e.source) && keep.has(e.target)).map((e, i) => ({
       id: `e${i}`, source: e.source, target: e.target, animated: e.circular, label: lakh(e.amount),
-      labelStyle: { fontSize: 9, fontFamily: "JetBrains Mono" }, markerEnd: { type: MarkerType.ArrowClosed, color: e.circular ? "#B91C1C" : "#A1A1AA" },
-      style: { stroke: e.circular ? "#B91C1C" : "#D4D4D8", strokeWidth: e.circular ? 2 : 1, strokeDasharray: e.inferred ? "4 3" : undefined },
+      labelStyle: { fontSize: 9, fontFamily: "JetBrains Mono" }, markerEnd: { type: MarkerType.ArrowClosed, color: e.circular ? "#86B6F0" : "#4A463F" },
+      style: { stroke: e.circular ? "#86B6F0" : "#3A362F", strokeWidth: e.circular ? 2 : 1, strokeDasharray: e.inferred ? "4 3" : undefined },
     }));
     return { nodes, edges };
   }, [net]);
   return (
     <ReactFlow nodes={nodes} edges={edges} fitView minZoom={0.2} proOptions={{ hideAttribution: true }} nodesConnectable={false}>
-      <Background gap={20} color="#F4F4F5" />
+      <Background gap={20} color="#1A1815" />
       <Controls showInteractive={false} />
     </ReactFlow>
   );

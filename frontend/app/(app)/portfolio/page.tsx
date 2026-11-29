@@ -28,7 +28,7 @@ export default function PortfolioPage() {
       <Card>
         <CardHeader>
           <CardTitle>Watchlist</CardTitle>
-          <div className="flex gap-1">{(["ALL", "HIGH_STRESS", "WATCHLIST", "STABLE"] as const).map((b) => <button key={b} onClick={() => setBand(b)} className={`rounded-md border px-2 py-0.5 text-[11.5px] ${band === b ? "border-ink bg-ink text-white" : "border-line text-muted"}`}>{b.replace("_", " ").toLowerCase()}</button>)}</div>
+          <div className="flex gap-1">{(["ALL", "HIGH_STRESS", "WATCHLIST", "STABLE"] as const).map((b) => <button key={b} onClick={() => setBand(b)} className={`rounded-md border px-2 py-0.5 text-[11.5px] ${band === b ? "border-ink bg-ink text-canvas" : "border-line text-muted"}`}>{b.replace("_", " ").toLowerCase()}</button>)}</div>
         </CardHeader>
         <div className="overflow-x-auto">
           <table className="w-full text-[12.5px]" data-testid="portfolio-table">

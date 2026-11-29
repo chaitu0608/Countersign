@@ -25,7 +25,7 @@ export default function SignupPage() {
         <Field id="name" label="Your name" value={name} onChange={setName} autoComplete="name" />
         <Field id="email" label="Work email" type="email" value={email} onChange={setEmail} autoComplete="email" />
         <Field id="password" label="Password" type="password" value={password} onChange={setPassword} autoComplete="new-password" hint="At least 10 characters." />
-        {err ? <p className="mb-3 rounded border border-red-200 bg-red-50 px-2.5 py-1.5 text-[12.5px] text-stress" role="alert" data-testid="auth-error">{err}</p> : null}
+        {err ? <p className="mb-3 rounded border border-stress/40 bg-stress/10 px-2.5 py-1.5 text-[12.5px] text-stress" role="alert" data-testid="auth-error">{err}</p> : null}
         <Button variant="primary" className="w-full" disabled={busy} type="submit" data-testid="signup-submit">{busy ? "Creating…" : "Create workspace"}</Button>
       </form>
       <p className="mt-4 text-[12.5px] text-muted">Already have an account? <Link href="/login" className="text-ink underline">Sign in</Link></p>
