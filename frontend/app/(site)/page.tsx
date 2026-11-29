@@ -17,10 +17,10 @@ const CAT_LABEL: Record<Category, string> = {
   INFORMAL_EMI_OBLIGATION: "Informal EMIs", STATUTORY_TAX_GST: "Tax", CIRCULAR_SELF_TRANSFER: "Circular",
 };
 const SCENES = [
-  { key: "Read", eyebrow: "(01) Read / Bank + GST / Every transaction", a: "Every rupee", b: "on the record.", body: "KhataSense reads a small business's bank statement and GST returns, transaction by transaction, and checks the PDF for edits before anything is scored." },
+  { key: "Read", eyebrow: "(01) For NBFCs / MSME co-lending / Every file", a: "The file your", b: "partner bank trusts.", body: "KhataSense reads a small business's bank statement and GST returns, checks the PDF for edits, separates real revenue from dressed-up turnover, and seals the file so your co-lending bank can verify it instead of redoing it." },
   { key: "Separate", eyebrow: "(02) Separate / Money graph / Circular loops", a: "Real revenue,", b: "not round trips.", body: "Money sent out and brought back in a loop looks like turnover. KhataSense finds the loops on the money graph and takes them out of revenue." },
   { key: "Obligations", eyebrow: "(03) Obligations / EMIs, drawings, tax", a: "What it owes", b: "every month.", body: "Informal EMIs paid over UPI, owner drawings and tax are pulled out of the narrations, so repayment capacity is measured on what is actually left." },
-  { key: "Seal", eyebrow: "(04) Seal / Merkle passport / Ed25519", a: "A file the bank", b: "can verify.", body: "Every transaction becomes a leaf in a signed Merkle tree. Change one rupee and the root no longer matches. The partner bank checks it without trusting us." },
+  { key: "Seal", eyebrow: "(04) Seal / Merkle passport / Ed25519", a: "Verified,", b: "not re-underwritten.", body: "Every transaction becomes a leaf in a signed Merkle tree. Change one rupee and the root no longer matches. The partner bank checks it without trusting us." },
 ] as const;
 const STEPS = [
   ["Read", "Every entry,", "every source.", ["AA JSON, CSV or PDF statement,", "plus GSTR-1, 2B and 3B."]],
