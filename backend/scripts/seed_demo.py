@@ -37,7 +37,12 @@ async def main() -> None:
                 s.add(u)
             users[role] = u
         await s.commit()
-        have = {c.bundle_key for c in (await s.execute(select(UnderwritingCase).where(UnderwritingCase.org_id == org.id))).scalars()}
+        existing = list((await s.execute(select(UnderwritingCase).where(UnderwritingCase.org_id == org.id))).scalars())
+        for c in existing:  # a failed or interrupted analysis is redone, not kept
+            if c.status != "COMPLETE":
+                await s.delete(c)
+        await s.commit()
+        have = {c.bundle_key for c in existing if c.status == "COMPLETE"}
         todo = []
         for k in KEYS:
             if k not in have:

@@ -33,6 +33,8 @@ async def create_sandbox(s: AsyncSession) -> tuple[Organization, dict[str, User]
     tpl = await template_org(s)
     if tpl is None:
         raise LookupError("demo template missing")
+    if not (await s.execute(select(UnderwritingCase.id).where(UnderwritingCase.org_id == tpl.id, UnderwritingCase.status == "COMPLETE").limit(1))).first():
+        raise LookupError("demo template has no analyzed cases")
     org = Organization(name="Demo NBFC (synthetic, your private copy)", kind=SANDBOX)
     s.add(org)
     await s.flush()

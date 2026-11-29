@@ -21,6 +21,7 @@ def upgrade() -> None:
     op.create_index("ix_organizations_kind", "organizations", ["kind"])
     # The demo workspace used to be identified by name only; mark it explicitly.
     op.execute("UPDATE organizations SET kind = 'demo_template' WHERE name = 'KhataSense Demo NBFC (synthetic)'")
+    op.execute("UPDATE organizations SET kind = 'demo_sandbox' WHERE name = 'Demo NBFC (synthetic, your private copy)'")
 
 
 def downgrade() -> None:

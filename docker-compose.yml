@@ -2,11 +2,12 @@ services:
   postgres:
     image: postgres:16
     environment: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: khatasense }
-    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
     healthcheck: { test: ["CMD-SHELL", "pg_isready -U ks"], interval: 5s, retries: 20 }
+    restart: unless-stopped
   redis:
     image: redis:7
-    ports: ["6379:6379"]
+    restart: unless-stopped
   api:
     build: { context: ., dockerfile: backend/Dockerfile }
     environment:
@@ -16,6 +17,8 @@ services:
       KS_DEMO_ENABLED: ${KS_DEMO_ENABLED:-1}
     command: sh -c "cd backend && alembic upgrade head && cd .. && uvicorn backend.app.api.main:app --host 0.0.0.0 --port 8000"
     expose: ["8000"]   # not published: the browser reaches the API only through the web origin
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/api/v1/health')"], interval: 10s, retries: 30 }
+    restart: unless-stopped
     depends_on: { postgres: { condition: service_healthy }, redis: { condition: service_started } }
     volumes: ["./backend/artifacts:/app/backend/artifacts", "./backend/sample_bundles:/app/backend/sample_bundles", "storage:/app/backend/storage"]
   worker:
@@ -25,10 +28,22 @@ services:
       REDIS_URL: redis://redis:6379/0
     command: arq backend.app.worker.WorkerSettings
     depends_on: [api]
+    restart: unless-stopped
     volumes: ["./backend/artifacts:/app/backend/artifacts", "./backend/sample_bundles:/app/backend/sample_bundles", "storage:/app/backend/storage"]
   web:
     build: { context: frontend, args: { KS_API_ORIGIN: "http://api:8000" } }
     ports: ["3000:3000"]
-    depends_on: [api]
+    depends_on: { api: { condition: service_healthy } }
+    restart: unless-stopped
+  caddy:   # optional public edge: docker compose --profile edge up -d (set SITE_ADDRESS to your domain)
+    image: caddy:2.10
+    profiles: ["edge"]
+    environment: { SITE_ADDRESS: "${SITE_ADDRESS:-localhost}" }
+    ports: ["80:80", "443:443"]
+    volumes: ["./deploy/Caddyfile:/etc/caddy/Caddyfile:ro", "caddy_data:/data"]
+    depends_on: [web, api]
+    restart: unless-stopped
 volumes:
   storage: {}
+  pgdata: {}
+  caddy_data: {}
