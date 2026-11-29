@@ -14,6 +14,13 @@ function UserMenu() {
   return (
     <div className="hud flex items-center gap-4 border-l border-line pl-4" data-testid="user-menu">
       <Link href="/team" title={me.org.name} className="whitespace-nowrap text-muted hover:text-ink"><span className="text-ink">{me.name}</span> / {me.role.toLowerCase()}</Link>
+      {me.org.kind === "demo_sandbox" ? (
+        <button className="inline-flex h-9 items-center border border-signal/60 px-3 text-signal transition-colors hover:border-signal" data-testid="demo-switch"
+          title="The demo has one maker and one checker. Switch to play the other role."
+          onClick={async () => { await api.demoLogin(me.role === "CHECKER" ? "MAKER" : "CHECKER"); window.location.reload(); }}>
+          Act as {me.role === "CHECKER" ? "maker" : "checker"}
+        </button>
+      ) : null}
       <button className="inline-flex h-9 items-center border border-ink/40 px-4 text-ink transition-colors hover:border-ink" onClick={async () => { await api.logout().catch(() => undefined); window.location.href = "/login"; }}>Sign out</button>
     </div>
   );

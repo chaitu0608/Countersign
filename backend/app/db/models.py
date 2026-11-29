@@ -21,6 +21,8 @@ class Organization(Base):
     __tablename__ = "organizations"
     id: Mapped[uuid.UUID] = mapped_column(Uuid, primary_key=True, default=uuid.uuid4)
     name: Mapped[str] = mapped_column(String(120))
+    # lender | demo_template (seeded, read-only source) | demo_sandbox (one private copy per demo visitor)
+    kind: Mapped[str] = mapped_column(String(16), default="lender", server_default="lender", index=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
 
 

@@ -1,6 +1,7 @@
 """FastAPI application. All numbers returned come from persisted pipeline output."""
 from __future__ import annotations
 
+import asyncio
 import json
 import os
 import shutil
@@ -18,7 +19,7 @@ from backend.app.config import CORS_ORIGINS, REDIS_URL, USE_QUEUE
 from backend.app.db.models import Organization, Session, User, BankTransaction, CryptographicPassport, GstFiling, MsmeEntity, UnderwritingCase, UnderwritingResult
 from backend.app.db.session import get_session
 from backend.app.ml import scoring
-from backend.app.services import analysis, audit, credit_memo, crypto
+from backend.app.services import analysis, audit, credit_memo, crypto, demo
 from backend.app.services.auth import (ROLES, check_password, cookie_args, current_user, hash_password, new_session, rate_limit,
                                        require_admin, token_hash, user_by_email)
 
@@ -92,6 +93,12 @@ async def demo_bundles() -> list[dict]:
     return out
 
 
+async def _not_sandbox(s: AsyncSession, user: User) -> None:
+    org = await s.get(Organization, user.org_id)
+    if org is not None and org.kind != "lender":
+        raise HTTPException(403, "The demo workspace cannot analyze new files or add people. Create a lender workspace to use your own.")
+
+
 async def _create_case(s: AsyncSession, meta: dict, folder_src: Path | None, uploads: dict[str, bytes] | None, requested: float, key: str | None, user: User) -> UnderwritingCase:
     pan = meta.get("pan") or ""
     e = MsmeEntity(name=meta["name"], gstin=meta.get("gstin"), pan_masked=(pan[:2] + "XXXX" + pan[-4:]) if len(pan) == 10 else None,
@@ -121,6 +128,7 @@ async def create_demo_case(bundle_key: str, bg: BackgroundTasks, body: DemoReque
     if not (src / "bundle_meta.json").exists():
         raise HTTPException(404, f"Unknown demo bundle '{bundle_key}'")
     meta = json.loads((src / "bundle_meta.json").read_text())
+    await _not_sandbox(s, user)
     c = await _create_case(s, meta, src, None, (body or DemoRequest()).requested_amount_inr, bundle_key, user)
     mode = await _enqueue(c.id, bg)
     return {"id": str(c.id), "status": c.status, "execution": mode}
@@ -131,6 +139,7 @@ async def upload_case(bg: BackgroundTasks, name: str = Form(...), gstin: str = F
                       requested_amount_inr: float = Form(2_000_000), bank_statement: UploadFile = File(...),
                       bank_pdf: UploadFile | None = File(None), gstr1: UploadFile = File(...), gstr3b: UploadFile = File(...),
                       gstr2b: UploadFile = File(...), s: AsyncSession = Depends(get_session), user: User = Depends(current_user)) -> dict:
+    await _not_sandbox(s, user)
     if not 0 < requested_amount_inr <= 50_000_000:
         raise HTTPException(422, "Requested amount must be between ₹1 and ₹5 crore.")
 
@@ -324,14 +333,31 @@ async def check_decision(case_id: uuid.UUID, body: DecisionRequest, s: AsyncSess
 
 @app.post(f"{api}/cases/{{case_id}}/decisions")
 async def post_decision(case_id: uuid.UUID, body: DecisionRequest, s: AsyncSession = Depends(get_session), user: User = Depends(current_user)) -> dict:
-    """The actor is always the signed-in user; the client cannot choose who it acts as."""
+    """The actor is always the signed-in user; the client cannot choose who it acts as. Decisions on one case are
+    serialized (row lock + process lock) so two people cannot both act on the same pending recommendation."""
     await _result_or_409(s, case_id, user)
+    async with _case_lock(case_id):
+        # FOR NO KEY UPDATE: serializes deciders on this case but does not block the audit insert's foreign-key check
+        await s.execute(select(UnderwritingCase.id).where(UnderwritingCase.id == case_id).with_for_update(key_share=True))
+        return await _decide_locked(s, case_id, body, user)
+
+
+_locks: dict[uuid.UUID, asyncio.Lock] = {}
+
+
+def _case_lock(case_id: uuid.UUID) -> asyncio.Lock:
+    return _locks.setdefault(case_id, asyncio.Lock())
+
+
+async def _decide_locked(s: AsyncSession, case_id: uuid.UUID, body: DecisionRequest, user: User) -> dict:
     err = audit.validate(body.action, user, body.reason, audit.decision_state(await audit.case_events(case_id)))
     if err:
         raise HTTPException(422, err)
     role = "CHECKER" if body.action in audit.CHECKER_ACTIONS else "MAKER"
     await audit.record(case_id, user.name, role, body.action, {"amount_inr": body.amount_inr, "reason": body.reason.strip(), "actor_id": str(user.id)}, org_id=user.org_id)
-    return _decisions_json(await audit.case_events(case_id), user)
+    out = _decisions_json(await audit.case_events(case_id), user)
+    await s.commit()  # releases the row lock
+    return out
 
 
 @app.get(f"{api}/audit")
@@ -366,12 +392,11 @@ async def portfolio(s: AsyncSession = Depends(get_session), user: User = Depends
 
 # ---------------- public showcase (demo workspace only; synthetic data)
 
-DEMO_ORG = "KhataSense Demo NBFC (synthetic)"
 DEMO_ENABLED = os.environ.get("KS_DEMO_ENABLED", "1") == "1"
 
 
 async def _demo_org(s: AsyncSession) -> Organization | None:
-    return (await s.execute(select(Organization).where(Organization.name == DEMO_ORG))).scalar_one_or_none()
+    return await demo.template_org(s)
 
 
 @app.get(f"{api}/showcase")
@@ -409,16 +434,31 @@ async def showcase(s: AsyncSession = Depends(get_session)) -> dict:
 
 @app.post(f"{api}/auth/demo")
 async def demo_login(request: Request, response: Response, role: str = "MAKER", s: AsyncSession = Depends(get_session)) -> dict:
-    """Signs the visitor into the shared synthetic demo workspace. Disabled with KS_DEMO_ENABLED=0."""
+    """Signs the visitor into their own private copy of the synthetic demo workspace (created on first use, kept for
+    24 h). Asking for the other role inside the same copy switches between its maker and checker. KS_DEMO_ENABLED=0 disables it."""
     if not DEMO_ENABLED:
         raise HTTPException(404, "The demo workspace is not available on this server.")
-    rate_limit(request, "demo", 30, 300)
-    org = await _demo_org(s)
-    u = (await s.execute(select(User).where(User.org_id == org.id, User.role == ("CHECKER" if role == "CHECKER" else "MAKER")))).scalar_one_or_none() if org else None
-    if u is None:
-        raise HTTPException(503, "The demo workspace has not been set up. Run backend/scripts/seed_demo.py.")
+    want = "CHECKER" if role == "CHECKER" else "MAKER"
+    current = None
+    tok = request.cookies.get("ks_session")
+    if tok:
+        row = await s.get(Session, token_hash(tok))
+        u0 = await s.get(User, row.user_id) if row else None
+        org0 = await s.get(Organization, u0.org_id) if u0 else None
+        if org0 is not None and org0.kind == demo.SANDBOX:
+            current = org0
+    if current is None:
+        rate_limit(request, "demo", 10, 600)  # each new sandbox copies four cases; cap creation per IP
+        await demo.purge_expired(s)
+        try:
+            current, users = await demo.create_sandbox(s)
+        except LookupError as exc:
+            raise HTTPException(503, "The demo workspace has not been set up. Run backend/scripts/seed_demo.py.") from exc
+    else:
+        users = await demo.sandbox_users(s, current.id)
+    u = users[want]
     response.set_cookie(value=await new_session(s, u), **cookie_args())
-    return _user_json(u, org)
+    return _user_json(u, current)
 
 
 # ---------------- authentication and team
@@ -475,6 +515,7 @@ async def team(s: AsyncSession = Depends(get_session), user: User = Depends(curr
 @app.post(f"{api}/team", status_code=201)
 async def invite(body: InviteRequest, s: AsyncSession = Depends(get_session), admin: User = Depends(require_admin)) -> dict:
     """Admin adds a colleague with a one-time password they change on first use (password change is backlog)."""
+    await _not_sandbox(s, admin)
     if body.role not in ROLES:
         raise HTTPException(422, "Role must be ADMIN, MAKER or CHECKER.")
     if await user_by_email(s, body.email):
@@ -486,7 +527,7 @@ async def invite(body: InviteRequest, s: AsyncSession = Depends(get_session), ad
 
 
 def _user_json(u: User, org: Organization | None) -> dict:
-    return {"id": str(u.id), "name": u.name, "email": u.email, "role": u.role, "org": {"id": str(u.org_id), "name": org.name if org else ""}}
+    return {"id": str(u.id), "name": u.name, "email": u.email, "role": u.role, "org": {"id": str(u.org_id), "name": org.name if org else "", "kind": org.kind if org else "lender"}}
 
 
 @app.get(f"{api}/readiness")

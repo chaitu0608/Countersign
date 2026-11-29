@@ -32,7 +32,7 @@ function LoginForm() {
       </form>
       <div className="mt-4 border-t border-line pt-4">
         <Button className="w-full" onClick={demo} disabled={busy} data-testid="demo-login">Try the demo workspace</Button>
-        <p className="mt-2 text-[11.5px] text-muted">Four synthetic borrowers, shared with other visitors. No real data.</p>
+        <p className="mt-2 text-[11.5px] text-muted">Your own private copy of four synthetic borrowers, kept for 24 hours. No real data.</p>
       </div>
       <p className="mt-4 text-[12.5px] text-muted">New lender? <Link href="/signup" className="text-ink underline">Create a workspace</Link></p>
     </AuthShell>

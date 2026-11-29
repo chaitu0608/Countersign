@@ -5,11 +5,16 @@ const API = process.env.E2E_API_URL ?? "http://localhost:8000";
 function watch(page: Page) {
   const consoleErrors: string[] = [];
   const serverErrors: string[] = [];
-  // 401s are expected: the test first visits a page while signed out to check the redirect to sign-in.
-  page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("status of 401")) consoleErrors.push(m.text()); });
+  const unauthorized: string[] = [];
+  // The browser logs every 401 as a console error. Those are checked precisely below (only the one signed-out
+  // request in step 0 may return 401), so they are not double-counted here.
+  page.on("console", (m) => { if (m.type() === "error" && !/status of 401/.test(m.text())) consoleErrors.push(m.text()); });
   page.on("pageerror", (e) => consoleErrors.push(`pageerror: ${e.message}`));
-  page.on("response", (r) => { if (r.status() >= 500) serverErrors.push(`${r.status()} ${r.url()}`); });
-  return { consoleErrors, serverErrors };
+  page.on("response", (r) => {
+    if (r.status() >= 500) serverErrors.push(`${r.status()} ${r.url()}`);
+    if (r.status() === 401) unauthorized.push(new URL(r.url()).pathname);
+  });
+  return { consoleErrors, serverErrors, unauthorized };
 }
 
 /** A fresh lender workspace per run, created through the real sign-up page; returns the admin's credentials. */
@@ -165,9 +170,22 @@ test("tampered stressed case end to end, then circular network and passport tamp
   expect(r.status()).toBe(404);
   await other.close();
 
+  // 11c. Demo: a visitor gets a private copy and can play both maker and checker
+  const demoCtx = await page.context().browser()!.newContext({ baseURL: page.url().split("/login")[0] });
+  const pd = await demoCtx.newPage();
+  await pd.goto("/");
+  await pd.getByTestId("landing-demo").click();
+  await pd.waitForURL(/\/cases$/);
+  await expect(pd.getByTestId("user-menu")).toContainText("maker");
+  await pd.getByTestId("demo-switch").click();
+  await expect(pd.getByTestId("user-menu")).toContainText("checker");
+  await demoCtx.close();
+
   // 12. API sanity from the test runner and global error budget
   const health = await page.request.get(`${API}/api/v1/health`);
   expect(health.status()).toBe(200);
   expect(w.serverErrors, w.serverErrors.join("\n")).toEqual([]);
   expect(w.consoleErrors, w.consoleErrors.join("\n")).toEqual([]);
+  // the only 401s allowed are from the signed-out visit to /portfolio in step 0: the page's data and the header's /me
+  expect([...w.unauthorized].sort(), w.unauthorized.join("\n")).toEqual(["/api/v1/auth/me", "/api/v1/portfolio"]);
 });

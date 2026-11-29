@@ -24,9 +24,9 @@ KEYS = ["healthy_precision_components", "commingled_kirana_distributor", "circul
 async def main() -> None:
     from backend.app.api.main import SAMPLES, _create_case
     async with SessionLocal() as s:
-        org = (await s.execute(select(Organization).where(Organization.name == DEMO_ORG))).scalar_one_or_none()
-        if org is None:
-            org = Organization(name=DEMO_ORG)
+        org = (await s.execute(select(Organization).where(Organization.kind == "demo_template"))).scalar_one_or_none()
+        if org is None:  # the template is never signed into; visitors get private copies (services/demo.py)
+            org = Organization(name=DEMO_ORG, kind="demo_template")
             s.add(org)
             await s.flush()
         users = {}
