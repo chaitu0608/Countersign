@@ -158,7 +158,8 @@ test("tampered stressed case end to end, then circular network and passport tamp
   // 11. Landing page: public, numbers from the demo workspace, sign-in link
   await page.goto("/");
   await expect(page.getByTestId("ledger-cloud").first()).toBeVisible();
-  await expect(page.getByTestId("landing-fig")).toContainText("Point cloud");
+  await expect(page.getByTestId("landing-fig")).toContainText("Fig. 01");
+  await expect(page.getByTestId("ledger-cloud")).toContainText("What you see");
   await page.getByTestId("landing-open-app").click();
   await expect(page).toHaveURL(/\/login$/);
 

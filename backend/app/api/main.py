@@ -417,13 +417,17 @@ async def showcase(s: AsyncSession = Depends(get_session)) -> dict:
                       "circular_credits_inr": m["circular_credits_inr"], "gross_credits_inr": m["gross_credits_inr"],
                       "itc_mismatch_pct": r.reconciliation.get("itc_mismatch_pct"), "loop": (r.graph.get("cycles") or [None])[0],
                       "loops": r.graph.get("cycle_count", 0), "period": [m["period_start"], m["period_end"]],
-                      "agents_seconds": round(sum(x["duration_ms"] for x in (r.trajectory or [])) / 1000, 2)})
-    focus_case, focus_entity, _ = max(rows, key=lambda x: x[2].metrics["circular_credits_inr"] / max(x[2].metrics["gross_credits_inr"], 1))
+                      "agents_seconds": round(sum(x["duration_ms"] for x in (r.trajectory or [])) / 1000, 2),
+                      "true_revenue_inr": m["true_operating_revenue_inr"], "emi_monthly_inr": m["detected_emi_monthly_inr"],
+                      "drawings_monthly_inr": m["personal_drawings_monthly_inr"]})
+    focus_case, focus_entity, focus_result = max(rows, key=lambda x: x[2].metrics["circular_credits_inr"] / max(x[2].metrics["gross_credits_inr"], 1))
     txns = (await s.execute(select(BankTransaction).where(BankTransaction.case_id == focus_case.id).order_by(BankTransaction.seq))).scalars().all()
     pp = (await s.execute(select(CryptographicPassport).where(CryptographicPassport.case_id == focus_case.id))).scalar_one()
     bench = json.loads((ART / "model_benchmarks.json").read_text()) if (ART / "model_benchmarks.json").exists() else {}
     return {"available": True, "demo_login": DEMO_ENABLED, "files": files,
             "focus": {"key": focus_case.bundle_key, "name": focus_entity.name,
+                      "loops": [{"path": c["path"], "occurrences": c["occurrences"], "total_inr": c["total_inr"], "hours": min((leg["hours"] for leg in c.get("legs", [])), default=None)}
+                                for c in sorted(focus_result.graph.get("cycles") or [], key=lambda c: -c["total_inr"])[:5]],
                       "points": [[t.ts.isoformat(), float(t.amount), t.category] for t in txns],
                       "passport": {"merkle_root": pp.merkle_root, "signature": pp.signature, "leaf_count": pp.passport["leaf_count"], "model_version": pp.model_version}},
             "metrics": {"macro_f1": bench.get("categorizer", {}).get("test", {}).get("macro_f1"),
