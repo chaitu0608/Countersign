@@ -24,7 +24,6 @@ commands; none run automatically.
 | CLAUDE.md upkeep | `claude-md-improver` | anthropics/claude-plugins-official (Apache-2.0) |
 | Security threat model | `threat-model` | anthropics/claude-plugins-official (Apache-2.0) |
 | Landing-page visual language | `survey-instrument-ui` | written for this project (studied from the Norrvik template) |
-| Page-rebuild effect (private builds) | `swarm-cursors` | harshit403-pixel/reveal-cursors (credits Joel Califa; unlicensed engine) |
 
 Tools: Playwright MCP (`.mcp.json`, `@playwright/mcp` pinned), graphify (`graphify update .`, output in `graphify-out/`, git-ignored).
 
@@ -52,3 +51,24 @@ never runs in app workflows.
 | shanraisshan/claude-code-best-practice | Its skills are examples (weather, time). Its guidance was applied to CLAUDE.md instead. |
 | mattpocock/skills (tdd, code-review, …) | Overlap with superpowers and ponytail; only `handoff` added. |
 | Remaining pm-skills, marketingskills, product-engineering skills | Outside this project's current scope (ads, SEO programs, OKRs, Supabase/Clerk setup, etc.). |
+
+## Closure: every resource from the original list (2026-11-29)
+| Resource | Status | Used for in this pass |
+|---|---|---|
+| graphify | installed, used | `graphify update .` before edits; targeted lookups (grep still used where faster) |
+| ponytail | installed, used | kept changes minimal: no new runtime dependency for auth, sandboxes or the site |
+| i-have-adhd | installed, light use | short status updates |
+| walkthrough-buddy | installed, not used this pass | reserved for engineer onboarding |
+| mattpocock/skills | `handoff` only; rest redundant with superpowers | PROGRESS.md resume section |
+| claude-code-best-practice | read; guidance applied to CLAUDE.md | no skills installed (examples only) |
+| gstack | **runtime not installed** (≈3 000-line setup script, Bun installer via curl, telemetry); methodology used | office-hours questions in STARTUP.md; ship/QA checklists informed QA.md |
+| pm-skills | installed subset, used | beachhead, ICP, value proposition, positioning, pricing hypothesis, pre-mortem |
+| product-engineering | `ui-design`, `ship-check` used | contrast and density review; release checklist |
+| marketingskills | installed subset, used | landing copy, CTA order, site structure |
+| superpowers | `systematic-debugging`, `verification-before-completion`, `writing-plans` used | e.g. the decision-lock deadlock and the four Docker defects were traced, fixed and re-verified |
+| anthropics/skills | `frontend-design`, `webapp-testing` used | design direction; Playwright checks |
+| playwright-mcp | configured in `.mcp.json` | checks ran with the Playwright library directly (same engine) |
+| frontend-design | used | app restyle |
+| Norrvik template | **adopted** under the founder's template licence | marketing site uses its compiled stylesheet and markup patterns; app uses its tokens |
+| reveal-cursors / swarm | **removed** from the site and from git | does not fit the Norrvik system; engine is unlicensed (kept only locally, git-ignored) |
+| Claude subagents | one web-fetch agent (template inspection) | no other subagents: the review needed shared context more than parallelism |

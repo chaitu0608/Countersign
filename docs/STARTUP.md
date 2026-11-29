@@ -82,20 +82,37 @@ Record answers verbatim; do not lead. Nothing here is a finding until it is aske
 10. Who else would need to say yes to a pilot, and what would stop it?
 Then show the 90-second demo and ask: "What is wrong or missing?"
 
-## Scorecard (out of 100)
-| Area | Score | Why |
-|---|---|---|
-| Problem and wedge clarity | 13 / 15 | Clear buyer, regulation-dated wedge; unvalidated by interviews |
-| Product works end to end | 17 / 20 | Full pipeline, E2E-tested; synthetic data only |
-| Technical depth / defensibility | 13 / 15 | GST triangulation, loop detection, forensics, exact SHAP, Merkle passport |
-| Security and trust basics | 10 / 15 | Auth, tenancy, four-eyes, headers; no SSO, KMS, pen test, DPDP review |
-| Design and site | 8 / 10 | Clear 5-second message, honest status; no user testing |
-| Hostability | 6 / 10 | Same-origin, Docker files, env documented; not deployed, Compose not run |
-| Customer evidence | 0 / 10 | No conversations, pilots or LOIs |
-| Go-to-market plan | 3 / 5 | Beachhead, positioning, pricing hypothesis, 90-day plan; no channel tested |
-| **Total** | **70 / 100** | |
+## Scorecard (out of 100): same rubric as the first assessment
+| Area | Before | Now | Evidence |
+|---|---|---|---|
+| Problem and wedge clarity | 13/15 | 13/15 | Buyer and wedge clear; regulation wording corrected (the ₹20 lakh rule binds banks); still no interviews |
+| Product works end to end | 17/20 | 18/20 | Full journey E2E-tested incl. private demo with maker and checker; risk signals now explain what, why, evidence, next check; synthetic data only |
+| Technical depth / defensibility | 13/15 | 13/15 | GST triangulation, loop detection, forensics, exact attributions, verifiable passport; models over-confident at the clamps (ML.md) |
+| Security and trust basics | 10/15 | 12/15 | 3 real flaws fixed (demo cross-visitor corruption, demo-name hijack of /showcase, concurrent-checker race); 7 adversarial tests; open: Next.js advisory, no SSO/MFA/KMS, no DPDP review |
+| Design and site | 8/10 | 8/10 | One consistent system across site and app, every figure live from the demo; built on a licensed template rather than an original identity; no user testing |
+| Hostability | 6/10 | 8/10 | Compose verified from a fresh clone (4 build/run defects fixed), Postgres volume, TLS edge, CI; not deployed; model artifacts not in git; `apt-get libgomp1` line unverified here |
+| Customer evidence | 0/10 | 0/10 | No conversations, pilots, LOIs or revenue |
+| Go-to-market plan | 3/5 | 4/5 | Interview guide, 90-second demo, first-five plan; no channel tested |
+| **Total** | **70** | **76/100** | |
 
-## Verdict: CONDITIONALLY READY (for a customer pilot conversation)
-Ready to demo to the warm contact today. Not ready for real borrower data until: TLS hosting with a KMS key, a data-
-protection review, Redis rate limits and a signed pilot agreement covering consent. The biggest gap is customer evidence,
-and only conversations close it.
+## Readiness, by category
+| Category | Verdict | Why |
+|---|---|---|
+| Synthetic-data demonstration | **Ready** | Public landing with live demo data; private demo per visitor; full maker → checker → audit → verify journey passes E2E |
+| Controlled customer pilot (consented real files) | **Not ready** | Needs: hosting behind TLS with a KMS-held key, a data-protection (DPDP) review and consent terms, SSO or at least password reset and session revocation UI, the Next.js advisory addressed (edge or upgrade), Redis rate limits, and recalibration once real labels exist |
+| Live financial production | **Not ready** | All of the above plus independent model validation, penetration test, monitoring and on-call, retention and deletion, and the lender's own risk sign-off |
+
+**Overall verdict on the original scale: CONDITIONALLY READY**: ready to show the warm contact and run interviews now;
+not ready to receive real borrower data.
+
+## Unresolved issues
+| Severity | Issue | Evidence | Business impact | Next action |
+|---|---|---|---|---|
+| Critical (for pilot) | No customer evidence | none exists | the thesis is unproven | 10 interviews with the guide above, starting with the warm contact |
+| High | Next.js 14 advisories (fix only in 16) | `npm audit` | a public demo could be attacked through rewrites | deploy behind the Caddy edge; schedule the Next 16 upgrade |
+| High | No SSO/MFA/password reset | not built | a lender's IT will not approve | P1 build before pilot data |
+| High | Models validated only on generator data; over-confident outputs | ML.md | numbers may mislead a credit committee | label 200 consented files; recalibrate; show uncertainty |
+| Medium | Signing key is a file | SECURITY.md | forged passports if stolen | KMS before pilot |
+| Medium | Per-process rate limits | SECURITY.md | bypass with replicas | Redis limits before scaling |
+| Medium | Model artifacts not versioned outside the machine that trained them | DEPLOYMENT.md | a fresh host must retrain (≈7 min) | publish artifacts to private storage with a checksum, or train in CI and upload |
+| Low | `apt-get install libgomp1` unverified in this sandbox | DEPLOYMENT.md | image build could fail on a host | verify on the Mac with the commands in DEPLOYMENT.md |

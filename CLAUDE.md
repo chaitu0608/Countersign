@@ -45,3 +45,11 @@ Backend: FastAPI + SQLAlchemy 2 async + Postgres (aiosqlite fallback for tests).
 docs/PRODUCT.md (who and why), docs/SCOPE.md (P0/P1/backlog: stay inside it), docs/DESIGN.md, docs/SECURITY.md,
 docs/QA.md, docs/DEPLOYMENT.md, docs/STARTUP.md, docs/PROGRESS.md. Auth: every case/audit query is scoped by `org_id`;
 demo workspace via `python -m backend.scripts.seed_demo`. Never add invented customers, metrics or compliance claims.
+
+## Layout notes (2026-11-29)
+- Frontend has two root layouts: `app/(site)` (marketing, loads the Norrvik stylesheet from `public/site/site.css`,
+  never imported through PostCSS) and `app/(app)` (the underwriting app, Tailwind tokens mirror the same palette).
+- Demo: `/auth/demo` creates a private sandbox org per visitor (`services/demo.py`); the template org has
+  `kind = demo_template` and is never signed into. Sandboxes cannot create cases or invite people.
+- Decisions lock the case row with `FOR NO KEY UPDATE` (plain `FOR UPDATE` deadlocks with the audit insert's FK check).
+- Work on a branch, push after each verified milestone, open a PR into `main`; never force-push or merge without the founder.

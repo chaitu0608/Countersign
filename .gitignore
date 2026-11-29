@@ -35,3 +35,5 @@ shots/
 graphify-out/
 *.tsbuildinfo
 frontend/test-results/
+# unlicensed swarm engine (Joel Califa): kept locally, not distributed
+.claude/skills/swarm-cursors/
