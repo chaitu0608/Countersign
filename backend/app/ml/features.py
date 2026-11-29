@@ -19,7 +19,7 @@ BEHAVIORAL = (
 
 def gst_context(gstr1: list[dict], gstr2b: list[dict]) -> dict:
     """Counterparty names and invoice amounts. gstr2b is the ingestion.parse_gstr2b output.
-    GSTR-1 buyer names come from x_trdnm (KhataSense enrichment field, UNVERIFIED in RESEARCH_BRIEF 2.2)."""
+    GSTR-1 buyer names come from x_trdnm (Countersign enrichment field, UNVERIFIED in RESEARCH_BRIEF 2.2)."""
     from datetime import datetime as _dt
     buyers, inv1 = set(), []
     for per in gstr1:

@@ -33,9 +33,9 @@ def build(case, entity, result, passport: dict) -> dict:
         {"rule": "Originator retention >= 10% of each loan", "value": ORIGINATOR_SHARE, "pass": ORIGINATOR_SHARE >= MIN_RETENTION, "source": "Co-Lending Directions 2025 (SECONDARY)"},
         {"rule": "Partner retention >= 10% of each loan", "value": PARTNER_SHARE, "pass": PARTNER_SHARE >= MIN_RETENTION, "source": "Co-Lending Directions 2025 (SECONDARY)"},
         {"rule": "DLG <= 5% of outstanding portfolio", "value": DLG_OFFERED, "pass": DLG_OFFERED <= MAX_DLG, "source": "Co-Lending Directions 2025 (SECONDARY)"},
-        {"rule": "Early-warning band is not HIGH_STRESS", "value": m["ews_band"], "pass": m["ews_band"] != "HIGH_STRESS", "source": "KhataSense policy"},
-        {"rule": "Bank statement document integrity >= 80", "value": m["document_integrity_score"], "pass": m["document_integrity_score"] >= 80, "source": "KhataSense policy"},
-        {"rule": "Stress-tested safe sanction limit > 0", "value": st["safe_sanction_limit_inr"], "pass": st["safe_sanction_limit_inr"] > 0, "source": "KhataSense policy"},
+        {"rule": "Early-warning band is not HIGH_STRESS", "value": m["ews_band"], "pass": m["ews_band"] != "HIGH_STRESS", "source": "Countersign policy"},
+        {"rule": "Bank statement document integrity >= 80", "value": m["document_integrity_score"], "pass": m["document_integrity_score"] >= 80, "source": "Countersign policy"},
+        {"rule": "Stress-tested safe sanction limit > 0", "value": st["safe_sanction_limit_inr"], "pass": st["safe_sanction_limit_inr"] > 0, "source": "Countersign policy"},
     ]
     eligible = all(c["pass"] for c in checks)
     top = [a for a in result.shap["attributions"]]

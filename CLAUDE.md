@@ -1,4 +1,4 @@
-# KhataSense v2 — project invariants
+# Countersign — project invariants
 
 Triangulated MSME cash-flow forensics, GST–bank reconciliation and co-lending underwriting.
 Backend: FastAPI + SQLAlchemy 2 async + Postgres (aiosqlite fallback for tests). Frontend: Next.js App Router + TS.

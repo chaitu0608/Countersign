@@ -1,4 +1,4 @@
-# KhataSense: Verifiable Cash-Flow Underwriting for Indian MSMEs
+# Countersign: Verifiable Cash-Flow Underwriting for Indian MSMEs
 
 **Whitepaper · prototype v2 · November 2026**
 
@@ -9,7 +9,7 @@
 
 Micro and small enterprises in India are often refused formal credit because lenders cannot trust their books.
 Bank statements can be edited, turnover can be inflated by sending money in circles, and loans taken informally
-do not appear in any bureau. KhataSense is a prototype underwriting engine that reads a borrower's bank statement
+do not appear in any bureau. Countersign is a prototype underwriting engine that reads a borrower's bank statement
 (ReBIT Account Aggregator JSON, CSV or PDF) and GST returns (GSTR-1, GSTR-3B, GSTR-2B), and produces:
 
 1. a categorized ledger that separates genuine revenue from circular transfers, personal drawings and hidden EMIs;

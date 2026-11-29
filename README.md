@@ -1,4 +1,4 @@
-# KhataSense v2
+# Countersign
 
 Triangulated MSME cash-flow forensics, GST–bank reconciliation and co-lending underwriting.
 A lender uploads a bank statement (ReBIT Account Aggregator JSON, CSV or PDF) and GSTR-1/3B/2B returns. It gets back a categorized ledger,
@@ -87,5 +87,5 @@ scripts/run_stack.sh start          # Postgres 16, Redis, Alembic, FastAPI :8000
   on an earlier corpus version). The 20-entity test estimate is noisy; see its confidence interval.
 - The forecaster's P10–P90 coverage is below its 80% target on test entities.
 - Co-lending blended-rate formula, KFS/APR fields, the ReBIT `mode` enumeration and the GSTN JSON field names are
-  marked UNVERIFIED in `RESEARCH_BRIEF.md`. GSTR-1 buyer names use a KhataSense enrichment field (`x_trdnm`).
+  marked UNVERIFIED in `RESEARCH_BRIEF.md`. GSTR-1 buyer names use a Countersign enrichment field (`x_trdnm`).
 - Not legal, regulatory or credit advice. No real borrower data was used.

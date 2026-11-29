@@ -1,4 +1,4 @@
-# Architecture — KhataSense v2
+# Architecture — Countersign
 
 ## System
 ```

@@ -17,7 +17,7 @@ from backend.app.db.session import SessionLocal  # noqa: E402
 from backend.app.services import analysis  # noqa: E402
 from backend.app.services.auth import hash_password  # noqa: E402
 
-DEMO_ORG = "KhataSense Demo NBFC (synthetic)"
+DEMO_ORG = "Countersign Demo NBFC (synthetic)"
 KEYS = ["healthy_precision_components", "commingled_kirana_distributor", "circular_trading_textile", "invisible_leverage_stressed"]
 
 

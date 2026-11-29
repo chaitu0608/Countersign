@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[3]
 SAMPLES = ROOT / "backend" / "sample_bundles"
 ART = ROOT / "backend" / "artifacts"
 
-app = FastAPI(title="KhataSense v2 API", version="2.0.0",
+app = FastAPI(title="Countersign API", version="2.0.0",
               description="MSME cash-flow forensics, GST-bank reconciliation and co-lending underwriting (synthetic data).")
 app.add_middleware(CORSMiddleware, allow_origins=CORS_ORIGINS, allow_methods=["*"], allow_headers=["*"])
 api = "/api/v1"
@@ -159,7 +159,7 @@ async def upload_case(bg: BackgroundTasks, name: str = Form(...), gstin: str = F
         try:
             json.loads(bank_raw)["Account"]["Transactions"]
         except (ValueError, KeyError) as exc:
-            raise HTTPException(422, "Bank statement must be a ReBIT AA deposit JSON or the KhataSense CSV layout") from exc
+            raise HTTPException(422, "Bank statement must be a ReBIT AA deposit JSON or the Countersign CSV layout") from exc
         up["aa_fip_deposit.json"] = bank_raw
     if bank_pdf is not None:
         up["bank_statement.pdf"] = await read_capped(bank_pdf, "Statement PDF")

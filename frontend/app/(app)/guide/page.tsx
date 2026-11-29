@@ -16,7 +16,7 @@ export default function GuidePage() {
     <div className="space-y-4">
       <div>
         <h1 className="text-[20px] font-semibold">Guide for credit teams</h1>
-        <p className="text-[12.5px] text-muted">How to use KhataSense in five minutes, and what every number means.</p>
+        <p className="text-[12.5px] text-muted">How to use Countersign in five minutes, and what every number means.</p>
       </div>
       <Card>
         <CardHeader><CardTitle>Workflow</CardTitle><Link href="/console" className="text-[12px] underline">Open console</Link></CardHeader>

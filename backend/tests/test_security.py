@@ -144,7 +144,7 @@ async def test_demo_visitors_get_isolated_sandboxes():
         await s.execute(update(Organization).where(Organization.id == uuid.UUID(me["org"]["id"])).values(kind="demo_template"))
         await s.commit()
     # someone signs up with the demo's name: it must not become the public showcase
-    imp = await _new_client("KhataSense Demo NBFC (synthetic)", "imposter@test.example")
+    imp = await _new_client("Countersign Demo NBFC (synthetic)", "imposter@test.example")
     show = (await (await _anon()).get("/api/v1/showcase")).json()
     assert show["available"] and show["focus"]["key"] == "circular_trading_textile"
     await imp.aclose()

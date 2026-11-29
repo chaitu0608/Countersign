@@ -46,7 +46,7 @@ function kv(rows: [string, string][]): string[] {
 export default function ConsolePage() {
   const router = useRouter();
   const [lines, setLines] = useState<Line[]>([
-    { kind: "head", text: "KhataSense credit console · every answer comes from the live API · synthetic data" },
+    { kind: "head", text: "Countersign credit console · every answer comes from the live API · synthetic data" },
     { kind: "dim", text: "Type `help` for commands. Try: run stressed  →  summary  →  why  →  stress churn=50 delay=45 bps=300  →  tamper" },
   ]);
   const [input, setInput] = useState("");

@@ -458,7 +458,7 @@ def export_bundle(b: dict, out: Path, gst_late_prob: float, seed: int) -> None:
     }
     (out / "aa_fip_deposit.json").write_text(json.dumps(acct, indent=1))
 
-    # GSTR-1 per period (field names: portal conventions, UNVERIFIED; x_trdnm is a KhataSense enrichment field)
+    # GSTR-1 per period (field names: portal conventions, UNVERIFIED; x_trdnm is a Countersign enrichment field)
     periods = sorted({(i["idt"].year, i["idt"].month) for i in b["gstr1"]})
     g1, g3, g2 = [], [], []
     for (y, m) in periods:

@@ -35,7 +35,7 @@ export function AppHeader() {
   return (
     <header className="sticky top-0 z-30 h-14 border-b border-line bg-canvas/90 backdrop-blur">
       <div className="mx-auto flex h-full max-w-[1440px] items-center gap-6 px-6">
-        <a href="/" className="text-[14px] font-semibold tracking-[0.2em]">KHATASENSE</a>
+        <a href="/" className="text-[14px] font-semibold tracking-[0.2em]">COUNTERSIGN</a>
         {bare ? null : (
           <>
             <nav aria-label="App" className="hud flex flex-1 items-center gap-5 overflow-x-auto">
@@ -56,7 +56,7 @@ export function AppMain({ children }: { children: ReactNode }) {
   return (
     <>
       <main className="mx-auto max-w-[1440px] px-6 py-6">{children}</main>
-      <footer className="hud mx-auto flex max-w-[1440px] justify-between border-t border-line px-6 py-5 text-muted"><span>KhataSense / prototype</span><span>Synthetic data / underwriting support, not a credit decision</span></footer>
+      <footer className="hud mx-auto flex max-w-[1440px] justify-between border-t border-line px-6 py-5 text-muted"><span>Countersign / prototype</span><span>Synthetic data / underwriting support, not a credit decision</span></footer>
     </>
   );
 }

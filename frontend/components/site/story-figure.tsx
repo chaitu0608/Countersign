@@ -92,7 +92,7 @@ export function StoryFigure({ mode, ff, focus }: { mode: 0 | 1 | 2 | 3; ff: Show
           <span><i className="mr-1 inline-block h-2 w-2" style={{ background: SIGNAL }} />Informal EMIs</span>
           <span><i className="mr-1 inline-block h-2 w-2" style={{ background: MUTE }} />Owner drawings</span>
         </div>
-        <Caption>{`Each month: real revenue (left bar) against what already goes out (right bar). KhataSense found informal EMIs of ${lakh(ff.emi_monthly_inr)} a month paid over UPI, invisible to the bureau, and owner drawings of ${lakh(ff.drawings_monthly_inr)}. What is left is the capacity to repay a new loan.`}</Caption>
+        <Caption>{`Each month: real revenue (left bar) against what already goes out (right bar). Countersign found informal EMIs of ${lakh(ff.emi_monthly_inr)} a month paid over UPI, invisible to the bureau, and owner drawings of ${lakh(ff.drawings_monthly_inr)}. What is left is the capacity to repay a new loan.`}</Caption>
       </div>
     );
   }
