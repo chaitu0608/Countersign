@@ -62,7 +62,7 @@ export interface VerifyResult { signature_valid: boolean; merkle_root_valid: boo
 
 export interface ClassMetrics { macro_f1: number; accuracy: number; per_class_recall: Record<Category, number>; per_class_f1: Record<Category, number>; roc_auc_ovr_macro: number; brier_multiclass: number; confusion_matrix: { labels: Category[]; matrix: number[][] }; n: number }
 export interface Benchmarks {
-  synthetic_data: boolean; generated_at: string; model_version: string; cases_analyzed: number;
+  synthetic_data: boolean; generated_at: string; model_version: string;
   categorizer: { model: string; split: Record<string, number>; val: ClassMetrics; test: ClassMetrics; ablation_test_macro_f1: Record<string, { macro_f1: number; circular_recall: number }> };
   gate: { macro_f1_min: number; circular_recall_min: number; macro_f1: number; circular_recall: number; passed: boolean };
   score_model: Record<string, string | number | number[] | null>;
@@ -77,7 +77,11 @@ export interface AgentStep { agent: string; role: string; started_at: string; du
 export interface TrajectoryResp { steps: AgentStep[]; agents: number; total_ms: number; model_version: string }
 export interface AuditEv { seq: number; case_id: string | null; actor: string; role: string; action: string; payload: { amount_inr?: number | null; reason?: string; [k: string]: unknown }; hash: string; prev_hash: string; created_at: string }
 export interface DecisionState { status: string; recommendation?: string; maker?: string; checker?: string; amount_inr?: number | null; reason?: string }
-export interface DecisionsResp { state: DecisionState; events: AuditEv[] }
+export interface DecisionsResp { state: DecisionState; events: AuditEv[]; you: { name: string; role: string; can_make: boolean; can_check: boolean } }
 export interface AuditResp { chain: { valid: boolean; events: number; broken_at_seq: number | null; head?: string }; events: AuditEv[] }
 export interface PortfolioRow { case_id: string; name: string; sector: string | null; city: string | null; score: number; ews_band: EwsBand; ews_reasons: string[]; p_stress_12m: number; adjusted_dscr: number; true_operating_revenue_monthly_inr: number; document_integrity_score: number; circular_share: number; nach_bounces: number; safe_sanction_limit_inr: number; requested_amount_inr: number; decision: string; analyzed_at: string }
 export interface PortfolioResp { borrowers: PortfolioRow[]; count: number; bands: Record<EwsBand, number>; requested_exposure_inr: number; exposure_at_risk_inr: number }
+export interface Me { id: string; name: string; email: string; role: "ADMIN" | "MAKER" | "CHECKER"; org: { id: string; name: string } }
+export interface TeamMember { id: string; name: string; email: string; role: string }
+export interface ShowcaseFile { key: string; name: string; city: string | null; score: number; band: EwsBand; integrity: number; nach_bounces: number; adjusted_dscr: number; circular_credits_inr: number; gross_credits_inr: number; itc_mismatch_pct: number | null; loop: Cycle | null; loops: number; period: string[]; agents_seconds: number }
+export interface Showcase { available: boolean; demo_login?: boolean; files?: ShowcaseFile[]; focus?: { key: string; name: string; points: [string, number, Category][]; passport: { merkle_root: string; signature: string; leaf_count: number; model_version: string } }; metrics?: { macro_f1: number | null; circular_recall: number | null; tampered_max_score: number | null; tampered_n: number | null; score_cv_auc: number | null } }

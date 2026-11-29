@@ -28,7 +28,7 @@ const HELP: [string, string][] = [
   ["tamper", "change one balance by Rs 1 and show the seal breaking"],
   ["memo", "co-lending credit memo (CAM + KFS)"],
   ["agents", "the analysis agents that ran on this case, with timings"],
-  ["decide <maker|checker> <name> <action> [amount] [reason…]", "record a credit decision (actions: approve, decline, refer, confirm, return)"],
+  ["decide <action> [amount] [reason…]", "record a decision as the signed-in user (approve, decline, refer = maker; confirm, return = checker)"],
   ["portfolio", "all borrowers, riskiest first"],
   ["audit", "audit log and hash-chain status"],
   ["models", "measured model accuracy"],
@@ -206,14 +206,13 @@ export default function ConsolePage() {
         return;
       }
       case "decide": {
-        const [who, name, verb, amt, ...why] = args;
-        const role = (who ?? "").toUpperCase();
+        const [verb, amt, ...why] = args;
         const map: Record<string, string> = { approve: "RECOMMEND_APPROVE", decline: "RECOMMEND_DECLINE", refer: "REFER", confirm: "APPROVE", return: "REJECT_RECOMMENDATION" };
         const action = map[(verb ?? "").toLowerCase()];
-        if ((role !== "MAKER" && role !== "CHECKER") || !name || !action) { out("err", "usage: decide maker Asha approve 1500000 strong cash flow  ·  decide checker Ravi confirm"); return; }
+        if (!action) { out("err", "usage: decide approve 1500000 strong cash flow  ·  decide confirm  ·  decide return reason"); return; }
         const amount = Number(amt);
         const reason = (Number.isFinite(amount) ? why : [amt, ...why]).filter(Boolean).join(" ");
-        const body = { actor: name, role: role as "MAKER" | "CHECKER", action, amount_inr: Number.isFinite(amount) && amount > 0 ? amount : undefined, reason };
+        const body = { action, amount_inr: Number.isFinite(amount) && amount > 0 ? amount : undefined, reason };
         const chk = await api.checkDecision(need(), body);
         if (!chk.allowed) { out("err", `  ${chk.error}`); return; }
         const r = await api.decide(need(), body);

@@ -31,3 +31,5 @@ frontend/.env.local
 dump.rdb
 frontend/dump.rdb
 shots/
+
+graphify-out/

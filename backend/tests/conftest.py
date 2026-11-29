@@ -36,6 +36,8 @@ async def client():
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test", timeout=600) as c:
+        r = await c.post("/api/v1/auth/signup", json={"org_name": "Test NBFC", "name": "Asha Admin", "email": "asha@test.example", "password": "correct-horse-1"})
+        assert r.status_code == 201, r.text
         yield c
     await engine.dispose()
 
@@ -57,3 +59,13 @@ async def _run_demo(client: AsyncClient, key: str) -> str:
 async def cases(client) -> dict[str, str]:
     keys = ["healthy_precision_components", "commingled_kirana_distributor", "circular_trading_textile", "invisible_leverage_stressed"]
     return {k: await _run_demo(client, k) for k in keys}
+
+
+@pytest_asyncio.fixture(scope="session")
+async def other_org_client(client):
+    """A second lender, used to prove one tenant cannot see another's cases."""
+    from backend.app.api.main import app
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test", timeout=600) as c:
+        r = await c.post("/api/v1/auth/signup", json={"org_name": "Other Bank", "name": "Omar", "email": "omar@other.example", "password": "another-pass-2"})
+        assert r.status_code == 201, r.text
+        yield c

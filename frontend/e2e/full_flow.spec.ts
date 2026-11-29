@@ -5,10 +5,25 @@ const API = process.env.E2E_API_URL ?? "http://localhost:8000";
 function watch(page: Page) {
   const consoleErrors: string[] = [];
   const serverErrors: string[] = [];
-  page.on("console", (m) => { if (m.type() === "error") consoleErrors.push(m.text()); });
+  // 401s are expected: the test first visits a page while signed out to check the redirect to sign-in.
+  page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("status of 401")) consoleErrors.push(m.text()); });
   page.on("pageerror", (e) => consoleErrors.push(`pageerror: ${e.message}`));
   page.on("response", (r) => { if (r.status() >= 500) serverErrors.push(`${r.status()} ${r.url()}`); });
   return { consoleErrors, serverErrors };
+}
+
+/** A fresh lender workspace per run, created through the real sign-up page; returns the admin's credentials. */
+async function signUp(page: Page): Promise<{ email: string; password: string }> {
+  const tag = Date.now().toString(36);
+  const cred = { email: `asha.${tag}@e2e.example`, password: "correct-horse-battery" };
+  await page.goto("/signup");
+  await page.locator("#org").fill(`E2E NBFC ${tag}`);
+  await page.locator("#name").fill("Asha Maker");
+  await page.locator("#email").fill(cred.email);
+  await page.locator("#password").fill(cred.password);
+  await page.getByTestId("signup-submit").click();
+  await page.waitForURL(/\/cases$/);
+  return cred;
 }
 
 async function launchDemo(page: Page, key: string): Promise<string> {
@@ -22,6 +37,12 @@ async function launchDemo(page: Page, key: string): Promise<string> {
 
 test("tampered stressed case end to end, then circular network and passport tamper", async ({ page }) => {
   const w = watch(page);
+
+  // 0. Signed-out visitors are sent to sign in; then create a workspace
+  await page.goto("/portfolio");
+  await page.waitForURL(/\/login\?next=/);
+  const admin = await signUp(page);
+  await expect(page.getByTestId("user-menu")).toContainText("Asha Maker");
 
   // 1. Ingest the tampered demo case through the live pipeline
   const id = await launchDemo(page, "invisible_leverage_stressed");
@@ -80,12 +101,28 @@ test("tampered stressed case end to end, then circular network and passport tamp
   // 8. Agents & decision: trajectory and four-eyes maker/checker
   await page.goto(`/cases/${cid}/decision`);
   await expect(page.getByTestId("trajectory")).toContainText("Seal Agent");
-  await page.getByTestId("actor").fill("Asha Maker");
   await page.getByTestId("rec-approve").click();
   await expect(page.getByTestId("decision-status")).toHaveText(/PENDING CHECKER/);
   await page.getByTestId("checker-approve").click();
   await expect(page.getByTestId("decision-error")).toContainText("different");
-  await page.getByTestId("actor").fill("Ravi Checker");
+  // Admin adds a checker on the team page, then the checker signs in and confirms
+  await page.goto("/team");
+  await page.locator("#tname").fill("Ravi Checker");
+  const checkerEmail = admin.email.replace("asha.", "ravi.");
+  await page.locator("#temail").fill(checkerEmail);
+  await page.locator("#trole").selectOption("CHECKER");
+  await page.locator("#tpw").fill("another-long-pass");
+  await page.getByTestId("invite-submit").click();
+  await expect(page.getByTestId("invite-msg")).toContainText("Added Ravi Checker");
+  await page.getByRole("button", { name: "Sign out" }).click();
+  await page.waitForURL(/\/login/);
+  await page.locator("#email").fill(checkerEmail);
+  await page.locator("#password").fill("another-long-pass");
+  await page.getByTestId("login-submit").click();
+  await page.waitForURL(/\/cases$/);
+  await page.goto(`/cases/${cid}/decision`);
+  await expect(page.getByTestId("you")).toContainText("Ravi Checker");
+  await expect(page.getByTestId("rec-approve")).toBeDisabled();
   await page.getByTestId("checker-approve").click();
   await expect(page.getByTestId("decision-status")).toHaveText(/APPROVED/);
 
@@ -113,12 +150,20 @@ test("tampered stressed case end to end, then circular network and passport tamp
   await run("agents");
   await expect(page.getByTestId("console")).toContainText("Risk Agent");
 
-  // 11. Landing page: live telemetry and point cloud
+  // 11. Landing page: public, numbers from the demo workspace, sign-in link
   await page.goto("/");
   await expect(page.getByTestId("ledger-cloud")).toBeVisible();
-  await expect(page.getByTestId("telemetry")).not.toContainText("—");
+  await expect(page.getByTestId("landing-passport")).toContainText("merkle_root");
   await page.getByTestId("landing-open-app").click();
-  await expect(page).toHaveURL(/\/cases$/);
+  await expect(page).toHaveURL(/\/login$/);
+
+  // 11b. Tenant isolation through the browser: a second workspace cannot open this case
+  const other = await page.context().browser()!.newContext({ baseURL: page.url().split("/login")[0] });
+  const p2 = await other.newPage();
+  await signUp(p2);
+  const r = await p2.request.get(`/api/v1/cases/${cid}`);
+  expect(r.status()).toBe(404);
+  await other.close();
 
   // 12. API sanity from the test runner and global error budget
   const health = await page.request.get(`${API}/api/v1/health`);

@@ -67,7 +67,7 @@ export default function ModelsPage() {
         <Card>
           <CardHeader><CardTitle>PDF tamper forensics</CardTitle></CardHeader>
           <CardBody className="text-[12px]"><KV rows={Object.entries(b.pdf_forensics).map(([k, v]) => [k.replaceAll("_", " "), v === null ? "—" : String(v)])} />
-            <p className="mt-2 text-[11px] text-muted">Cases analyzed on this server: <span className="num">{b.cases_analyzed}</span></p></CardBody>
+            </CardBody>
         </Card>
       </div>
     </div>

@@ -8,10 +8,16 @@ import "@fontsource/inter-tight/500.css";
 import "./globals.css";
 import type { Metadata } from "next";
 import { AppHeader, AppMain } from "@/components/app-chrome";
-import Script from "next/script";
 import type { ReactNode } from "react";
 
-export const metadata: Metadata = { title: "KhataSense v2", description: "MSME cash-flow forensics and co-lending underwriting (synthetic data)" };
+const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
+  title: { default: "KhataSense: the underwriting file a partner bank can verify", template: "%s · KhataSense" },
+  description: "Cash-flow underwriting for NBFCs co-lending MSME loans: GST and bank triangulation, circular-money detection, PDF forensics, and a signed Merkle passport the partner bank can verify.",
+  openGraph: { title: "KhataSense", description: "The underwriting file a partner bank can verify.", type: "website" },
+  robots: { index: true, follow: true },
+};
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
@@ -19,8 +25,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <AppHeader />
         <AppMain>{children}</AppMain>
-        {/* Swarm cursors effect: design by Joel Califa (califa.github.io/swarm-site), engine adapted via Swarm Rebuild. Credit kept in the script header. */}
-        <Script src="/swarm-cursors.js" strategy="afterInteractive" data-label="Watch it build" data-position="bottom-right" />
       </body>
     </html>
   );

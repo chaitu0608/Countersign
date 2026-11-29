@@ -1,181 +1,169 @@
 "use client";
-/* Landing page in the survey-instrument design language (inspired by the Norrvik template by Modulify).
-   Every figure is fetched from the API; nothing here is hardcoded data. */
+// Marketing page. Every number on it is read live from the synthetic demo workspace via /showcase.
+// Positioning and copy rules: .agents/product-marketing.md and docs/STRATEGY.md. No invented customers or metrics.
 import Link from "next/link";
+import Script from "next/script";
 import { useEffect, useState } from "react";
 import { LedgerCloud, type CloudPoint } from "@/components/ledger-cloud";
 import { api } from "@/lib/api";
-import type { Benchmarks, Category, Network, PortfolioResp, ResultPayload, Readiness, Txn } from "@/lib/types";
+import type { Category, Showcase } from "@/lib/types";
 import { lakh } from "@/lib/utils";
 
 const LANES: Category[] = ["OPERATING_REVENUE", "SUPPLIER_COGS", "PROPRIETOR_PERSONAL_DRAWING", "INFORMAL_EMI_OBLIGATION", "STATUTORY_TAX_GST", "CIRCULAR_SELF_TRANSFER"];
-const mono = "font-mono text-[11px] uppercase tracking-[0.14em]";
-const grp = (n: number) => Math.round(n).toLocaleString("en-IN").replace(/,/g, " ");
-
-interface Live { bench: Benchmarks | null; pf: PortfolioResp | null; ready: Readiness | null; focus: { id: string; name: string; city: string | null; txns: Txn[]; result: ResultPayload; net: Network } | null }
+const PILOT_EMAIL = process.env.NEXT_PUBLIC_PILOT_EMAIL;
+const eyebrow = "font-mono text-[11px] uppercase tracking-[0.14em] text-[#8A8478]";
+const pct = (a: number, b: number) => `${Math.round((a / Math.max(b, 1)) * 100)}%`;
 
 export default function Landing() {
-  const [live, setLive] = useState<Live>({ bench: null, pf: null, ready: null, focus: null });
-  const [starting, setStarting] = useState(false);
-  useEffect(() => {
-    (async () => {
-      const [bench, pf, ready] = await Promise.all([api.benchmarks().catch(() => null), api.portfolio().catch(() => null), api.readiness().catch(() => null)]);
-      let focus: Live["focus"] = null;
-      const pick = pf?.borrowers.slice().sort((a, b) => b.circular_share - a.circular_share)[0];
-      if (pick) {
-        const [t, r, n] = await Promise.all([api.transactions(pick.case_id), api.result(pick.case_id), api.network(pick.case_id)]);
-        focus = { id: pick.case_id, name: pick.name, city: pick.city, txns: t.transactions, result: r, net: n };
-      }
-      setLive({ bench, pf, ready, focus });
-    })();
-  }, []);
+  const [sc, setSc] = useState<Showcase | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  useEffect(() => { api.showcase().then(setSc).catch(() => setSc({ available: false })); }, []);
 
-  const f = live.focus;
-  const t0 = f ? new Date(f.txns[0]?.ts ?? 0).getTime() : 0;
-  const points: CloudPoint[] = f ? f.txns.map((t) => ({ day: (new Date(t.ts).getTime() - t0) / 86_400_000, logAmount: Math.log10(Math.max(1, t.amount)), lane: LANES.indexOf(t.category), accent: t.category === "CIRCULAR_SELF_TRANSFER" })) : [];
-  const loop = f?.net.cycles[0];
-  const b = live.bench;
-  const runDemo = async () => { setStarting(true); const r = await api.createDemo("circular_trading_textile"); window.location.href = `/cases/${r.id}`; };
+  const focus = sc?.available ? sc.focus ?? null : null;
+  const t0 = focus ? new Date(focus.points[0]?.[0] ?? 0).getTime() : 0;
+  const points: CloudPoint[] = focus ? focus.points.map(([ts, amt, cat]) => ({ day: (new Date(ts).getTime() - t0) / 86_400_000, logAmount: Math.log10(Math.max(1, amt)), lane: Math.max(0, LANES.indexOf(cat)), accent: cat === "CIRCULAR_SELF_TRANSFER" })) : [];
+  const ff = focus ? sc?.files?.find((f) => f.key === focus.key) ?? null : null;
+  const m = sc?.metrics ?? null;
+  const demoOff = sc?.demo_login === false;
+
+  const demo = async () => {
+    setBusy(true); setErr(null);
+    try { await api.demoLogin(); window.location.href = "/cases"; }
+    catch { setErr("The demo workspace is not available on this server right now."); setBusy(false); }
+  };
+  const primary = "bg-[#ECE6D8] px-5 py-3 text-[14px] font-medium text-[#0A0908] hover:bg-white disabled:opacity-50";
+  const secondary = "border border-[#3A362F] px-5 py-3 text-[14px] hover:border-[#ECE6D8]";
 
   return (
     <div className="min-h-screen bg-[#0A0908] text-[#ECE6D8]" style={{ fontFamily: '"Inter Tight", Inter, system-ui, sans-serif' }}>
-      {/* header */}
       <header className="fixed inset-x-0 top-0 z-40 h-14 border-b border-[#26231F] bg-[#0A0908]/90 backdrop-blur">
         <div className="flex h-full items-center justify-between px-6 lg:px-12">
-          <Link href="/" className="text-[15px] font-medium tracking-[0.16em]">KHATASENSE</Link>
-          <nav className={`hidden gap-8 text-[#8A8478] md:flex ${mono}`}>
-            {[["Platform", "/guide", "01"], ["Console", "/console", "02"], ["Portfolio", "/portfolio", "03"], ["Verify", "/verify", "04"], ["Model card", "/models", "05"]].map(([l, h, n]) => (
-              <Link key={h} href={h} className="transition-colors duration-[420ms] ease-[cubic-bezier(.16,1,.3,1)] hover:text-[#ECE6D8]">{l}<sup className="ml-1 text-[9px]">{n}</sup></Link>
-            ))}
+          <Link href="/" className="text-[15px] font-medium tracking-[0.12em]">KhataSense</Link>
+          <nav className="hidden gap-7 text-[13px] text-[#8A8478] md:flex">
+            <a href="#how" className="hover:text-[#ECE6D8]">How it works</a>
+            <a href="#verify" className="hover:text-[#ECE6D8]">Verification</a>
+            <a href="#status" className="hover:text-[#ECE6D8]">Status</a>
+            <Link href="/verify" className="hover:text-[#ECE6D8]">Verifier</Link>
           </nav>
-          <div className={`flex items-center gap-4 ${mono}`}>
-            <span className="hidden items-center gap-2 sm:flex"><span className="h-1.5 w-1.5 bg-[#86B6F0]" />{live.pf ? `${live.pf.count} borrowers live` : "connecting"}</span>
-            <Link href="/cases" className="border border-[#26231F] px-4 py-2.5 transition-colors hover:border-[#ECE6D8]" data-testid="landing-open-app">Open app</Link>
-          </div>
+          <Link href="/login" className="border border-[#3A362F] px-4 py-2 text-[13px] hover:border-[#ECE6D8]" data-testid="landing-open-app">Sign in</Link>
         </div>
       </header>
 
-      {/* hero */}
-      <section className="relative h-[100svh] min-h-[680px] overflow-hidden pt-14">
-        <div className="absolute inset-0 pt-14">{points.length ? <LedgerCloud points={points} lanes={LANES.length} /> : null}</div>
-        {/* ruler rail */}
-        <div className="pointer-events-none absolute bottom-[72px] left-0 top-14 hidden w-6 border-r border-[#26231F] md:block">
-          {Array.from({ length: 16 }).map((_, i) => (
-            <div key={i} className="absolute left-0 flex items-center" style={{ top: `${6 + i * 6}%` }}>
-              <span className="block h-px w-2 bg-[#6F6A60]" />{i % 3 === 0 ? <span className="ml-1 font-mono text-[9px] text-[#6F6A60]">{String(i + 6).padStart(2, "0")}</span> : null}
-            </div>
-          ))}
-        </div>
-        <div className={`pointer-events-none absolute left-6 top-20 md:left-12 ${mono}`}>
-          <div>FIG. 01 / {f ? f.name.toUpperCase() : "LEDGER"} / POINT CLOUD</div>
-          <div className="text-[#6F6A60]">{f ? `${f.txns.length} TRANSACTIONS · ${f.result.metrics.period_start} → ${f.result.metrics.period_end}` : "AWAITING FIRST CASE"}</div>
-        </div>
-        <div className={`pointer-events-none absolute right-6 top-20 text-right md:right-12 ${mono}`}>
-          <div>X DAY · Y LOG ₹ · Z CATEGORY</div>
-          <div className="text-[#6F6A60]"><span className="text-[#86B6F0]">■</span> CIRCULAR TRANSFERS</div>
-        </div>
-        {f && loop ? (
-          <div className={`pointer-events-none absolute right-6 top-[38%] hidden border border-[#26231F] bg-[#11100E]/90 px-3 py-2 md:right-24 md:block ${mono}`}>
-            <span className="text-[#86B6F0]">FLAG-01</span> CIRCULAR LOOP · {loop.kind} · {lakh(loop.total_inr)}
-          </div>
-        ) : null}
-        {f ? (
-          <div className={`pointer-events-none absolute right-6 top-[46%] hidden border border-[#26231F] bg-[#11100E]/90 px-3 py-2 md:right-40 md:block ${mono}`}>
-            <span className="text-[#86B6F0]">FLAG-02</span> ITC 3B VS 2B · Δ {f.result.reconciliation.itc_mismatch_pct ?? 0}%
-          </div>
-        ) : null}
-
-        <div className="relative z-10 flex h-[calc(100%-72px)] flex-col justify-center px-6 md:px-12">
-          <div className={`text-[#86B6F0] ${mono}`}>(01) Underwrite / MSME / Live ledger</div>
-          <h1 className="mt-5 max-w-[640px] text-[clamp(38px,5vw,64px)] font-medium leading-[0.98] tracking-[-0.03em]">
-            Every rupee,<br /><span className="text-[#6F6A60]">measured and sealed.</span>
-          </h1>
-          <p className="mt-6 max-w-[38ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">
-            KhataSense reads a small business&apos;s bank statement and GST returns, strips out circular money and hidden loans, stress-tests the cash flow, and seals the result so a partner bank can verify it to the rupee.
+      {/* Hero: the one bold element is a real ledger, with the circular money in blue. */}
+      <section className="relative min-h-[100svh] overflow-hidden pt-14">
+        <div className="absolute inset-y-0 right-0 w-full pt-14 lg:w-[68%]" aria-hidden>{points.length ? <LedgerCloud points={points} lanes={LANES.length} /> : null}</div>
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0A0908] via-[#0A0908]/60 to-transparent lg:via-[#0A0908]/0" />
+        <div className="pointer-events-none relative z-10 flex min-h-[calc(100svh-3.5rem)] max-w-[720px] flex-col justify-center px-6 lg:px-12">
+          <p className={eyebrow}>For NBFCs co-lending MSME loans with banks</p>
+          <h1 className="mt-5 text-[40px] font-medium leading-[1.05] tracking-tight sm:text-[56px]">The underwriting file a partner bank can verify.</h1>
+          <p className="mt-6 max-w-[560px] text-[17px] leading-relaxed text-[#B8B1A3]">
+            KhataSense reads a small business&apos;s bank statement and GST returns, separates real revenue from money sent in circles and hidden loans,
+            checks the PDF for edits, and seals the whole file so your co-lending partner can check it to the rupee instead of redoing it.
           </p>
-          <div className="mt-9 flex flex-wrap items-center gap-6">
-            <Link href={f ? `/cases/${f.id}` : "/cases"} className="flex h-12 items-stretch" data-testid="landing-cta">
-              <span className={`flex items-center bg-[#ECE6D8] px-5 text-[#0A0908] ${mono}`}>Open this case</span>
-              <span className="flex w-12 items-center justify-center bg-[#86B6F0] text-[#0A0908]">→</span>
-            </Link>
-            {f ? null : <button onClick={runDemo} disabled={starting} className={`border-b border-[#ECE6D8] pb-1 ${mono}`}>{starting ? "Starting…" : "Run a demo case ↗"}</button>}
-            <Link href="/console" className={`border-b border-[#ECE6D8] pb-1 ${mono}`}>Try the console ↗</Link>
+          <div className="pointer-events-auto mt-9 flex flex-wrap items-center gap-3">
+            <button onClick={demo} disabled={busy || demoOff} className={primary} data-testid="landing-demo">{busy ? "Opening…" : "Try the demo workspace"}</button>
+            {PILOT_EMAIL ? <a href={`mailto:${PILOT_EMAIL}?subject=KhataSense%20pilot`} className={secondary}>Talk to us about a pilot</a> : <Link href="/signup" className={secondary}>Create a lender workspace</Link>}
           </div>
-        </div>
-
-        {/* telemetry bar */}
-        <div className="absolute inset-x-0 bottom-0 z-10 grid h-[72px] grid-cols-2 border-t border-[#26231F] bg-[#11100E]/90 md:grid-cols-6" data-testid="telemetry">
-          {[
-            ["Categorizer macro-F1", b ? b.categorizer.test.macro_f1.toFixed(4) : "—"],
-            ["Circular recall", b ? b.categorizer.test.per_class_recall.CIRCULAR_SELF_TRANSFER.toFixed(4) : "—"],
-            ["Tampered PDF score", b ? `${String(b.pdf_forensics.tampered_max_score)} / 100` : "—"],
-            ["Score CV AUC", b ? String(b.score_model.groupcv_entity_roc_auc) : "—"],
-            ["Borrowers", live.pf ? String(live.pf.count) : "—"],
-            ["Exposure at risk", live.pf ? lakh(live.pf.exposure_at_risk_inr) : "—"],
-          ].map(([k, v], i) => (
-            <div key={k} className={`flex flex-col justify-center border-[#26231F] px-6 ${i > 0 ? "md:border-l" : ""} ${i > 1 ? "hidden md:flex" : ""}`}>
-              <span className={`truncate whitespace-nowrap text-[#8A8478] ${mono}`}>{k}</span>
-              <span className="mt-1 font-mono text-[14px] tracking-[0.06em] tabular-nums">{v}</span>
-            </div>
-          ))}
+          {err ? <p className="mt-3 text-[13px] text-[#E8A0A0]" role="alert">{err}</p> : null}
+          <p className="mt-4 text-[12.5px] text-[#8A8478]">The demo uses four synthetic borrowers. No real customer data.</p>
+          {ff ? <p className="mt-10 text-[12.5px] text-[#8A8478]"><span className="mr-2 inline-block h-2 w-2 bg-[#86B6F0]" />Behind this text: every transaction of {ff.name}, a synthetic {ff.city} trader. Blue is circular money.</p> : null}
         </div>
       </section>
 
-      {/* problem */}
-      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
-        <div className="grid gap-12 md:grid-cols-[1fr_1.2fr]">
-          <div>
-            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">02</span><span className="h-px w-10 bg-[#26231F]" />Problem</div>
-            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Small-business books<br /><span className="text-[#6F6A60]">are easy to dress up.</span></h2>
-            <p className="mt-5 max-w-[40ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">A credit officer sees a PDF and some GST returns. Turnover can be inflated by sending money in circles, loans hide in UPI transfers, and PDFs get edited. KhataSense checks all of it in seconds and explains every number.</p>
-          </div>
-          <div className="self-end">
-            {[["Circular trading", "A→B→A and A→B→C→A loops within 72 hours"], ["Hidden leverage", "informal EMIs and NACH bounce clusters"], ["Document tampering", "edit history, font changes, broken balances"], ["GST mismatch", "GSTR-3B ITC above GSTR-2B, unpaid invoices > 45 days"]].map(([a, d]) => (
-              <div key={a} className={`flex justify-between gap-6 border-t border-[#26231F] py-4 last:border-b ${mono}`}><span>{a}</span><span className="text-right text-[#8A8478]">{d}</span></div>
+      {/* Problem, told with the demo file's own numbers. */}
+      {ff ? (
+        <section className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+          <p className={eyebrow}>The problem</p>
+          <h2 className="mt-4 max-w-[760px] text-[32px] font-medium leading-tight">Turnover can be dressed up. This file shows {lakh(ff.gross_credits_inr)} of credits.</h2>
+          <div className="mt-12 grid gap-px bg-[#26231F] sm:grid-cols-3">
+            {[
+              [pct(ff.circular_credits_inr, ff.gross_credits_inr), "of those credits are the business's own money coming back in a loop", `${ff.loops} loops found on the money graph`],
+              [ff.itc_mismatch_pct != null ? `${Math.round(ff.itc_mismatch_pct)}%` : "–", "gap between tax credit claimed and what suppliers filed", "GST returns checked against the bank statement"],
+              [String(ff.score), `credit score, band ${ff.band.replace("_", " ").toLowerCase()}`, "every point traced to a named factor"],
+            ].map(([n, l, s]) => (
+              <div key={l} className="bg-[#0A0908] p-7">
+                <div className="num text-[44px] font-medium">{n}</div>
+                <div className="mt-2 text-[15px]">{l}</div>
+                <div className="mt-1 text-[13px] text-[#8A8478]">{s}</div>
+              </div>
             ))}
           </div>
-        </div>
-      </section>
+          {ff.loop ? <p className="mt-6 text-[13.5px] text-[#B8B1A3]">Largest loop: <span className="font-mono text-[12.5px]">{ff.loop.path.join(" → ")}</span>, {ff.loop.occurrences} times, {lakh(ff.loop.total_inr)}.</p> : null}
+        </section>
+      ) : null}
 
-      {/* agents */}
-      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
-        <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">03</span><span className="h-px w-10 bg-[#26231F]" />Agents</div>
-        <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Ten agents per case,<br /><span className="text-[#6F6A60]">every step on the record.</span></h2>
-        <div className="mt-12 grid grid-cols-2 border-l border-t border-[#26231F] md:grid-cols-5">
-          {["Intake", "Ledger", "GST", "Network", "Anomaly", "Document", "Forecast", "Risk", "Stress", "Seal"].map((a, i) => (
-            <div key={a} className="border-b border-r border-[#26231F] bg-[rgba(236,230,216,0.035)] p-5">
-              <div className={`text-[#6F6A60] ${mono}`}>{String(i + 1).padStart(2, "0")}</div>
-              <div className="mt-6 text-[17px]">{a} agent</div>
-            </div>
+      <section id="how" className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+        <p className={eyebrow}>How it works</p>
+        <h2 className="mt-4 text-[32px] font-medium">One file in, one sealed file out.</h2>
+        <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            ["Read", "Account Aggregator JSON, CSV or a PDF statement, plus GSTR-1, 2B and 3B."],
+            ["Separate", "Each transaction is classified: revenue, suppliers, owner drawings, informal EMIs, tax, circular transfers."],
+            ["Stress", "Cash flow is forecast with an honest uncertainty band and stress-tested to a safe loan amount."],
+            ["Seal", "The evidence goes into a signed Merkle tree. A maker recommends, a different checker confirms, and every step is logged."],
+          ].map(([t, d], i) => (
+            <li key={t}><div className="font-mono text-[12px] text-[#8A8478]">0{i + 1}</div><div className="mt-2 text-[18px] font-medium">{t}</div><p className="mt-2 text-[14px] leading-relaxed text-[#B8B1A3]">{d}</p></li>
           ))}
-        </div>
+        </ol>
       </section>
 
-      {/* verify + honesty */}
-      <section className="border-t border-[#26231F] px-6 py-24 md:px-12">
-        <div className="grid gap-12 md:grid-cols-2">
+      <section id="verify" className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+        <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">04</span><span className="h-px w-10 bg-[#26231F]" />Seal</div>
-            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">Change one rupee.<br /><span className="text-[#6F6A60]">The seal breaks.</span></h2>
-            <p className="mt-5 max-w-[40ch] text-[15px] leading-relaxed text-[#ECE6D8]/85">Every transaction and GST return becomes a leaf of an Ed25519-signed Merkle tree. A co-lending partner verifies the passport and sees exactly which row was edited.</p>
-            <Link href="/verify" className={`mt-8 inline-block border-b border-[#ECE6D8] pb-1 ${mono}`}>Run the ₹1 tamper test ↗</Link>
+            <p className={eyebrow}>Verification</p>
+            <h2 className="mt-4 text-[32px] font-medium leading-tight">Your partner bank checks the file. It does not have to trust it.</h2>
+            <p className="mt-5 text-[15px] leading-relaxed text-[#B8B1A3]">
+              Each passport carries a Merkle root and an Ed25519 signature. Change one rupee in one transaction and the root no longer matches.
+              The verifier runs in the browser, so the bank needs nothing from us to check it.
+            </p>
+            <Link href="/verify" className="mt-6 inline-block border-b border-[#ECE6D8] pb-0.5 text-[14px]">Open the verifier</Link>
           </div>
-          <div>
-            <div className={`flex items-center gap-3 ${mono}`}><span className="text-[#86B6F0]">05</span><span className="h-px w-10 bg-[#26231F]" />Honest status</div>
-            <h2 className="mt-5 text-[36px] font-medium leading-[1.08] tracking-[-0.022em]">A working prototype,<br /><span className="text-[#6F6A60]">on synthetic data.</span></h2>
-            <div className="mt-6" data-testid="landing-readiness">
-              {live.ready ? (["READY", "PARTIAL", "MISSING"] as const).map((k) => (
-                <div key={k} className={`flex justify-between border-t border-[#26231F] py-3 last:border-b ${mono}`}><span>{k.toLowerCase()}</span><span className="tabular-nums">{live.ready?.counts[k]}</span></div>
-              )) : null}
+          {focus ? (
+            <div className="border border-[#26231F] p-6 font-mono text-[12px] leading-relaxed text-[#B8B1A3]" data-testid="landing-passport">
+              <div className="text-[#8A8478]">passport · {focus.name}</div>
+              <div className="mt-3 break-all"><span className="text-[#8A8478]">merkle_root </span>{focus.passport.merkle_root}</div>
+              <div className="mt-2 break-all"><span className="text-[#8A8478]">signature </span>{focus.passport.signature.slice(0, 64)}…</div>
+              <div className="mt-2"><span className="text-[#8A8478]">leaves </span>{focus.passport.leaf_count}</div>
+              <div className="mt-2"><span className="text-[#8A8478]">model </span>{focus.passport.model_version}</div>
             </div>
-            <Link href="/readiness" className={`mt-8 inline-block border-b border-[#ECE6D8] pb-1 ${mono}`}>Read the readiness register ↗</Link>
-          </div>
+          ) : null}
         </div>
       </section>
 
-      <footer className={`flex flex-wrap justify-between gap-4 border-t border-[#26231F] px-6 py-8 text-[#6F6A60] md:px-12 ${mono}`}>
-        <span>KhataSense · synthetic data · not a credit decision</span>
-        <span>Design language inspired by the Norrvik template (Modulify)</span>
+      {/* Why now: dated regulatory facts only (sources in docs/STRATEGY.md). */}
+      <section className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+        <p className={eyebrow}>Why now</p>
+        <div className="mt-8 grid gap-10 sm:grid-cols-2">
+          <div><div className="text-[18px] font-medium">RBI co-lending directions, in force 1 January 2026</div><p className="mt-2 text-[14px] text-[#B8B1A3]">Co-lending partners share loans and risk, so each side has to stand behind the other&apos;s underwriting.</p></div>
+          <div><div className="text-[18px] font-medium">Collateral-free MSE loans up to ₹20 lakh, from 1 April 2026</div><p className="mt-2 text-[14px] text-[#B8B1A3]">Without collateral the decision rests on cash flow, which is exactly what can be dressed up.</p></div>
+        </div>
+      </section>
+
+      <section id="status" className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+        <p className={eyebrow}>Where we are</p>
+        <h2 className="mt-4 text-[32px] font-medium">A working product, measured on synthetic data so far.</h2>
+        <ul className="mt-8 max-w-[760px] list-disc space-y-3 pl-5 text-[15px] text-[#B8B1A3]">
+          {m?.macro_f1 != null ? <li>Transaction classifier: macro F1 <span className="num text-[#ECE6D8]">{m.macro_f1.toFixed(3)}</span>{m.circular_recall != null ? <>, circular-transfer recall <span className="num text-[#ECE6D8]">{m.circular_recall.toFixed(3)}</span></> : null}, on held-out synthetic data.</li> : null}
+          {m?.tampered_n ? <li>PDF edit detection: tested on <span className="num text-[#ECE6D8]">{m.tampered_n}</span> deliberately edited synthetic statements.</li> : null}
+          <li>Not yet measured on real borrower files. A pilot on consented files is how we will measure it.</li>
+          <li>Not certified or audited against any regulation. A data-protection review and single sign-on come before real data.</li>
+        </ul>
+        <Link href="/models" className="mt-6 inline-block border-b border-[#ECE6D8] pb-0.5 text-[14px]">Read the model card</Link>
+      </section>
+
+      <section className="border-t border-[#26231F] px-6 py-24 lg:px-12">
+        <h2 className="max-w-[640px] text-[32px] font-medium leading-tight">See a complete underwriting file, end to end, in five minutes.</h2>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <button onClick={demo} disabled={busy || demoOff} className={primary}>Try the demo workspace</button>
+          <Link href="/signup" className={secondary}>Create a lender workspace</Link>
+        </div>
+      </section>
+
+      {/* Page-rebuild effect, landing page only (never in app workflows). Design by Joel Califa; credit kept in the script header. */}
+      <Script src="/swarm-cursors.js" strategy="lazyOnload" data-label="Watch it build" data-position="bottom-right" />
+      <footer className="border-t border-[#26231F] px-6 py-8 text-[12px] text-[#8A8478] lg:px-12">
+        KhataSense · prototype · synthetic demo data · output is underwriting support, not a credit decision.
       </footer>
     </div>
   );

@@ -54,9 +54,9 @@ export function LedgerCloud({ points, lanes }: { points: CloudPoint[]; lanes: nu
       }
       for (let i = 0; i < n; i++) {
         const [px, py, z] = project(cloud[i * 4], cloud[i * 4 + 1], cloud[i * 4 + 2], W, H);
-        const a = Math.max(0.18, Math.min(0.95, 1.7 - z * 0.3));
+        const a = Math.max(0.42, Math.min(0.95, 1.9 - z * 0.25));
         ctx.fillStyle = cloud[i * 4 + 3] ? `rgba(134,182,240,${a})` : `rgba(236,230,216,${a * 0.85})`;
-        ctx.fillRect(px, py, dpr * 1.1, dpr * 1.1);
+        { const sz = dpr * (cloud[i * 4 + 3] ? 1.9 : 1.4); ctx.fillRect(px, py, sz, sz); }
       }
     };
     const tick = () => { if (!drag && !reduce) yaw += 0.0016; draw(); raf = requestAnimationFrame(tick); };

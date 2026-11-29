@@ -26,16 +26,15 @@ function View({ id }: { id: string }) {
   const { data: tr } = useApi(() => api.trajectory(id), [id]);
   const { data: res } = useApi(() => api.result(id), [id]);
   const [d, setD] = useState<DecisionsResp | null>(null);
-  const [actor, setActor] = useState("");
   const [amount, setAmount] = useState<number>(0);
   const [reason, setReason] = useState("");
   const [err, setErr] = useState<string | null>(null);
   useEffect(() => { api.decisions(id).then(setD).catch((e: unknown) => setErr(String(e))); }, [id]);
   useEffect(() => { if (res && amount === 0) setAmount(Math.round(Math.min(res.stress_baseline.safe_sanction_limit_inr || 0, 2_000_000))); }, [res, amount]);
 
-  const act = async (role: "MAKER" | "CHECKER", action: string) => {
+  const act = async (action: string) => {
     setErr(null);
-    const body = { actor, role, action, amount_inr: amount > 0 ? amount : undefined, reason };
+    const body = { action, amount_inr: amount > 0 ? amount : undefined, reason };
     try {
       const chk = await api.checkDecision(id, body);
       if (!chk.allowed) { setErr(chk.error); return; }
@@ -78,20 +77,21 @@ function View({ id }: { id: string }) {
                 {st.reason ? <div className="text-muted">“{st.reason}”</div> : null}
               </div>
             ) : null}
-            <div className="grid grid-cols-2 gap-2">
-              <input value={actor} onChange={(e) => setActor(e.target.value)} placeholder="Your name" aria-label="Your name" className="h-8 rounded-md border border-line px-2 outline-none focus:border-ink" data-testid="actor" />
-              <input type="number" value={amount} onChange={(e) => setAmount(Number(e.target.value))} aria-label="Amount" className="num h-8 rounded-md border border-line px-2 outline-none focus:border-ink" />
+            {d?.you ? <p className="text-[11.5px] text-muted" data-testid="you">Signed in as <b className="text-ink">{d.you.name}</b> ({d.you.role.toLowerCase()})</p> : null}
+            <div>
+              <label className="mb-1 block text-[11.5px] text-muted" htmlFor="amt">Amount (₹)</label>
+              <input id="amt" type="number" value={amount} onChange={(e) => setAmount(Number(e.target.value))} aria-label="Amount" className="num h-8 w-full rounded-md border border-line px-2 outline-none focus:border-ink" />
             </div>
             <textarea value={reason} onChange={(e) => setReason(e.target.value)} placeholder="Reason (required to decline, refer or return)" aria-label="Reason" className="h-16 w-full rounded-md border border-line p-2 outline-none focus:border-ink" data-testid="reason" />
             {res ? <p className="text-[11.5px] text-muted">Stress-tested safe limit <span className="num">{inr(res.stress_baseline.safe_sanction_limit_inr)}</span> · band {res.ews_band.replace("_", " ")} · score <span className="num">{res.score}</span></p> : null}
             <div className="flex flex-wrap gap-2">
               <span className="w-full text-[11px] uppercase tracking-wide text-muted">Maker</span>
-              <Button size="sm" onClick={() => act("MAKER", "RECOMMEND_APPROVE")} data-testid="rec-approve">Recommend approve</Button>
-              <Button size="sm" variant="danger" onClick={() => act("MAKER", "RECOMMEND_DECLINE")}>Recommend decline</Button>
-              <Button size="sm" onClick={() => act("MAKER", "REFER")}>Refer to committee</Button>
+              <Button size="sm" disabled={!d?.you?.can_make} onClick={() => act("RECOMMEND_APPROVE")} data-testid="rec-approve">Recommend approve</Button>
+              <Button size="sm" variant="danger" disabled={!d?.you?.can_make} onClick={() => act("RECOMMEND_DECLINE")}>Recommend decline</Button>
+              <Button size="sm" disabled={!d?.you?.can_make} onClick={() => act("REFER")}>Refer to committee</Button>
               <span className="w-full pt-1 text-[11px] uppercase tracking-wide text-muted">Checker (must be a different person)</span>
-              <Button size="sm" variant="primary" onClick={() => act("CHECKER", "APPROVE")} data-testid="checker-approve">Confirm recommendation</Button>
-              <Button size="sm" onClick={() => act("CHECKER", "REJECT_RECOMMENDATION")}>Return to maker</Button>
+              <Button size="sm" variant="primary" disabled={!d?.you?.can_check} onClick={() => act("APPROVE")} data-testid="checker-approve">Confirm recommendation</Button>
+              <Button size="sm" disabled={!d?.you?.can_check} onClick={() => act("REJECT_RECOMMENDATION")}>Return to maker</Button>
             </div>
             {err ? <p className="rounded border border-red-200 bg-red-50 px-2 py-1 text-stress" data-testid="decision-error">{err}</p> : null}
           </CardBody>
