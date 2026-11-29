@@ -1,4 +1,5 @@
 "use client";
+import { SignalList } from "@/components/signal-list";
 import { AreaChart, BarChart } from "@tremor/react";
 import { useEffect, useState } from "react";
 import { BandBadge, CATEGORY_LABEL } from "@/components/band";
@@ -56,9 +57,9 @@ function Dashboard({ id }: { id: string }) {
       <div className="grid gap-4 lg:grid-cols-[1.2fr_1fr]">
         <StressPanel id={id} base={r.stress_baseline} />
         <Card>
-          <CardHeader><CardTitle>Early warning</CardTitle><BandBadge band={r.ews_band} /></CardHeader>
+          <CardHeader><CardTitle>Risk signals</CardTitle><BandBadge band={r.ews_band} /></CardHeader>
           <CardBody className="space-y-3">
-            <ul className="space-y-1 text-[12.5px]" data-testid="ews-reasons">{m.ews_reasons.map((x) => <li key={x}>· {x}</li>)}</ul>
+            <SignalList id={id} r={r} />
             <table className="w-full text-[12px]">
               <tbody>
                 {Object.entries(m.category_totals_inr).map(([k, v]) => (
