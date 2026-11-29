@@ -4,8 +4,8 @@ Built with the `beachhead-segment`, `ideal-customer-profile`, `value-proposition
 and `pre-mortem` skills. Facts come from `RESEARCH_BRIEF.md`; everything else is labelled a hypothesis.
 
 ## 1. The shift we ride (verified)
-- RBI raised collateral-free MSE loans to ₹20 lakh for loans sanctioned or renewed from 1 April 2026.
-- RBI's Co-Lending Directions are in force from 1 January 2026: each partner keeps at least 10% of every loan; default-loss guarantee capped at 5% (secondary sources).
+- RBI requires **banks** not to take collateral on MSE loans up to ₹20 lakh sanctioned or renewed from 1 April 2026 (MSME Lending Amendment Directions, 9 Feb 2026, rbi.org.in notification 13290). This binds banks, not NBFCs; it matters here because the bank side of a co-lent MSE loan underwrites on cash flow, not collateral.
+- RBI's Co-Lending Directions are in force from 1 January 2026: each partner keeps at least 10% of every loan; default-loss guarantee capped at 5% (RBI Master Direction 12888; retention and DLG figures from secondary summaries, check the text). Both partners carry the loan, so each needs to trust the other's underwriting.
 - Account Aggregator and GST data are now the sanctioned rails for cash-flow lending.
 
 More unsecured MSME credit, shared between two lenders, on data that can be checked. That needs a file both lenders trust.

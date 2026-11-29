@@ -12,7 +12,7 @@
 ## Target Audience
 **Target companies:** NBFCs and fintech lenders originating small-ticket MSME loans, especially those co-lending with banks under the RBI Co-Lending Directions (in force 1 Jan 2026).
 **Decision-makers:** Chief Credit Officer / Head of Risk (buyer); credit officers and analysts (users); partner-bank co-lending desk (verifier).
-**Primary use case:** Underwrite a collateral-free MSE loan (up to ₹20 lakh, loans sanctioned from 1 Apr 2026) from bank and GST data, and hand the partner bank a file it can trust without redoing the work.
+**Primary use case:** Underwrite a small-ticket MSE loan to be co-lent with a bank (banks may not take collateral up to ₹20 lakh from 1 Apr 2026) from bank and GST data, and hand the partner bank a file it can trust without redoing the work.
 **Jobs to be done:**
 - Find the business's true repayment capacity fast.
 - Catch inflated turnover, hidden leverage and edited statements before disbursal.
