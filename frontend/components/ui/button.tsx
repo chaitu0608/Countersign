@@ -2,10 +2,10 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { forwardRef, type ButtonHTMLAttributes } from "react";
 import { cn } from "@/lib/utils";
 
-const button = cva("inline-flex items-center justify-center gap-1.5 rounded-md border text-[12.5px] font-medium transition-colors disabled:opacity-50 disabled:pointer-events-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink", {
+const button = cva("inline-flex items-center justify-center gap-1.5 border font-mono text-[11px] uppercase tracking-[0.12em] transition-colors disabled:opacity-50 disabled:pointer-events-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink", {
   variants: {
-    variant: { primary: "border-ink bg-ink text-white hover:bg-zinc-800", outline: "border-line bg-card text-ink hover:bg-subtle", danger: "border-red-300 bg-card text-stress hover:bg-red-50" },
-    size: { sm: "h-7 px-2.5", md: "h-8 px-3" },
+    variant: { primary: "border-ink bg-ink text-canvas hover:bg-[#FFFDF6]", outline: "border-ink/40 bg-transparent text-ink hover:border-ink", danger: "border-stress/60 bg-transparent text-stress hover:border-stress" },
+    size: { sm: "h-8 px-3", md: "h-9 px-4" },
   },
   defaultVariants: { variant: "outline", size: "md" },
 });

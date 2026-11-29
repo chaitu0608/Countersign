@@ -46,3 +46,8 @@ cryptographic_passports(id PK, case_id FK, merkle_root, metrics_hash, signature,
 | POST | /verify | verify signature + root; locate tampered leaf |
 | GET | /cases/{id}/credit-memo | CAM + KFS (JSON, `?format=md`) |
 | GET | /models/benchmarks | model_benchmarks.json |
+
+## Identity and tenancy (2026-11-29)
+`organizations` → `users` (role) → `sessions` (token hash). `underwriting_cases.org_id` and `audit_events.org_id` scope every
+read; `_case_or_404` enforces it. The browser calls `/api/v1/*` on the web origin and Next.js proxies it to the API, so the
+session cookie is first-party and the API needs no public CORS. See docs/SECURITY.md.

@@ -1,0 +1,22 @@
+# Public edge: TLS (automatic certificates for SITE_ADDRESS), API routed straight to FastAPI so requests do not
+# pass through Next.js rewrites (see docs/SECURITY.md, Next 14 advisory), everything else to the web app.
+{$SITE_ADDRESS:localhost} {
+	encode zstd gzip
+	@api path /api/*
+	handle @api {
+		reverse_proxy api:8000
+	}
+	handle {
+		reverse_proxy web:3000
+	}
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	request_body {
+		max_size 110MB
+	}
+}

@@ -1,5 +1,6 @@
 """End-to-end through the API on the four flagship bundles."""
 import pytest
+from httpx import ASGITransport, AsyncClient
 
 pytestmark = pytest.mark.asyncio(loop_scope="session")
 
@@ -115,21 +116,53 @@ async def test_agent_trajectory(client, cases):
 
 
 async def test_maker_checker_and_audit_chain(client, cases):
+    from backend.app.api.main import app
     cid = cases["commingled_kirana_distributor"]
     url = f"/api/v1/cases/{cid}/decisions"
-    assert (await client.post(url, json={"actor": "Asha", "role": "CHECKER", "action": "APPROVE"})).status_code == 422  # nothing pending
-    r = await client.post(url, json={"actor": "Asha", "role": "MAKER", "action": "RECOMMEND_APPROVE", "amount_inr": 1500000, "reason": "Strong DSCR"})
-    assert r.json()["state"]["status"] == "PENDING_CHECKER"
-    chk = (await client.post(url + "/check", json={"actor": "asha", "role": "CHECKER", "action": "APPROVE"})).json()
-    assert chk["allowed"] is False and "different" in chk["error"]
-    same = await client.post(url, json={"actor": "asha", "role": "CHECKER", "action": "APPROVE"})
-    assert same.status_code == 422 and "different" in same.json()["detail"]  # four-eyes rule
-    ok = await client.post(url, json={"actor": "Ravi", "role": "CHECKER", "action": "APPROVE"})
-    assert ok.json()["state"]["status"] == "APPROVED" and ok.json()["state"]["checker"] == "Ravi"
-    short = await client.post(url, json={"actor": "Asha", "role": "MAKER", "action": "RECOMMEND_DECLINE", "reason": "no"})
+    assert (await client.post(url, json={"action": "APPROVE"})).status_code == 422  # nothing pending
+    r = await client.post(url, json={"action": "RECOMMEND_APPROVE", "amount_inr": 1500000, "reason": "Strong DSCR"})
+    assert r.json()["state"]["status"] == "PENDING_CHECKER" and r.json()["state"]["maker"] == "Asha Admin"
+    chk = (await client.post(url + "/check", json={"action": "APPROVE"})).json()
+    assert chk["allowed"] is False and "different person" in chk["error"]  # four-eyes, enforced by user id
+    assert (await client.post(url, json={"action": "APPROVE"})).status_code == 422
+    # add a checker colleague and confirm as them
+    inv = await client.post("/api/v1/team", json={"name": "Ravi Checker", "email": "ravi@test.example", "role": "CHECKER", "password": "checker-pass-3"})
+    assert inv.status_code == 201, inv.text
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test", timeout=60) as ravi:
+        assert (await ravi.post("/api/v1/auth/login", json={"email": "ravi@test.example", "password": "checker-pass-3"})).status_code == 200
+        bad_role = await ravi.post(url, json={"action": "RECOMMEND_APPROVE", "reason": "trying as checker"})
+        assert bad_role.status_code == 422 and "role" in bad_role.json()["detail"]
+        ok = await ravi.post(url, json={"action": "APPROVE"})
+        assert ok.json()["state"]["status"] == "APPROVED" and ok.json()["state"]["checker"] == "Ravi Checker"
+        assert (await ravi.post("/api/v1/team", json={"name": "X", "email": "x@test.example", "role": "ADMIN", "password": "xxxxxxxxxx"})).status_code == 403
+    short = await client.post(url, json={"action": "RECOMMEND_DECLINE", "reason": "no"})
     assert short.status_code == 422  # decline needs a reason
     chain = (await client.get("/api/v1/audit")).json()["chain"]
     assert chain["valid"] is True and chain["events"] >= 6
+
+
+async def test_tenant_isolation_and_auth(client, other_org_client, cases):
+    from backend.app.api.main import app
+    cid = cases["healthy_precision_components"]
+    for path in ("", "/result", "/transactions", "/network", "/passport", "/passport/data", "/decisions", "/credit-memo"):
+        assert (await other_org_client.get(f"/api/v1/cases/{cid}{path}")).status_code == 404, path
+    assert (await other_org_client.post(f"/api/v1/cases/{cid}/stress-test", json={})).status_code == 404
+    assert (await other_org_client.get("/api/v1/cases")).json() == []
+    assert (await other_org_client.get("/api/v1/portfolio")).json()["count"] == 0
+    assert all(e["case_id"] != cid for e in (await other_org_client.get("/api/v1/audit")).json()["events"])
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test", timeout=60) as anon:
+        assert (await anon.get(f"/api/v1/cases/{cid}")).status_code == 401
+        assert (await anon.get("/api/v1/cases")).status_code == 401
+        assert (await anon.post("/api/v1/cases/demo/healthy_precision_components")).status_code == 401
+        assert (await anon.post("/api/v1/auth/login", json={"email": "asha@test.example", "password": "wrong"})).status_code == 401
+        assert (await anon.get("/api/v1/health")).status_code == 200  # public
+
+
+async def test_login_rate_limited():
+    from backend.app.api.main import app
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test", timeout=60) as c:
+        codes = [(await c.post("/api/v1/auth/login", json={"email": "victim@x.example", "password": "guess"})).status_code for _ in range(12)]
+    assert codes[:10] == [401] * 10 and codes[-1] == 429
 
 
 async def test_portfolio_and_readiness(client, cases):

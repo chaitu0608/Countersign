@@ -22,8 +22,25 @@ class DemoRequest(BaseModel):
 
 
 class DecisionRequest(BaseModel):
-    actor: str = Field(..., min_length=1, max_length=80)
-    role: str = Field(..., pattern="^(MAKER|CHECKER)$")
     action: str = Field(..., pattern="^(RECOMMEND_APPROVE|RECOMMEND_DECLINE|REFER|APPROVE|REJECT_RECOMMENDATION)$")
     amount_inr: float | None = Field(None, gt=0, le=50_000_000)
     reason: str = Field("", max_length=1000)
+
+
+class SignupRequest(BaseModel):
+    org_name: str = Field(..., min_length=2, max_length=120)
+    name: str = Field(..., min_length=1, max_length=80)
+    email: str = Field(..., pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$", max_length=254)
+    password: str = Field(..., min_length=10, max_length=200)
+
+
+class LoginRequest(BaseModel):
+    email: str = Field(..., max_length=254)
+    password: str = Field(..., max_length=200)
+
+
+class InviteRequest(BaseModel):
+    name: str = Field(..., min_length=1, max_length=80)
+    email: str = Field(..., pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$", max_length=254)
+    role: str = Field(..., pattern="^(ADMIN|MAKER|CHECKER)$")
+    password: str = Field(..., min_length=10, max_length=200)

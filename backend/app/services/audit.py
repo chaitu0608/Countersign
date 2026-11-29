@@ -19,14 +19,14 @@ def event_hash(prev: str, seq: int, case_id: str | None, actor: str, role: str, 
     return sha(prev.encode() + canonical({"seq": seq, "case_id": case_id, "actor": actor, "role": role, "action": action, "payload": payload}))
 
 
-async def record(case_id: uuid.UUID | None, actor: str, role: str, action: str, payload: dict) -> AuditEvent:
+async def record(case_id: uuid.UUID | None, actor: str, role: str, action: str, payload: dict, org_id: uuid.UUID | None = None) -> AuditEvent:
     for _ in range(5):  # retry if another writer took the same sequence number
         async with SessionLocal() as s:
             last = (await s.execute(select(AuditEvent).order_by(AuditEvent.seq.desc()).limit(1))).scalar_one_or_none()
             seq = (last.seq + 1) if last else 1
             prev = last.hash if last else GENESIS
             cid = str(case_id) if case_id else None
-            ev = AuditEvent(seq=seq, case_id=case_id, actor=actor, role=role, action=action, payload=payload, prev_hash=prev,
+            ev = AuditEvent(seq=seq, case_id=case_id, org_id=org_id, actor=actor, role=role, action=action, payload=payload, prev_hash=prev,
                             hash=event_hash(prev, seq, cid, actor, role, action, payload))
             s.add(ev)
             try:
@@ -69,7 +69,7 @@ def decision_state(events: list[AuditEvent]) -> dict:
             pending = None
             final = {"status": "RETURNED_TO_MAKER", "checker": e.actor, "reason": e.payload.get("reason")}
     if pending is not None:
-        return {"status": "PENDING_CHECKER", "recommendation": pending.action, "maker": pending.actor,
+        return {"status": "PENDING_CHECKER", "recommendation": pending.action, "maker": pending.actor, "maker_id": pending.payload.get("actor_id"),
                 "amount_inr": pending.payload.get("amount_inr"), "reason": pending.payload.get("reason")}
     return final or {"status": "NO_DECISION"}
 
@@ -79,23 +79,21 @@ async def case_events(case_id: uuid.UUID) -> list[AuditEvent]:
         return list((await s.execute(select(AuditEvent).where(AuditEvent.case_id == case_id).order_by(AuditEvent.seq))).scalars())
 
 
-def validate(action: str, role: str, actor: str, reason: str, state: dict) -> str | None:
-    """Return an error message, or None if the action is allowed."""
-    if not actor.strip():
-        return "Name the person taking this action."
-    if role == "MAKER" and action not in MAKER_ACTIONS:
-        return "A maker can recommend approve, recommend decline or refer."
-    if role == "CHECKER" and action not in CHECKER_ACTIONS:
-        return "A checker can approve or reject the pending recommendation."
+def validate(action: str, user, reason: str, state: dict) -> str | None:
+    """Return an error message, or None if the signed-in user may take this action now."""
+    if action in MAKER_ACTIONS and user.role not in ("ADMIN", "MAKER"):
+        return "Your role cannot make recommendations. Ask a maker or an admin."
+    if action in CHECKER_ACTIONS and user.role not in ("ADMIN", "CHECKER"):
+        return "Your role cannot confirm decisions. Ask a checker or an admin."
     if action in ("RECOMMEND_DECLINE", "REFER", "REJECT_RECOMMENDATION") and len(reason.strip()) < 10:
         return "Give a reason of at least 10 characters (it goes on the adverse-action record)."
-    if role == "MAKER" and state["status"] == "PENDING_CHECKER":
+    if action in MAKER_ACTIONS and state["status"] == "PENDING_CHECKER":
         return "A recommendation is already waiting for a checker."
-    if role == "CHECKER":
+    if action in CHECKER_ACTIONS:
         if state["status"] != "PENDING_CHECKER":
             return "There is no pending recommendation to check."
-        if state["maker"].strip().lower() == actor.strip().lower():
-            return "Maker and checker must be different people (four-eyes rule)."
+        if state.get("maker_id") == str(user.id):
+            return "You made this recommendation. A different person must check it (four-eyes rule)."
     return None
 
 

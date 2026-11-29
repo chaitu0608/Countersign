@@ -4,7 +4,7 @@ from __future__ import annotations
 import uuid
 from datetime import UTC, datetime
 
-from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Integer, String, Text, Uuid
+from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Integer, Numeric, String, Text, Uuid
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
@@ -14,6 +14,36 @@ def _now() -> datetime:
 
 class Base(DeclarativeBase):
     pass
+
+
+class Organization(Base):
+    """A lender (tenant). Every case and audit event belongs to exactly one organization."""
+    __tablename__ = "organizations"
+    id: Mapped[uuid.UUID] = mapped_column(Uuid, primary_key=True, default=uuid.uuid4)
+    name: Mapped[str] = mapped_column(String(120))
+    # lender | demo_template (seeded, read-only source) | demo_sandbox (one private copy per demo visitor)
+    kind: Mapped[str] = mapped_column(String(16), default="lender", server_default="lender", index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
+
+
+class User(Base):
+    __tablename__ = "users"
+    id: Mapped[uuid.UUID] = mapped_column(Uuid, primary_key=True, default=uuid.uuid4)
+    org_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("organizations.id", ondelete="CASCADE"), index=True)
+    email: Mapped[str] = mapped_column(String(254), unique=True, index=True)
+    name: Mapped[str] = mapped_column(String(80))
+    role: Mapped[str] = mapped_column(String(10))  # ADMIN | MAKER | CHECKER
+    password_hash: Mapped[str] = mapped_column(String(200))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
+
+
+class Session(Base):
+    """Server-side session; only the SHA-256 of the token is stored."""
+    __tablename__ = "sessions"
+    token_hash: Mapped[str] = mapped_column(String(64), primary_key=True)
+    user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
 
 
 class MsmeEntity(Base):
@@ -33,12 +63,14 @@ class UnderwritingCase(Base):
     __tablename__ = "underwriting_cases"
     id: Mapped[uuid.UUID] = mapped_column(Uuid, primary_key=True, default=uuid.uuid4)
     entity_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("msme_entities.id", ondelete="CASCADE"), index=True)
+    org_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("organizations.id", ondelete="CASCADE"), index=True, nullable=True)
+    created_by: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"), nullable=True)
     bundle_key: Mapped[str | None] = mapped_column(String(80))
     status: Mapped[str] = mapped_column(String(20), default="QUEUED")  # QUEUED RUNNING COMPLETE FAILED
     progress: Mapped[int] = mapped_column(Integer, default=0)
     stage: Mapped[str] = mapped_column(String(80), default="Queued")
     error: Mapped[str | None] = mapped_column(Text)
-    requested_amount_inr: Mapped[float] = mapped_column(Float, default=2_000_000)
+    requested_amount_inr: Mapped[float] = mapped_column(Numeric(16, 2, asdecimal=False), default=2_000_000)
     storage_path: Mapped[str | None] = mapped_column(String(500))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now, onupdate=_now)
@@ -68,8 +100,8 @@ class BankTransaction(Base):
     type: Mapped[str] = mapped_column(String(6))
     mode: Mapped[str] = mapped_column(String(10))
     channel: Mapped[str] = mapped_column(String(10))
-    amount: Mapped[float] = mapped_column(Float)
-    balance: Mapped[float] = mapped_column(Float)
+    amount: Mapped[float] = mapped_column(Numeric(16, 2, asdecimal=False))  # stored exactly to the paisa
+    balance: Mapped[float] = mapped_column(Numeric(16, 2, asdecimal=False))
     narration: Mapped[str] = mapped_column(Text)
     reference: Mapped[str] = mapped_column(String(60))
     counterparty: Mapped[str] = mapped_column(String(200))
@@ -131,6 +163,7 @@ class AuditEvent(Base):
     id: Mapped[uuid.UUID] = mapped_column(Uuid, primary_key=True, default=uuid.uuid4)
     seq: Mapped[int] = mapped_column(Integer, unique=True, index=True)
     case_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("underwriting_cases.id", ondelete="SET NULL"), index=True, nullable=True)
+    org_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("organizations.id", ondelete="SET NULL"), index=True, nullable=True)
     actor: Mapped[str] = mapped_column(String(80))
     role: Mapped[str] = mapped_column(String(20))  # MAKER | CHECKER | SYSTEM
     action: Mapped[str] = mapped_column(String(40))

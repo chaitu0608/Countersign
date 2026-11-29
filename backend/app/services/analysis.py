@@ -126,7 +126,9 @@ async def run_case(case_id: uuid.UUID | str) -> None:
                                         public_key=passport["public_key"], model_version=res["model_version"], passport=passport))
             await s.commit()
         from backend.app.services import audit
-        await audit.record(case_id, "system", "SYSTEM", "ANALYSIS_COMPLETE", {"model_version": res["model_version"], "score": res["metrics"]["credit_score"], "band": res["metrics"]["ews_band"]})
+        async with SessionLocal() as s:
+            org_id = (await s.get(UnderwritingCase, case_id)).org_id
+        await audit.record(case_id, "system", "SYSTEM", "ANALYSIS_COMPLETE", {"model_version": res["model_version"], "score": res["metrics"]["credit_score"], "band": res["metrics"]["ews_band"]}, org_id=org_id)
         await _stage(case_id, 100, "Complete", "COMPLETE")
     except Exception as exc:  # surface failure on the case instead of a silent worker crash
         await _stage(case_id, 100, "Failed", "FAILED", f"{type(exc).__name__}: {exc}")

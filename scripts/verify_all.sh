@@ -32,6 +32,7 @@ step "3/5 frontend typecheck + build"
 step "4/5 Playwright E2E on live stack"
 scripts/run_stack.sh start
 trap 'scripts/run_stack.sh stop' EXIT
+python -m backend.scripts.seed_demo
 (cd frontend && npx playwright test --trace off)
 
 step "5/5 all gates green"
