@@ -5,7 +5,7 @@ import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "@fontsource/inter-tight/400.css";
 import "@fontsource/inter-tight/500.css";
-import "./globals.css";
+import "../globals.css";
 import type { Metadata } from "next";
 import { AppHeader, AppMain } from "@/components/app-chrome";
 import type { ReactNode } from "react";
