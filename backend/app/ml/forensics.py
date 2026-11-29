@@ -89,10 +89,33 @@ def counterparty_graph(df: pd.DataFrame) -> dict:
             "buyer_concentration": conc("OPERATING_REVENUE", "CREDIT"), "supplier_concentration": conc("SUPPLIER_COGS", "DEBIT")}
 
 
+def _ecdf(m: np.ndarray) -> np.ndarray:
+    """Column-wise empirical CDF P(x <= v), ties share the highest probability (as pyod's column_ecdf)."""
+    n = m.shape[0]
+    s = np.sort(m, axis=0)
+    out = np.empty_like(m, dtype=float)
+    for j in range(m.shape[1]):
+        out[:, j] = np.searchsorted(s[:, j], m[:, j], side="right") / n
+    return out
+
+
+def ecod_scores(X: np.ndarray) -> np.ndarray:
+    """ECOD (Li et al. 2022), same formula as pyod.models.ecod.ECOD.decision_scores_, without pyod/numba."""
+    from scipy.stats import skew
+    u_l, u_r = -np.log(_ecdf(X)), -np.log(_ecdf(-X))
+    sk = np.sign(np.nan_to_num(skew(X, axis=0)))
+    u_skew = u_l * -1 * np.sign(sk - 1) + u_r * np.sign(sk + 1)
+    return np.maximum(u_skew, np.maximum(u_l, u_r)).sum(axis=1)
+
+
+def iforest_scores(X: np.ndarray, seed: int) -> np.ndarray:
+    """Isolation Forest outlier scores (higher = more anomalous), as pyod's IForest wrapper of scikit-learn."""
+    from sklearn.ensemble import IsolationForest
+    return -IsolationForest(n_estimators=200, random_state=seed, contamination=0.05).fit(X).decision_function(X)
+
+
 def anomaly_ensemble(df: pd.DataFrame, seed: int = 7) -> dict:
-    """PyOD IForest + ECOD on daily cash-flow aggregates; rank-averaged scores; rule-tagged reasons."""
-    from pyod.models.ecod import ECOD
-    from pyod.models.iforest import IForest
+    """Isolation Forest + ECOD on daily cash-flow aggregates; rank-averaged scores; rule-tagged reasons."""
 
     d = df.copy()
     d["date"] = d["ts"].dt.normalize()
@@ -111,8 +134,8 @@ def anomaly_ensemble(df: pd.DataFrame, seed: int = 7) -> dict:
     X = np.column_stack([np.log1p(daily["credits"]), np.log1p(daily["debits"]), np.log1p(daily["max_credit"]),
                          daily["n_txn"], daily["round_share"], daily["nach_rtn"], daily["month_end"] * np.log1p(daily["max_credit"])])
     X = (X - X.mean(0)) / (X.std(0) + 1e-9)
-    s1 = IForest(n_estimators=200, random_state=seed, contamination=0.05).fit(X).decision_scores_
-    s2 = ECOD(contamination=0.05).fit(X).decision_scores_
+    s1 = iforest_scores(X, seed)
+    s2 = ecod_scores(X)
     rank = (pd.Series(s1).rank(pct=True).values + pd.Series(s2).rank(pct=True).values) / 2
     daily["score"] = rank
     thr = np.quantile(rank, 0.95)

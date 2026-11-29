@@ -16,7 +16,10 @@ backend/corpus_score_extra/
 backend/storage/
 backend/artifacts/emb_cache/
 backend/artifacts/*.joblib
-backend/artifacts/model_version.json
+!backend/artifacts/categorizer.joblib
+!backend/artifacts/forecaster.joblib
+!backend/artifacts/score_model.joblib
+# model_version.json is committed with the three models above (hosted backend builds without training)
 # secrets and local state
 backend/artifacts/keys/
 backend/.pytest_ed25519.key

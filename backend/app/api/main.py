@@ -395,6 +395,17 @@ async def portfolio(s: AsyncSession = Depends(get_session), user: User = Depends
 DEMO_ENABLED = os.environ.get("KS_DEMO_ENABLED", "1") == "1"
 
 
+@app.on_event("startup")
+async def _seed_on_start() -> None:
+    """Single-container hosting (KS_SEED_ON_START=1): build the synthetic demo in the background after the server is up,
+    inside this process, so a 512 MB host never runs two copies of the models at once."""
+    if os.environ.get("KS_SEED_ON_START") == "1" and DEMO_ENABLED:
+        import asyncio as _a
+
+        from backend.scripts.seed_demo import main as seed
+        _a.get_running_loop().create_task(seed())
+
+
 async def _demo_org(s: AsyncSession) -> Organization | None:
     return await demo.template_org(s)
 
