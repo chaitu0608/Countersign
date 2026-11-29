@@ -5,7 +5,7 @@
 **First user:** the Chief Credit Officer of a mid-size NBFC that co-lends MSME loans with a bank.
 **Their problem:** turnover in a small business's bank statement can be dressed up (money sent in circles, loans repaid over UPI,
 edited PDFs). Checking by hand is slow and the partner bank often redoes it.
-**What KhataSense does:** reads the bank statement (AA JSON, CSV or PDF) and GST returns, classifies every transaction,
+**What Countersign does:** reads the bank statement (AA JSON, CSV or PDF) and GST returns, classifies every transaction,
 finds circular loops on the money graph, checks the PDF for edits, forecasts and stress-tests cash flow, explains the score
 factor by factor, and seals the evidence in a signed Merkle passport. A maker recommends, a different checker confirms.
 **The outcome to aim for next:** a warm contact at an NBFC runs the demo and agrees to a pilot on consented files.

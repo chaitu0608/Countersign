@@ -10,7 +10,7 @@ Facts only. No customers, revenue, interviews, partnerships or certifications ex
 - **Why us / why now:** dated regulatory changes (see STRATEGY.md); a working, verifiable pipeline exists.
 
 ## Founder answers (evidence-based; hypotheses are marked)
-**What is KhataSense?** Underwriting support for MSME loans that an NBFC co-lends with a bank. It reads the borrower's bank
+**What is Countersign?** Underwriting support for MSME loans that an NBFC co-lends with a bank. It reads the borrower's bank
 statement and GST returns, separates real revenue from circular money, informal EMIs and owner drawings, checks the PDF for
 edits, stress-tests repayment, explains the score factor by factor, and seals the evidence in a signed Merkle passport that
 the partner bank can verify without trusting us. A maker recommends; a different checker decides; every step is logged.
@@ -29,7 +29,7 @@ from 1 April 2026, so those decisions rest on cash flow. Sources: RBI Master Dir
 Directions 2026 (notification 13290).
 
 **What is different?** Bank-statement analysers (Perfios, FinBox, Digitap and others) already parse and categorise
-statements; that is table stakes. KhataSense's differentiated parts, in this codebase today: (1) GST-to-bank triangulation
+statements; that is table stakes. Countersign's differentiated parts, in this codebase today: (1) GST-to-bank triangulation
 and ITC 2B-vs-3B variance in the same file; (2) circular-loop detection on the counterparty graph; (3) a signed Merkle
 passport with per-transaction inclusion proofs that a third party verifies; (4) exact score attributions (points add up to
 the score); (5) server-enforced four-eyes with a hash-chained audit log. Expected features we also have: categorisation,
@@ -38,7 +38,7 @@ anomaly flags, PDF checks, forecast, stress test.
 **Initial wedge:** the verifiable file passed from an NBFC originator to its partner bank for small-ticket co-lent MSE loans.
 
 **Long-term vision (hypothesis):** the passport becomes the shared file format between co-lenders; each bank that verifies
-passports asks its other originators for them, which is the network effect that would make KhataSense hard to replace.
+passports asks its other originators for them, which is the network effect that would make Countersign hard to replace.
 
 **First five customers (plan, not done):** (1) the founder's warm contact; (2) ask that credit head which partner bank
 re-checks most and which peer NBFCs share that bank; (3) offer a free, time-boxed pilot on 50–200 consented files measured

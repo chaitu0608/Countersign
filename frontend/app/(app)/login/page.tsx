@@ -23,7 +23,7 @@ function LoginForm() {
     try { await api.demoLogin(); go(); } catch (x) { setErr(errorText(x)); setBusy(false); }
   };
   return (
-    <AuthShell title="Sign in" sub="Your lender workspace on KhataSense.">
+    <AuthShell title="Sign in" sub="Your lender workspace on Countersign.">
       <form onSubmit={submit} noValidate={false}>
         <Field id="email" label="Work email" type="email" value={email} onChange={setEmail} autoComplete="email" />
         <Field id="password" label="Password" type="password" value={password} onChange={setPassword} autoComplete="current-password" />

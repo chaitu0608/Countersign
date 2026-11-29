@@ -9,9 +9,9 @@ import type { ReactNode } from "react";
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: "KhataSense: the underwriting file a partner bank can verify",
+  title: "Countersign: the underwriting file a partner bank can verify",
   description: "Cash-flow underwriting for NBFCs co-lending MSME loans: GST and bank triangulation, circular-money detection, PDF forensics, and a signed Merkle passport the partner bank can verify.",
-  openGraph: { title: "KhataSense", description: "The underwriting file a partner bank can verify.", type: "website" },
+  openGraph: { title: "Countersign", description: "The underwriting file a partner bank can verify.", type: "website" },
 };
 
 /** Marketing site root layout: its own stylesheet (template design system), separate from the app's. */

@@ -1,4 +1,4 @@
-# Strategy: why KhataSense can be a company
+# Strategy: why Countersign can be a company
 
 Built with the `beachhead-segment`, `ideal-customer-profile`, `value-proposition`, `positioning-ideas`, `pricing-strategy`
 and `pre-mortem` skills. Facts come from `RESEARCH_BRIEF.md`; everything else is labelled a hypothesis.
@@ -20,12 +20,12 @@ More unsecured MSME credit, shared between two lenders, on data that can be chec
 **ICP:** NBFC or fintech lender, mid-size, originating MSME loans and co-lending with at least one bank; buyer is the Chief Credit Officer.
 
 ## 3. Positioning (`positioning-ideas`)
-**Statement:** For NBFCs co-lending to small businesses, KhataSense is the underwriting file a partner bank can verify, not just read. Unlike bank-statement analysers, every file is cross-checked against GST, scanned for circular money and edited PDFs, explained to the rupee, and cryptographically sealed.
+**Statement:** For NBFCs co-lending to small businesses, Countersign is the underwriting file a partner bank can verify, not just read. Unlike bank-statement analysers, every file is cross-checked against GST, scanned for circular money and edited PDFs, explained to the rupee, and cryptographically sealed.
 
 **Why it can be big (hypothesis):** the passport is a network wedge. Each partner bank that learns to verify passports can ask its other originators for them; each originator wants one format for all its partner banks. A file standard spreads lender to lender.
 
 ## 4. Value proposition (`value-proposition`)
-| Customer job | Pain today | KhataSense |
+| Customer job | Pain today | Countersign |
 |---|---|---|
 | Decide fast | Manual statement reading | Ten agents analyse a file in seconds |
 | Catch fraud | Circular turnover, edited PDFs, UPI-paid loans | Loop detection, PDF forensics, EMI detection |

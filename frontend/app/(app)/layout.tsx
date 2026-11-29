@@ -14,9 +14,9 @@ import type { ReactNode } from "react";
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "KhataSense: the underwriting file a partner bank can verify", template: "%s · KhataSense" },
+  title: { default: "Countersign: the underwriting file a partner bank can verify", template: "%s · Countersign" },
   description: "Cash-flow underwriting for NBFCs co-lending MSME loans: GST and bank triangulation, circular-money detection, PDF forensics, and a signed Merkle passport the partner bank can verify.",
-  openGraph: { title: "KhataSense", description: "The underwriting file a partner bank can verify.", type: "website" },
+  openGraph: { title: "Countersign", description: "The underwriting file a partner bank can verify.", type: "website" },
   robots: { index: true, follow: true },
 };
 

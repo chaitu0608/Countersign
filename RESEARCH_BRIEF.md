@@ -1,4 +1,4 @@
-# Research brief — KhataSense v2
+# Research brief — Countersign
 
 Status key: **VERIFIED** (primary source read via search result), **SECONDARY** (news/vendor/sandbox),
 **UNVERIFIED** (convention used in code without a primary source; must be checked before real use).

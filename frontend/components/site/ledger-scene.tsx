@@ -1,6 +1,6 @@
 "use client";
 // Point-cloud figure in the Norrvik "cf-stage" style: a real (synthetic) ledger drawn as points, orbit by drag or arrows,
-// a crosshair cursor, a sweeping scan plane, and flag pills anchored to points. Four modes tell the KhataSense story.
+// a crosshair cursor, a sweeping scan plane, and flag pills anchored to points. Four modes tell the Countersign story.
 import { useEffect, useRef } from "react";
 import type { Category } from "@/lib/types";
 

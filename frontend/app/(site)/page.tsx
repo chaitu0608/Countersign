@@ -18,8 +18,8 @@ const CAT_LABEL: Record<Category, string> = {
   INFORMAL_EMI_OBLIGATION: "Informal EMIs", STATUTORY_TAX_GST: "Tax", CIRCULAR_SELF_TRANSFER: "Circular",
 };
 const SCENES = [
-  { key: "Read", eyebrow: "(01) For NBFCs / MSME co-lending / Every file", a: "The file your", b: "partner bank trusts.", body: "KhataSense reads a small business's bank statement and GST returns, checks the PDF for edits, separates real revenue from dressed-up turnover, and seals the file so your co-lending bank can verify it instead of redoing it." },
-  { key: "Separate", eyebrow: "(02) Separate / Money graph / Circular loops", a: "Real revenue,", b: "not round trips.", body: "Money sent out and brought back in a loop looks like turnover. KhataSense finds the loops on the money graph and takes them out of revenue." },
+  { key: "Read", eyebrow: "(01) For NBFCs / MSME co-lending / Every file", a: "The file your", b: "partner bank trusts.", body: "Countersign reads a small business's bank statement and GST returns, checks the PDF for edits, separates real revenue from dressed-up turnover, and seals the file so your co-lending bank can verify it instead of redoing it." },
+  { key: "Separate", eyebrow: "(02) Separate / Money graph / Circular loops", a: "Real revenue,", b: "not round trips.", body: "Money sent out and brought back in a loop looks like turnover. Countersign finds the loops on the money graph and takes them out of revenue." },
   { key: "Obligations", eyebrow: "(03) Obligations / EMIs, drawings, tax", a: "What it owes", b: "every month.", body: "Informal EMIs paid over UPI, owner drawings and tax are pulled out of the narrations, so repayment capacity is measured on what is actually left." },
   { key: "Seal", eyebrow: "(04) Seal / Merkle passport / Ed25519", a: "Verified,", b: "not re-underwritten.", body: "Every transaction becomes a leaf in a signed Merkle tree. Change one rupee and the root no longer matches. The partner bank checks it without trusting us." },
 ] as const;
@@ -180,7 +180,7 @@ export default function Landing() {
             <button type="button" aria-label="Open menu" aria-expanded={menu} aria-controls="site-menu" onClick={() => setMenu(true)} className="group -ml-2 flex size-10 items-center justify-center">
               <span className="flex w-5 flex-col gap-[5px]" aria-hidden="true"><span className="h-px w-full bg-ink" /><span className="h-px w-full bg-ink" /><span className="h-px w-3/5 bg-ink transition-[width] duration-500 ease-instrument group-hover:w-full" /></span>
             </button>
-            <a aria-label="KhataSense, home" className="font-heading text-[15px] font-semibold tracking-[0.2em] text-ink" href="/">KHATASENSE</a>
+            <a aria-label="Countersign, home" className="font-heading text-[15px] font-semibold tracking-[0.2em] text-ink" href="/">COUNTERSIGN</a>
             <nav aria-label="Primary" className="absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 lg:block">
               <ul className="flex items-center gap-6">
                 {nav.map(([l, h, n]) => <li key={h}><a className="hud group inline-flex items-start gap-1 py-2 transition-colors duration-300 text-mute hover:text-ink" href={h}><span>{l}</span><sup className="relative -top-0.5 text-[9px] leading-none tracking-[0.08em] text-mute">{n}</sup></a></li>)}
@@ -199,7 +199,7 @@ export default function Landing() {
 
         <div id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden={!menu} className={`fixed inset-0 z-50 flex flex-col overflow-y-auto bg-background transition-[opacity,visibility] duration-500 ease-instrument ${menu ? "visible opacity-100" : "invisible opacity-0"}`}>
           <div className="flex h-14 shrink-0 items-center justify-between border-b border-hairline px-gutter desk:h-16">
-            <div className="flex items-center gap-6"><span className="font-heading text-[15px] font-semibold tracking-[0.2em] text-ink">KHATASENSE</span><span className="hud hidden text-mute sm:inline">Index / Navigation</span></div>
+            <div className="flex items-center gap-6"><span className="font-heading text-[15px] font-semibold tracking-[0.2em] text-ink">COUNTERSIGN</span><span className="hud hidden text-mute sm:inline">Index / Navigation</span></div>
             <button type="button" onClick={() => setMenu(false)} className="hud group inline-flex h-9 items-center gap-3 border border-ink/40 pl-4 pr-3 text-ink transition-colors duration-300 hover:border-ink">Close<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" /></svg></button>
           </div>
           <div className="grid flex-1 gap-12 px-gutter py-8 desk:py-12">
@@ -239,7 +239,7 @@ export default function Landing() {
                 <p className="reveal-fade body-copy mt-6 text-ink/85" style={d(380)}>{S.body}</p>
                 <div className="reveal-fade mt-8 flex flex-wrap items-center gap-x-8 gap-y-5 desk:pointer-events-auto" style={d(480)}>
                   <PrimaryButton onClick={demo} disabled={busy || sc?.demo_login === false} testId="landing-demo">{busy ? "Opening…" : "Try the demo workspace"}</PrimaryButton>
-                  {PILOT_EMAIL ? <TextLink href={`mailto:${PILOT_EMAIL}?subject=KhataSense%20pilot`}>Talk to us about a pilot</TextLink> : <TextLink href="/verify">Verify a passport</TextLink>}
+                  {PILOT_EMAIL ? <TextLink href={`mailto:${PILOT_EMAIL}?subject=Countersign%20pilot`}>Talk to us about a pilot</TextLink> : <TextLink href="/verify">Verify a passport</TextLink>}
                 </div>
                 {err ? <p className="hud mt-4 text-signal" role="alert">{err}</p> : null}
               </div>
@@ -423,7 +423,7 @@ export default function Landing() {
               <h2 id="closing-title" className="mt-14 font-heading text-[clamp(52px,11.4vw,210px)] font-medium leading-[0.9] tracking-[-0.045em] desk:mt-20"><span className="reveal-line"><span className="reveal-inner text-ink" style={d(80)}>Verify,</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(180)}>don&apos;t trust.</span></span></h2>
               <div className="reveal-fade mt-12 flex flex-wrap items-center gap-x-8 gap-y-5">
                 <PrimaryButton onClick={demo}>Try the demo workspace</PrimaryButton>
-                {PILOT_EMAIL ? <TextLink href={`mailto:${PILOT_EMAIL}?subject=KhataSense%20pilot`}>Talk to us about a pilot</TextLink> : null}
+                {PILOT_EMAIL ? <TextLink href={`mailto:${PILOT_EMAIL}?subject=Countersign%20pilot`}>Talk to us about a pilot</TextLink> : null}
                 <TextLink href="/signup">Create a lender workspace</TextLink>
               </div>
             </div>
@@ -432,7 +432,7 @@ export default function Landing() {
 
         <footer className="relative border-t border-hairline pb-20 pt-6 desk:pb-24 desk:pt-10">
           <div className="flex flex-wrap items-baseline justify-between gap-6 px-gutter">
-            <p className="hud text-ink">KhataSense / Sheet 07 of 07</p>
+            <p className="hud text-ink">Countersign / Sheet 07 of 07</p>
             <p className="hud text-mute">Prototype / synthetic demo data / underwriting support, not a credit decision</p>
             <p className="hud text-mute">Site design: Norrvik template by Modulify</p>
           </div>
