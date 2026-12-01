@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import secrets
 import sys
 from pathlib import Path
@@ -43,6 +44,13 @@ async def main() -> None:
                 await s.delete(c)
         await s.commit()
         have = {c.bundle_key for c in existing if c.status == "COMPLETE"}
+        if not have and os.environ.get("KS_SEED_FROM_FIXTURE") == "1":
+            # small hosts: load the pre-computed demo instead of running the models (see services/demo_fixture.py)
+            from backend.app.services.demo_fixture import FIXTURE, load_into
+            if FIXTURE.exists():
+                n = await load_into(s, org)
+                print(json.dumps({"org": DEMO_ORG, "loaded_from_fixture": n}))
+                return
         todo = []
         for k in KEYS:
             if k not in have:
