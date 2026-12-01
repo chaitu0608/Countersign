@@ -166,7 +166,7 @@ export default function Landing() {
     ["Quantile forecast + conformal band", "Monte Carlo stress test", `Adjusted DSCR here · ${ff ? ff.adjusted_dscr.toFixed(2) : "—"}`],
     ["Ed25519 + RFC 6962 Merkle tree", "Four-eyes, hash-chained audit", `Leaves in this passport · ${focus ? grp(focus.passport.leaf_count) : "—"}`],
   ];
-  const nav: [string, string, string][] = [["How it works", "#platform", "03"], ["Evidence", "#evidence", "04"], ["Borrowers", "#selected-work", "05"], ["Verifier", "/verify", "08"]];
+  const nav: [string, string, string][] = [["Objectives", "#objectives", "02"], ["How it works", "#platform", "04"], ["Evidence", "#evidence", "05"], ["Pilot", "#pilot", "08"], ["Start here", "/start", "09"]];
   const prev = () => setScene((s) => ((s + 3) % 4) as SceneMode);
   const next = () => setScene((s) => ((s + 1) % 4) as SceneMode);
 
@@ -272,9 +272,33 @@ export default function Landing() {
             <p className="sr-only" aria-live="polite" aria-atomic="true">Scene {pad(scene + 1)} of 04, {S.key}. {S.a} {S.b}</p>
           </section>
 
+          {/* Objectives for an NBFC business head: outcomes, how, and what a pilot measures. No claimed results. */}
+          <section id="objectives" aria-labelledby="objectives-title" className="relative border-t border-hairline" data-testid="objectives">
+            <div data-reveal="in" className="px-gutter pb-10 pt-20 desk:pt-24">
+              <Fig n="02" title="Objectives" sub="For an NBFC co-lending MSME loans" note="Four outcomes / each one measured in a pilot" />
+              <h2 id="objectives-title" className="display-lg mt-10 max-w-[22ch]"><span className="reveal-line"><span className="reveal-inner text-ink">Grow the MSME book</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(90)}>without growing the risk.</span></span></h2>
+            </div>
+            <ol className="border-t border-hairline" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(270px, 1fr))" }}>
+              {([
+                ["01", "Decide faster", "Turn a borrower's statement and GST returns into a decision-ready file in minutes instead of days of manual reading.", "Turnaround time per file, analyst hours per file"],
+                ["02", "Stop dressed-up files", "Catch money sent in loops, loans repaid over UPI and edited PDFs before disbursal, not after the first missed EMI.", "Files flagged that your team confirms, fraud found before disbursal"],
+                ["03", "Co-lend without re-checks", "Hand your partner bank a sealed file it can verify itself, so it stops re-underwriting what you already checked.", "Share of files the partner bank accepts without re-work, days to its decision"],
+                ["04", "Every decision on record", "Every score explained factor by factor, two people on every decision, and a log that shows any later change.", "Audit queries answered from the record, time to answer them"],
+              ] as const).map(([n, t, how, measure]) => (
+                <li key={n} className="border-b border-r border-hairline px-gutter py-10">
+                  <p className="hud text-signal">{n} / Objective</p>
+                  <h3 className="mt-4 font-heading font-medium text-ink" style={{ fontSize: 26, lineHeight: 1.15, letterSpacing: "-0.02em" }}>{t}</h3>
+                  <p className="mt-4 text-[15px] leading-[1.6] text-ink/85">{how}</p>
+                  <p className="hud mt-6 text-mute">Measured in a pilot</p>
+                  <p className="mt-1 text-[14px] leading-[1.5] text-ink">{measure}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+
           <section ref={manifestoRef} id="manifesto" aria-labelledby="manifesto-title" className="relative h-[230svh] border-t border-hairline">
             <div className="sticky top-0 flex h-svh flex-col px-gutter pb-16 pt-24 desk:pt-28">
-              <div data-reveal="in"><Fig n="02" title="Position" sub="How we think" note={`Read slowly / ${WORDS.length} words`} /></div>
+              <div data-reveal="in"><Fig n="03" title="Position" sub="How we think" note={`Read slowly / ${WORDS.length} words`} /></div>
               <div className="relative mt-10 flex flex-1 items-center desk:mt-0">
                 <div className="absolute bottom-[12%] left-0 top-[12%] w-px bg-hairline" aria-hidden="true"><span className="absolute inset-0 origin-top bg-signal" style={{ transform: `scaleY(${Math.min(1, lit / WORDS.length)})` }} /></div>
                 <h2 id="manifesto-title" className="sr-only">Position</h2>
@@ -288,7 +312,7 @@ export default function Landing() {
 
           <section id="platform" aria-labelledby="platform-title" className="relative border-t border-hairline">
             <div data-reveal="in" className="px-gutter pb-6 pt-20 desk:pb-0 desk:pt-24">
-              <Fig n="03" title="Platform" sub="Statement to passport" note="Four instruments / one sealed file" />
+              <Fig n="04" title="Platform" sub="Statement to passport" note="Four instruments / one sealed file" />
               <h2 id="platform-title" className="display-md mt-8 max-w-[18ch]"><span className="reveal-line"><span className="reveal-inner text-ink" style={d(80)}>From the first statement</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(170)}>to the partner bank.</span></span></h2>
             </div>
             <div className="desk:grid desk:grid-cols-2">
@@ -315,7 +339,7 @@ export default function Landing() {
                 <div className="sticky top-0 h-svh">
                   <div className="ks-plat-fig bg-background">{ff && focus ? <StoryFigure mode={step} ff={ff} focus={focus} /> : null}</div>
                   <div className="pointer-events-none absolute inset-0 z-[2]" aria-hidden="true">
-                    <p className="hud absolute left-6 top-20 text-ink">Fig. 03.{step + 1} / {STEPS[step][0]}</p>
+                    <p className="hud absolute left-6 top-20 text-ink">Fig. 04.{step + 1} / {STEPS[step][0]}</p>
                     <p className="hud absolute right-gutter top-20 text-right text-mute">{ff?.name ?? ""} / {ff?.city ?? ""}</p>
                     <div className="absolute bottom-8 left-6 right-gutter flex items-center gap-4">
                       {STEPS.map(([k], i) => <span key={k} className="flex flex-1 flex-col gap-2"><span className={`h-px w-full transition-colors duration-500 ${step === i ? "bg-signal" : "bg-hairline"}`} /><span className={`hud transition-colors duration-500 ${step === i ? "text-ink" : "text-mute"}`}>{pad(i + 1)} {k}</span></span>)}
@@ -329,7 +353,7 @@ export default function Landing() {
           <section id="evidence" aria-labelledby="evidence-title" className="relative border-t border-hairline">
             <div data-reveal="in" className="grid gap-8 px-gutter pb-14 pt-20 desk:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] desk:pb-20 desk:pt-28">
               <div>
-                <Fig n="04" title="Evidence" sub="One demo file" note={`${ff?.name ?? "Synthetic borrower"} / ${focus ? grp(focus.points.length) : "—"} transactions / synthetic data`} />
+                <Fig n="05" title="Evidence" sub="One demo file" note={`${ff?.name ?? "Synthetic borrower"} / ${focus ? grp(focus.points.length) : "—"} transactions / synthetic data`} />
                 <h2 id="evidence-title" className="display-lg mt-10"><span className="reveal-line"><span className="reveal-inner text-ink" style={d(80)}>What the statement</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(170)}>says back.</span></span></h2>
               </div>
               <p className="reveal-fade body-copy self-end text-ink/85 desk:justify-self-end" style={d(260)}>Every figure below is computed from one synthetic borrower&apos;s bank statement, the same file that is in the demo workspace. Nothing here is a real customer.</p>
@@ -380,7 +404,7 @@ export default function Landing() {
           <section id="selected-work" aria-labelledby="selected-work-title" className="relative border-t border-hairline">
             <div data-reveal="in" className="flex flex-wrap items-end justify-between gap-8 px-gutter pb-12 pt-20 desk:pb-16 desk:pt-28">
               <div>
-                <Fig n="05" title="Demo borrowers" sub="Synthetic" note="Four files, four stories" />
+                <Fig n="06" title="Demo borrowers" sub="Synthetic" note="Four files, four stories" />
                 <h2 id="selected-work-title" className="display-lg mt-10"><span className="reveal-line"><span className="reveal-inner text-ink">Four borrowers,</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(90)}>four ways a file can mislead.</span></span></h2>
               </div>
               <div className="reveal-fade"><TextLink onClick={demo}>Open them in the demo</TextLink></div>
@@ -404,7 +428,7 @@ export default function Landing() {
           <section id="status" aria-labelledby="status-title" className="relative border-t border-hairline">
             <div data-reveal="in" className="grid gap-8 px-gutter pb-20 pt-20 desk:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] desk:pb-28 desk:pt-28">
               <div>
-                <Fig n="06" title="Status" sub="Where we are" note="Measured on synthetic data so far" />
+                <Fig n="07" title="Status" sub="Where we are" note="Measured on synthetic data so far" />
                 <h2 id="status-title" className="display-lg mt-10"><span className="reveal-line"><span className="reveal-inner text-ink">A working product,</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(90)}>not yet a validated one.</span></span></h2>
               </div>
               <ul className="reveal-fade self-end border-t border-hairline">
@@ -417,9 +441,31 @@ export default function Landing() {
             </div>
           </section>
 
+          <section id="pilot" aria-labelledby="pilot-title" className="relative border-t border-hairline" data-testid="pilot">
+            <div data-reveal="in" className="grid gap-8 px-gutter pb-20 pt-20 desk:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] desk:pb-28 desk:pt-28">
+              <div>
+                <Fig n="08" title="Pilot" sub="Four weeks" note="Your files, your outcomes, measured against your own process" />
+                <h2 id="pilot-title" className="display-lg mt-10"><span className="reveal-line"><span className="reveal-inner text-ink">Prove it on</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(90)}>your own files.</span></span></h2>
+                <p className="reveal-fade body-copy mt-6 text-ink/85">Success criteria are set by your credit team before the pilot starts, so the result answers your question, not ours.</p>
+              </div>
+              <ol className="reveal-fade self-end border-t border-hairline">
+                {([
+                  ["Week 1", "Agree the success criteria and a sample of past MSME files, with borrower consent."],
+                  ["Week 2", "Run the sample through Countersign next to your normal process; nothing changes in production."],
+                  ["Week 3", "Your credit team reviews every flag and decision; your partner bank tries verifying the sealed files."],
+                  ["Week 4", "Read out the measured results against the criteria agreed in week 1, and decide."],
+                ] as const).map(([w, t]) => (
+                  <li key={w} className="grid border-b border-hairline py-4" style={{ gridTemplateColumns: "96px minmax(0,1fr)", gap: "16px" }}>
+                    <span className="hud text-signal">{w}</span><span className="text-[15px] leading-[1.55] text-ink">{t}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+
           <section id="engage" aria-labelledby="closing-title" className="relative overflow-hidden border-t border-hairline">
             <div data-reveal="in" className="px-gutter pb-20 pt-20 desk:pb-28 desk:pt-28">
-              <Fig n="07" title="Engage" sub="Start a pilot" note="For NBFCs co-lending MSME loans" />
+              <Fig n="09" title="Engage" sub="Start a pilot" note="For NBFCs co-lending MSME loans" />
               <h2 id="closing-title" className="mt-14 font-heading text-[clamp(52px,11.4vw,210px)] font-medium leading-[0.9] tracking-[-0.045em] desk:mt-20"><span className="reveal-line"><span className="reveal-inner text-ink" style={d(80)}>Verify,</span></span><span className="reveal-line"><span className="reveal-inner text-dim" style={d(180)}>don&apos;t trust.</span></span></h2>
               <div className="reveal-fade mt-12 flex flex-wrap items-center gap-x-8 gap-y-5">
                 <PrimaryButton onClick={demo}>Try the demo workspace</PrimaryButton>
@@ -432,7 +478,7 @@ export default function Landing() {
 
         <footer className="relative border-t border-hairline pb-20 pt-6 desk:pb-24 desk:pt-10">
           <div className="flex flex-wrap items-baseline justify-between gap-6 px-gutter">
-            <p className="hud text-ink">Countersign / Sheet 07 of 07</p>
+            <p className="hud text-ink">Countersign / Sheet 09 of 09</p>
             <p className="hud text-mute">Prototype / synthetic demo data / underwriting support, not a credit decision</p>
             <p className="hud text-mute">Built by chaitu0608</p>
           </div>

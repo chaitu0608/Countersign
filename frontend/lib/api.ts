@@ -54,7 +54,8 @@ export const api = {
   // Landing data: live from the API, or the bundled snapshot of the same demo file when the API is asleep or offline.
   showcase: async (): Promise<Showcase> => {
     try {
-      const live = await req<Showcase>("/showcase");
+      // a sleeping free backend can take a minute to wake; never make the landing page wait for it
+      const live = await Promise.race([req<Showcase>("/showcase"), new Promise<never>((_, no) => setTimeout(() => no(new Error("slow")), 3000))]);
       if (live.available) return live;
     } catch { /* fall back below */ }
     const r = await fetch("/demo/showcase.json", { cache: "force-cache" });
