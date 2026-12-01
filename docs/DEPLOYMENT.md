@@ -35,7 +35,7 @@ libgomp1`. **The repo Dockerfile's `apt-get` line is therefore unverified here**
 
 ## Run it (Mac or any Docker host)
 ```bash
-git clone https://github.com/chaitu0608/khatasense && cd khatasense && git checkout review/pilot-readiness
+git clone https://github.com/chaitu0608/countersign && cd countersign && git checkout review/pilot-readiness
 # model artifacts are not in git: train once (about 7 minutes) in the local Python env from the README,
 # or copy backend/artifacts/*.joblib, model_version.json and emb_cache/ from a machine that has them
 python backend/scripts/generate_msme_corpus.py && python backend/scripts/train_all_models.py
@@ -55,7 +55,7 @@ partner's IT policy decide the provider: a founder decision.
 
 ## Rollback
 - **App:** images are built per commit. `git checkout <previous-commit> && docker compose up -d --build`.
-- **Database:** back up first (`docker compose exec postgres pg_dump -U ks khatasense > backup.sql`).
+- **Database:** back up first (`docker compose exec postgres pg_dump -U ks countersign > backup.sql`).
   `cd backend && alembic downgrade -1` reverses the last migration; `5a7e0c1d2b3f` (org kind) rolls back and re-applies
   cleanly on Postgres 16 (tested; CI repeats it).
 - **Demo data:** `seed_demo` is idempotent; sandboxes expire after 24 h.

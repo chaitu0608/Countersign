@@ -41,7 +41,7 @@ async def create_sandbox(s: AsyncSession) -> tuple[Organization, dict[str, User]
     tag = secrets.token_hex(4)
     users = {}
     for role, name in (("MAKER", "Demo Maker"), ("CHECKER", "Demo Checker")):
-        u = User(org_id=org.id, email=f"{role.lower()}.{tag}@sandbox.khatasense.local", name=name, role=role,
+        u = User(org_id=org.id, email=f"{role.lower()}.{tag}@sandbox.countersign.local", name=name, role=role,
                  password_hash=hash_password(secrets.token_urlsafe(24)))  # random: signed in only through /auth/demo
         s.add(u)
         users[role] = u

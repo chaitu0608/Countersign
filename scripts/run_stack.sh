@@ -28,9 +28,10 @@ start() {
     fi
     su postgres -c "$PG/pg_ctl -D $PGDATA -l $ROOT/.pg/log -o '-p 5432 -k /tmp' start" >/dev/null
     for _ in $(seq 1 30); do pg_isready -h localhost -p 5432 -q && break; sleep 1; done
-    psql -h localhost -U postgres -tc "SELECT 1 FROM pg_roles WHERE rolname='ks'" | grep -q 1 || psql -h localhost -U postgres -c "CREATE ROLE ks LOGIN PASSWORD 'ks'" >/dev/null
-    psql -h localhost -U postgres -tc "SELECT 1 FROM pg_database WHERE datname='khatasense'" | grep -q 1 || psql -h localhost -U postgres -c "CREATE DATABASE khatasense OWNER ks" >/dev/null
   fi
+  # role and database are ensured on every start (also when Postgres was already running)
+  psql -h localhost -U postgres -tc "SELECT 1 FROM pg_roles WHERE rolname='ks'" | grep -q 1 || psql -h localhost -U postgres -c "CREATE ROLE ks LOGIN PASSWORD 'ks'" >/dev/null
+  psql -h localhost -U postgres -tc "SELECT 1 FROM pg_database WHERE datname='countersign'" | grep -q 1 || psql -h localhost -U postgres -c "CREATE DATABASE countersign OWNER ks" >/dev/null
   redis-cli ping >/dev/null 2>&1 || redis-server --daemonize yes --port 6379 >/dev/null
   # shellcheck disable=SC1091
   . "$ROOT/.venv/bin/activate"

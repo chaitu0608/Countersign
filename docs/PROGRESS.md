@@ -1,11 +1,11 @@
 # Progress
 
 ## Checkpoint (resume from here)
-- **Branch:** `review/pilot-readiness` on github.com/chaitu0608/khatasense (PR into `main`; do not merge without the founder)
+- **Branch:** `review/pilot-readiness` on github.com/chaitu0608/countersign (PR into `main`; do not merge without the founder)
 - **Last verified commit:** see `git log -1` on the branch; all local gates passed on it (32 pytest, build, E2E)
 - **Resume in a new session or on the Mac:**
   ```bash
-  git clone https://github.com/chaitu0608/khatasense && cd khatasense && git checkout review/pilot-readiness
+  git clone https://github.com/chaitu0608/countersign && cd countersign && git checkout review/pilot-readiness
   python3.13 -m venv .venv && . .venv/bin/activate && pip install -r backend/requirements.txt
   python backend/scripts/generate_msme_corpus.py && python backend/scripts/train_all_models.py   # models are not in git
   (cd frontend && npm ci)

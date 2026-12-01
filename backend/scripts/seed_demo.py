@@ -31,7 +31,7 @@ async def main() -> None:
             s.add(org)
             await s.flush()
         users = {}
-        for email, name, role in (("maker@demo.khatasense.local", "Demo Maker", "MAKER"), ("checker@demo.khatasense.local", "Demo Checker", "CHECKER")):
+        for email, name, role in (("maker@demo.countersign.local", "Demo Maker", "MAKER"), ("checker@demo.countersign.local", "Demo Checker", "CHECKER")):
             u = (await s.execute(select(User).where(User.email == email))).scalar_one_or_none()
             if u is None:  # random password: demo users sign in only through /auth/demo
                 u = User(org_id=org.id, email=email, name=name, role=role, password_hash=hash_password(secrets.token_urlsafe(24)))

@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:16
-    environment: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: khatasense }
+    environment: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: countersign }
     volumes: ["pgdata:/var/lib/postgresql/data"]
     healthcheck: { test: ["CMD-SHELL", "pg_isready -U ks"], interval: 5s, retries: 20 }
     restart: unless-stopped
@@ -11,7 +11,7 @@ services:
   api:
     build: { context: ., dockerfile: backend/Dockerfile }
     environment:
-      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/khatasense
+      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/countersign
       REDIS_URL: redis://redis:6379/0
       KS_SECURE_COOKIES: ${KS_SECURE_COOKIES:-0}
       KS_DEMO_ENABLED: ${KS_DEMO_ENABLED:-1}
@@ -24,7 +24,7 @@ services:
   worker:
     build: { context: ., dockerfile: backend/Dockerfile }
     environment:
-      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/khatasense
+      DATABASE_URL: postgresql+asyncpg://ks:ks@postgres:5432/countersign
       REDIS_URL: redis://redis:6379/0
     command: arq backend.app.worker.WorkerSettings
     depends_on: [api]
