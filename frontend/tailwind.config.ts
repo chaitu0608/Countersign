@@ -5,7 +5,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Norrvik template palette (same tokens as the marketing site)
+        // Countersign palette (same tokens as the marketing site)
         canvas: "#0A0908", card: "#11100E", line: "#26231F", ink: "#ECE6D8", muted: "#8A8478", dim: "#6F6A60", subtle: "#1A1815", signal: "#86B6F0",
         ok: "#8CC6A0", watch: "#E3B36B", stress: "#E88B7E",
         // chart series in the site palette: sky = signal blue (circular money), stone = ink, neutral = dim

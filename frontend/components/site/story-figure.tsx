@@ -20,6 +20,29 @@ function Bar({ label, value, max, color, note }: { label: string; value: number;
   );
 }
 
+function MonthlyCredits({ focus }: { focus: Focus }) {
+  // credits as the statement shows them, month by month (revenue and circular inflows together, as a reader would see them)
+  const by = new Map<string, number>();
+  for (const [ts, amt, cat] of focus.points) if (cat === "OPERATING_REVENUE" || cat === "CIRCULAR_SELF_TRANSFER") by.set(ts.slice(0, 7), (by.get(ts.slice(0, 7)) ?? 0) + amt);
+  const months = Array.from(by.entries()).sort(([a], [b]) => a.localeCompare(b));
+  const max = Math.max(1, ...months.map(([, v]) => v));
+  const H = 150;
+  return (
+    <div className="mt-8">
+      <p className="hud text-mute">Credits per month, as the statement shows them</p>
+      <div className="mt-3 flex items-end gap-3" style={{ height: H + 40 }}>
+        {months.map(([k, v]) => (
+          <div key={k} className="flex flex-1 flex-col items-center gap-1">
+            <span className="hud text-ink" style={{ fontSize: 10 }}>{lakh(v).replace("₹", "")}</span>
+            <span className="block w-full transition-all duration-700" style={{ height: `${(v / max) * H}px`, background: INK }} />
+            <span className="hud text-mute">{k.slice(5)}/{k.slice(2, 4)}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function Caption({ children }: { children: string }) {
   return <p className="mt-6 max-w-[520px] text-[14px] leading-[1.55] text-ink/85"><span className="hud text-signal" style={{ marginRight: 10 }}>What you see</span>{children}</p>;
 }
@@ -39,6 +62,7 @@ export function StoryFigure({ mode, ff, focus }: { mode: 0 | 1 | 2 | 3; ff: Show
             <Bar label="Real revenue" value={rev} max={gross} color={INK} note="what repays a loan" />
           </> : null}
         </div>
+        {mode === 0 ? <MonthlyCredits focus={focus} /> : null}
         {mode === 1 && loop ? (
           <div className="mt-8 flex flex-wrap items-center gap-2">
             {loop.path.map((p, i) => (
@@ -51,7 +75,7 @@ export function StoryFigure({ mode, ff, focus }: { mode: 0 | 1 | 2 | 3; ff: Show
           </div>
         ) : null}
         <Caption>{mode === 0
-          ? `${ff.name}'s bank statement shows ${lakh(gross)} coming in over six months. On paper, a strong business.`
+          ? `${ff.name}'s bank statement shows ${lakh(gross)} coming in over six months, steady month after month. On paper, a strong business. Press Separate to see what is real.`
           : `${Math.round((circ / Math.max(1, gross)) * 100)}% of that money was the business's own cash sent to a related party and returned, often within two days. Only ${lakh(rev)} is real trade revenue: the number a loan should be sized on.`}</Caption>
       </div>
     );

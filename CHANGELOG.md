@@ -7,7 +7,7 @@
 - In-site credit console (`/console`), bank readiness register (`/readiness`) and guide with glossary (`/guide`).
 - Score model now uses monotone constraints so no risk factor can raise the score.
 - Negative average balance shown as overdraft.
-- Whitepaper and docs. (Swarm-cursor effect kept out of the public repo: unlicensed third-party code.)
+- Whitepaper and docs.
 
 ## 2.0.0
 - Initial end-to-end prototype: data factory, five ML engines, Merkle passport, six-route frontend, verify_all gates.

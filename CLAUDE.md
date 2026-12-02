@@ -29,11 +29,8 @@ Backend: FastAPI + SQLAlchemy 2 async + Postgres (aiosqlite fallback for tests).
   Rebuild after code changes with `graphify update .` (AST only, ~5 s, no API key). Grep only for exact strings.
 - Browser checks: Playwright MCP (`.mcp.json`) or the `webapp-testing` skill.
 
-## Skills (see docs/SKILLS.md for why each is here)
-- Build UI: `frontend-design` + `fintech-ui-craft` (app) / `survey-instrument-ui` (marketing site); review with `ui-design`.
-- Site copy and structure: `product-marketing` → `copywriting` → `cro`, `site-architecture`; positioning from `ideal-customer-profile`, `beachhead-segment`, `value-proposition`, `positioning-ideas`, `pricing-strategy`.
-- Changing code: `ponytail` (smallest change), `systematic-debugging`, `verification-before-completion` before claiming done.
-- Before release: `ship-check`, `threat-model`, `pre-mortem`; hand over with `handoff` / `walkthrough-buddy`.
+## Project skills
+`fintech-ui-craft` (app UI), `ml-benchmark-gate`, `indian-msme-forensics`, `regulatory-and-schema-research`, `e2e-visual-audit`.
 
 ## Commands
 - Backend venv: `. .venv/bin/activate`
@@ -47,7 +44,7 @@ docs/QA.md, docs/DEPLOYMENT.md, docs/STARTUP.md, docs/PROGRESS.md. Auth: every c
 demo workspace via `python -m backend.scripts.seed_demo`. Never add invented customers, metrics or compliance claims.
 
 ## Layout notes (2026-11-29)
-- Frontend has two root layouts: `app/(site)` (marketing, loads the Norrvik stylesheet from `public/site/site.css`,
+- Frontend has two root layouts: `app/(site)` (marketing, loads its stylesheet from `public/site/site.css`,
   never imported through PostCSS) and `app/(app)` (the underwriting app, Tailwind tokens mirror the same palette).
 - Demo: `/auth/demo` creates a private sandbox org per visitor (`services/demo.py`); the template org has
   `kind = demo_template` and is never signed into. Sandboxes cannot create cases or invite people.

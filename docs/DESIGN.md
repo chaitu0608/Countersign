@@ -10,8 +10,7 @@ status, call to action. Every figure comes from `/api/v1/showcase` at load time.
 **App (everything else):** light, dense, calm, built for a credit analyst at a desk. Inter 12.5 to 13.5px, tabular
 numerals (`.num`), one ink colour for actions, red only for stress and errors. Tremor charts, TanStack tables.
 
-**Motion:** the swarm-cursor rebuild effect is on the landing page only, behind a button, and is skipped under
-`prefers-reduced-motion`. No custom cursors or decorative motion in forms, decisions or any workflow screen.
+**Motion:** restrained: section reveals on the landing page only, all skipped under `prefers-reduced-motion`, and a pause control. No custom cursors or decorative motion in forms, decisions or any workflow screen.
 
 **Copy:** per `.agents/product-marketing.md`. Words to use: verify, file, partner bank, cash flow, rupee, sealed.
 Avoid: revolutionary, AI-powered, guaranteed, 100% accurate.

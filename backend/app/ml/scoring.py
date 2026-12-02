@@ -141,6 +141,11 @@ class ScoreModel:
         self.model = None
         self.explainer = None
 
+    def __getstate__(self):  # never pickle an explainer: it would make loading the model import shap
+        d = dict(self.__dict__)
+        d["explainer"] = None
+        return d
+
     def fit(self, X: pd.DataFrame, y: np.ndarray, seed: int = 7):
         from lightgbm import LGBMClassifier
         self.model = LGBMClassifier(n_estimators=250, learning_rate=0.04, num_leaves=7, max_depth=3, min_child_samples=12,
@@ -154,15 +159,11 @@ class ScoreModel:
 
     def explain(self, X: pd.DataFrame) -> list[dict]:
         """Score = SCORE_BASE + F * log-odds(no stress); SHAP points add up exactly to the unclipped score."""
-        import shap
-        if self.explainer is None:
-            self.explainer = shap.TreeExplainer(self.model)
-        sv = self.explainer.shap_values(X[SCORE_FEATURES])
-        if isinstance(sv, list):
-            sv = sv[1]
-        sv = np.asarray(sv)
-        ev = self.explainer.expected_value
-        ev = float(ev[1] if np.ndim(ev) else ev)
+        # LightGBM's own exact TreeSHAP (pred_contrib): identical to shap.TreeExplainer for this model, without
+        # loading the shap package (saves memory on small hosts). Last column is the expected value (log-odds).
+        contrib = np.asarray(self.model.predict(X[SCORE_FEATURES], pred_contrib=True))
+        sv = contrib[:, :-1]
+        ev = float(contrib[0, -1])
         raw = self.model.predict(X[SCORE_FEATURES], raw_score=True)
         out = []
         for i in range(len(X)):

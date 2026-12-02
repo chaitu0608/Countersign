@@ -84,6 +84,9 @@ def verify_proof(leaf: str, proof: list[dict], root: str) -> bool:
 
 
 def signing_key() -> SigningKey:
+    hex_key = os.environ.get("KS_SIGNING_KEY_HEX", "").strip()  # hosted deployments: keep the key in a secret
+    if hex_key:
+        return SigningKey(hex_key.encode(), encoder=HexEncoder)
     if KEY_PATH.exists():
         return SigningKey(KEY_PATH.read_bytes().strip(), encoder=HexEncoder)
     KEY_PATH.parent.mkdir(parents=True, exist_ok=True)

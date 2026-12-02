@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import secrets
 import sys
 from pathlib import Path
@@ -30,7 +31,7 @@ async def main() -> None:
             s.add(org)
             await s.flush()
         users = {}
-        for email, name, role in (("maker@demo.khatasense.local", "Demo Maker", "MAKER"), ("checker@demo.khatasense.local", "Demo Checker", "CHECKER")):
+        for email, name, role in (("maker@demo.countersign.local", "Demo Maker", "MAKER"), ("checker@demo.countersign.local", "Demo Checker", "CHECKER")):
             u = (await s.execute(select(User).where(User.email == email))).scalar_one_or_none()
             if u is None:  # random password: demo users sign in only through /auth/demo
                 u = User(org_id=org.id, email=email, name=name, role=role, password_hash=hash_password(secrets.token_urlsafe(24)))
@@ -43,6 +44,13 @@ async def main() -> None:
                 await s.delete(c)
         await s.commit()
         have = {c.bundle_key for c in existing if c.status == "COMPLETE"}
+        if not have and os.environ.get("KS_SEED_FROM_FIXTURE") == "1":
+            # small hosts: load the pre-computed demo instead of running the models (see services/demo_fixture.py)
+            from backend.app.services.demo_fixture import FIXTURE, load_into
+            if FIXTURE.exists():
+                n = await load_into(s, org)
+                print(json.dumps({"org": DEMO_ORG, "loaded_from_fixture": n}))
+                return
         todo = []
         for k in KEYS:
             if k not in have:

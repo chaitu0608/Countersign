@@ -1,5 +1,7 @@
 # Countersign
 
+**Live demo: https://countersign-credit.vercel.app** · built by chaitu0608
+
 Triangulated MSME cash-flow forensics, GST–bank reconciliation and co-lending underwriting.
 A lender uploads a bank statement (ReBIT Account Aggregator JSON, CSV or PDF) and GSTR-1/3B/2B returns. It gets back a categorized ledger,
 GST triangulation, circular-trading and PDF-tamper forensics, a 90-day cash-flow forecast, a stress-tested
@@ -61,18 +63,21 @@ The browser never runs ML; it re-checks Merkle proofs with Web Crypto.
 Docs: [Whitepaper](docs/WHITEPAPER.md) · [API](docs/API.md) · [Models](docs/ML.md) · [Agents & how it was built](docs/AGENTS.md) ·
 [Security](docs/SECURITY.md) · [Deployment](docs/DEPLOYMENT.md) · [Research brief](RESEARCH_BRIEF.md) · [Architecture](ARCHITECTURE.md)
 
-## Run it
+## Use it
 
+**Hosted (nothing to install):** open https://countersign-credit.vercel.app → *Try the demo workspace* → follow *Start here*.
+The live backend runs on a free host that sleeps when idle; the first request after a pause can take about a minute.
+
+**Local, one command at a time** (Linux or macOS with Python 3.13 and Node 22):
 ```bash
-python3 -m venv .venv && . .venv/bin/activate && pip install -r backend/requirements.txt
-export HF_HUB_DISABLE_XET=1        # plain CDN download of all-MiniLM-L6-v2
-python backend/scripts/generate_msme_corpus.py && python backend/scripts/train_all_models.py
-(cd frontend && npm ci && npm run build)
-scripts/run_stack.sh start          # Postgres 16, Redis, Alembic, FastAPI :8000, ARQ worker, Next.js :3000
-./scripts/verify_all.sh             # every gate: training, pytest, tsc + build, Playwright E2E
+scripts/countersign setup      # Python env, frontend packages, models (trained models ship in the repo)
+scripts/countersign start      # database, API on :8000, web app on :3000, demo seeded
+scripts/countersign analyze backend/sample_bundles/circular_trading_textile   # analyse a folder from the terminal
+scripts/countersign stop
 ```
+**Docker:** `docker compose up -d --build`, then `docker compose exec api python -m backend.scripts.seed_demo`.
 
-`docker-compose.yml` describes the same stack but has **not** been run here (no Docker daemon in the build container).
+**Checks:** `./scripts/verify_all.sh` runs training, tests, type checks, the build and the browser test.
 
 ## Honest limits
 
@@ -81,7 +86,7 @@ scripts/run_stack.sh start          # Postgres 16, Redis, Alembic, FastAPI :8000
   found: invoice-number notes leaked labels, circular partners always flowed both ways, and buyers never received money.
   Genuine back-to-back trades and job-work counterparties were added as hard negatives. The categorizer's high scores
   still reflect cleaner data than real statements.
-- No login yet: decisions record a typed name. See `docs/SECURITY.md` and the `/readiness` page.
+- Logins, lender isolation and four-eyes decisions are in place; SSO, MFA and a key vault are not. See `docs/SECURITY.md`.
 - The credit score is the weakest engine. Its target is a synthetic stress label drawn from the generator's latent risk,
   and its grouped-CV ROC-AUC (table above) sits well below what a model that knew the latent risk could reach (≈ 0.86–0.92
   on an earlier corpus version). The 20-entity test estimate is noisy; see its confidence interval.
@@ -89,3 +94,5 @@ scripts/run_stack.sh start          # Postgres 16, Redis, Alembic, FastAPI :8000
 - Co-lending blended-rate formula, KFS/APR fields, the ReBIT `mode` enumeration and the GSTN JSON field names are
   marked UNVERIFIED in `RESEARCH_BRIEF.md`. GSTR-1 buyer names use a Countersign enrichment field (`x_trdnm`).
 - Not legal, regulatory or credit advice. No real borrower data was used.
+
+Built by chaitu0608.

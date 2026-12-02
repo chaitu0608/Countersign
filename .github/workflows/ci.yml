@@ -18,7 +18,7 @@ jobs:
     services:
       postgres:
         image: postgres:16
-        env: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: khatasense }
+        env: { POSTGRES_USER: ks, POSTGRES_PASSWORD: ks, POSTGRES_DB: countersign }
         ports: ["5432:5432"]
         options: >-
           --health-cmd "pg_isready -U ks" --health-interval 5s --health-retries 20
@@ -36,7 +36,7 @@ jobs:
         run: ruff check backend
       - name: Migrations apply, roll back one step and re-apply on Postgres 16
         working-directory: backend
-        env: { DATABASE_URL: "postgresql+asyncpg://ks:ks@localhost:5432/khatasense" }
+        env: { DATABASE_URL: "postgresql+asyncpg://ks:ks@localhost:5432/countersign" }
         run: alembic upgrade head && alembic downgrade -1 && alembic upgrade head
       - name: Generate synthetic corpus and train models (benchmark gate)
         run: |

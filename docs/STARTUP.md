@@ -2,7 +2,7 @@
 
 Facts only. No customers, revenue, interviews, partnerships or certifications exist yet.
 
-## Office-hours diagnostic (gstack method, answered honestly)
+## Founder diagnostic (answered honestly)
 - **Who has the problem badly?** NBFC credit heads co-lending MSME loans with banks (hypothesis; zero interviews yet).
 - **What do they do today?** Bank-statement analysers plus manual review; partner banks re-check.
 - **Narrowest wedge:** the verifiable underwriting file for small-ticket MSE loans that an NBFC co-lends with a bank under the 2026 co-lending directions, where the bank side cannot lean on collateral (≤ ₹20 lakh, bank mandate from 1 April 2026).

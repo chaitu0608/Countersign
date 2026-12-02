@@ -14,11 +14,29 @@ CACHE = Path(__file__).resolve().parents[2] / "artifacts" / "emb_cache"
 _model = None
 
 
+BACKEND = os.environ.get("KS_EMBED_BACKEND", "torch")  # "onnx" for small hosts: same MiniLM weights, no PyTorch
+
+
+class _Onnx:
+    """fastembed's ONNX export of the same model; embeddings match PyTorch (cosine 1.0 on checked samples)."""
+    def __init__(self) -> None:
+        from fastembed import TextEmbedding
+        self.m = TextEmbedding(MODEL_NAME, cache_dir=os.environ.get("KS_ONNX_CACHE"), threads=1)
+
+    def encode(self, texts, batch_size=256, normalize_embeddings=True, show_progress_bar=False):
+        # small batches keep peak memory low (a batch of 256 costs ~200 MB of activations, 32 costs ~35 MB)
+        v = np.array(list(self.m.embed(texts, batch_size=min(batch_size, 32))), dtype=np.float32)
+        return v / np.linalg.norm(v, axis=1, keepdims=True) if normalize_embeddings else v
+
+
 def _get_model():
     global _model
     if _model is None:
-        from sentence_transformers import SentenceTransformer
-        _model = SentenceTransformer(MODEL_NAME, device="cpu")
+        if BACKEND == "onnx":
+            _model = _Onnx()
+        else:
+            from sentence_transformers import SentenceTransformer
+            _model = SentenceTransformer(MODEL_NAME, device="cpu")
     return _model
 
 

@@ -16,7 +16,10 @@ backend/corpus_score_extra/
 backend/storage/
 backend/artifacts/emb_cache/
 backend/artifacts/*.joblib
-backend/artifacts/model_version.json
+!backend/artifacts/categorizer.joblib
+!backend/artifacts/forecaster.joblib
+!backend/artifacts/score_model.joblib
+# model_version.json is committed with the three models above (hosted backend builds without training)
 # secrets and local state
 backend/artifacts/keys/
 backend/.pytest_ed25519.key
@@ -35,5 +38,10 @@ shots/
 graphify-out/
 *.tsbuildinfo
 frontend/test-results/
-# unlicensed swarm engine (Joel Califa): kept locally, not distributed
-.claude/skills/swarm-cursors/
+# local-only tooling (not distributed)
+.claude/skills/*
+!.claude/skills/e2e-visual-audit/
+!.claude/skills/fintech-ui-craft/
+!.claude/skills/indian-msme-forensics/
+!.claude/skills/ml-benchmark-gate/
+!.claude/skills/regulatory-and-schema-research/

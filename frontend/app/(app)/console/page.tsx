@@ -272,10 +272,10 @@ export default function ConsolePage() {
       </div>
       <div className="h-[68vh] overflow-y-auto rounded-md border border-zinc-800 bg-[#0B0B0D] p-4 font-mono text-[12.5px] leading-[1.55]" onClick={() => box.current?.focus()} data-testid="console">
         {lines.map((l, i) => (
-          <div key={i} className={`whitespace-pre-wrap ${color[l.kind]}`}>{l.kind === "in" ? <><span className="text-emerald-400">khatasense ❯ </span>{l.text}</> : l.text}</div>
+          <div key={i} className={`whitespace-pre-wrap ${color[l.kind]}`}>{l.kind === "in" ? <><span className="text-emerald-400">countersign ❯ </span>{l.text}</> : l.text}</div>
         ))}
         <div className="flex items-center">
-          <span className="text-emerald-400">khatasense ❯&nbsp;</span>
+          <span className="text-emerald-400">countersign ❯&nbsp;</span>
           <input ref={box} value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={onKey} disabled={busy} autoFocus spellCheck={false}
             className="flex-1 bg-transparent text-white caret-emerald-400 outline-none disabled:opacity-60" aria-label="Console command" data-testid="console-input" />
           {busy ? <span className="text-zinc-500">running…</span> : null}

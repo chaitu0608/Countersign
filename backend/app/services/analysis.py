@@ -60,7 +60,25 @@ def _load_files(folder: Path) -> dict:
             "pdf": folder / "bank_statement.pdf" if (folder / "bank_statement.pdf").exists() else None}
 
 
+def _release_memory() -> None:
+    """Return freed memory to the OS after an analysis, so a small host does not creep up case after case."""
+    import ctypes
+    import gc
+    gc.collect()
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except OSError:
+        pass
+
+
 async def run_case(case_id: uuid.UUID | str) -> None:
+    try:
+        await _run_case(case_id)
+    finally:
+        _release_memory()
+
+
+async def _run_case(case_id: uuid.UUID | str) -> None:
     from backend.app.ml import pipeline
     case_id = uuid.UUID(str(case_id))
     try:
@@ -77,7 +95,12 @@ async def run_case(case_id: uuid.UUID | str) -> None:
                   "output": {"transactions": int(len(files["bank"])), "gstr1_periods": len(files["gstr1"]), "gstr3b_periods": len(files["gstr3b"]),
                              "gstr2b_periods": len(files["gstr2b"]), "pdf": files["pdf"] is not None}}
         await _stage(case_id, 30, "Analysis agents running: ledger, GST, network, risk, stress")
-        res = await asyncio.to_thread(pipeline.analyze, files["bank"], files["gstr1"], files["gstr3b"], files["gstr2b"], files["pdf"], requested)
+        def _analyze():
+            try:
+                return pipeline.analyze(files["bank"], files["gstr1"], files["gstr3b"], files["gstr2b"], files["pdf"], requested)
+            finally:
+                _release_memory()  # trim in the worker thread's own allocator arena too
+        res = await asyncio.to_thread(_analyze)
         await _stage(case_id, 75, "Persisting ledger and signing Merkle passport")
         df = res["transactions"]
         anomaly_by_day = {d["date"]: d["score"] for d in res["anomalies"]["daily"]}

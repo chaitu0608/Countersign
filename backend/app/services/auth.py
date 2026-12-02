@@ -81,8 +81,21 @@ async def user_by_email(s: AsyncSession, email: str) -> User | None:
 _hits: dict[str, deque] = defaultdict(deque)
 
 
+TRUST_PROXY = os.environ.get("KS_TRUST_PROXY", "0") == "1"
+
+
+def client_ip(request: Request) -> str:
+    """Behind Vercel and a hosting proxy every request comes from the proxy; use the original client from
+    X-Forwarded-For only when KS_TRUST_PROXY=1 (the deployment sets it, local runs do not)."""
+    if TRUST_PROXY:
+        fwd = request.headers.get("x-forwarded-for", "")
+        if fwd:
+            return fwd.split(",")[0].strip()
+    return request.client.host if request.client else "unknown"
+
+
 def rate_limit(request: Request, key: str, limit: int, window_s: int) -> None:
-    ip = request.client.host if request.client else "unknown"
+    ip = client_ip(request)
     q = _hits[f"{ip}|{key}"]
     now = time.monotonic()
     while q and now - q[0] > window_s:
