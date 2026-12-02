@@ -1,14 +1,20 @@
 "use client";
 // Countersign marketing page (styles in public/site/site.css). Every number is read live from the
 // synthetic demo workspace via /showcase; nothing here is a customer, a metric we have not measured, or a claim
-// of compliance. Copy rules: .agents/product-marketing.md.
+// of compliance.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { motionPaused, type SceneMode, type ScenePoint } from "@/components/site/ledger-scene";
 import { C as SERIES, StoryFigure } from "@/components/site/story-figure";
 import { api } from "@/lib/api";
 import type { Category, Showcase, ShowcaseFile } from "@/lib/types";
 import { lakh } from "@/lib/utils";
 
+type SceneMode = 0 | 1 | 2 | 3; // 0 read, 1 separate, 2 obligations, 3 seal
+interface ScenePoint { ts: string; amt: number; cat: Category }
+/** Auto-advance stops for reduced-motion users and while the visitor has paused motion. */
+function motionPaused(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.motion === "paused";
+}
 const PILOT_EMAIL = process.env.NEXT_PUBLIC_PILOT_EMAIL;
 const grp = (n: number) => Math.round(n).toLocaleString("en-IN").replace(/,/g, " ");
 const pad = (n: number, w = 2) => String(n).padStart(w, "0");

@@ -133,7 +133,7 @@ scripts/    countersign CLI, local stack, all-gates runner
 ## Documentation
 
 [Whitepaper](docs/WHITEPAPER.md) · [Security](docs/SECURITY.md) · [Deployment](docs/DEPLOYMENT.md) ·
-[QA](docs/QA.md) · [Product](docs/PRODUCT.md) · [Scope](docs/SCOPE.md) · [Founder notes](docs/STARTUP.md)
+[QA](docs/QA.md) · [Product and scope](docs/PRODUCT.md) · [Founder notes and strategy](docs/STARTUP.md)
 
 ## Honest limits
 
