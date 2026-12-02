@@ -1,6 +1,12 @@
 # Deployment
 
-Nothing is deployed publicly. Deploying or paying for hosting needs the founder's approval.
+The public demo runs on free plans (below). Paid hosting or a pilot deployment needs the founder's approval.
+
+## Live deployment
+- **Site:** https://countersign-credit.vercel.app (Vercel project `countersign`; `/api/v1` is rewritten to the API via `KS_API_ORIGIN`, set at build time)
+- **API:** https://countersign-api-yy0v.onrender.com (Render free plan, `deploy/render/Dockerfile`, auto-deploys `main`; the demo loads from `backend/demo_fixture/`)
+- **Redeploy:** push to `main` for the API; for the site, `cd frontend && npx vercel@65.16.0 deploy --prod`
+- The free API sleeps when idle; the landing page falls back to a bundled snapshot until it wakes (about a minute).
 
 ## Shape
 ```

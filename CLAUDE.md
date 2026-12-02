@@ -19,15 +19,8 @@ Backend: FastAPI + SQLAlchemy 2 async + Postgres (aiosqlite fallback for tests).
   CIRCULAR_SELF_TRANSFER recall >= 0.85 on the held-out test entities.
 - SHAP additivity: |base + sum(shap) - raw score| < 1e-2.
 
-## State
-- Keep `EXECUTION_STATE.md` current: checkboxes, exact command outputs, benchmark numbers.
-  Update it after every phase so progress survives context compaction.
-
-## Navigation (grep avoidance)
-- For "where is X / what calls Y / how does A reach B", query the code graph first:
-  `graphify query "<question>"`, `graphify explain "<symbol>"`, `graphify path "A" "B"`.
-  Rebuild after code changes with `graphify update .` (AST only, ~5 s, no API key). Grep only for exact strings.
-- Browser checks: Playwright MCP (`.mcp.json`) or the `webapp-testing` skill.
+## Browser checks
+Playwright (`frontend/e2e`) against the running stack; see the `e2e-visual-audit` skill.
 
 ## Project skills
 `fintech-ui-craft` (app UI), `ml-benchmark-gate`, `indian-msme-forensics`, `regulatory-and-schema-research`, `e2e-visual-audit`.
@@ -39,8 +32,8 @@ Backend: FastAPI + SQLAlchemy 2 async + Postgres (aiosqlite fallback for tests).
 - Everything: `./scripts/verify_all.sh`
 
 ## Product docs (read before changing direction)
-docs/PRODUCT.md (who and why), docs/SCOPE.md (P0/P1/backlog: stay inside it), docs/DESIGN.md, docs/SECURITY.md,
-docs/QA.md, docs/DEPLOYMENT.md, docs/STARTUP.md, docs/PROGRESS.md. Auth: every case/audit query is scoped by `org_id`;
+docs/PRODUCT.md (who, why and scope: stay inside it), docs/WHITEPAPER.md, docs/SECURITY.md,
+docs/QA.md, docs/DEPLOYMENT.md (live URLs, redeploy), docs/STARTUP.md. Auth: every case/audit query is scoped by `org_id`;
 demo workspace via `python -m backend.scripts.seed_demo`. Never add invented customers, metrics or compliance claims.
 
 ## Layout notes (2026-11-29)
