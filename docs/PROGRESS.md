@@ -1,20 +1,13 @@
 # Progress
 
 ## Checkpoint (resume from here)
-- **Branch:** `review/pilot-readiness` on github.com/chaitu0608/countersign (PR into `main`; do not merge without the founder)
-- **Last verified commit:** see `git log -1` on the branch; all local gates passed on it (32 pytest, build, E2E)
-- **Resume in a new session or on the Mac:**
-  ```bash
-  git clone https://github.com/chaitu0608/countersign && cd countersign && git checkout review/pilot-readiness
-  python3.13 -m venv .venv && . .venv/bin/activate && pip install -r backend/requirements.txt
-  python backend/scripts/generate_msme_corpus.py && python backend/scripts/train_all_models.py   # models are not in git
-  (cd frontend && npm ci)
-  ./scripts/verify_all.sh            # Linux: boots Postgres/Redis itself; Mac: see README "Run it" or use docker compose
-  ```
-- **Remaining:** customer interviews; SCOPE.md P1 (SSO/password reset, KMS key, Redis limits, Next 16 upgrade, DPDP
-  review); verify `apt-get libgomp1` in the Docker build on the Mac; decide hosting (founder approval).
-- **Known blockers:** none for the synthetic demo; pilot blockers are listed in STARTUP.md.
-
+- **Repository:** github.com/chaitu0608/countersign (public), branch `main`
+- **Live:** site https://countersign-credit.vercel.app (Vercel project `countersign`), API
+  https://countersign-api-yy0v.onrender.com (Render free plan, auto-deploys `main`, demo loaded from a fixture)
+- **Verified 2026-12-02:** local gates (32 pytest, build, Playwright) and the Playwright suite against the live site; CI green on `main`
+- **Resume:** `git clone https://github.com/chaitu0608/countersign && cd countersign && scripts/countersign setup && scripts/countersign start`
+- **Redeploy:** push to `main` (Render rebuilds automatically); site: `cd frontend && npx vercel@65.16.0 deploy --prod`
+- **Remaining (outside this scope):** real-data pilot, SSO/MFA, key vault, DPDP review, Next.js 16 upgrade
 
 ## 2026-11-29: pilot-readiness pass
 - Auth, lender workspaces, roles, server-side four-eyes, rate limits, upload limits, exact money (migration `34fcb1658fa1`).

@@ -2,6 +2,8 @@
 
 **The underwriting file a partner bank can verify.**
 
+[![Live demo](https://img.shields.io/badge/live%20demo-countersign--credit.vercel.app-0A0908?style=flat-square)](https://countersign-credit.vercel.app) [![CI](https://github.com/chaitu0608/countersign/actions/workflows/ci.yml/badge.svg)](https://github.com/chaitu0608/countersign/actions/workflows/ci.yml)
+
 **Live demo: [countersign-credit.vercel.app](https://countersign-credit.vercel.app)** · built by chaitu0608
 
 Countersign reads a small business's bank statement and GST returns, works out how much of the money is real revenue,

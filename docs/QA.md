@@ -23,4 +23,9 @@ horizontal overflow and no page errors.
 CI (`.github/workflows/ci.yml`): lint, migrations, corpus + training + benchmark gate, pytest, TypeScript, build. The
 Playwright run needs the live stack and stays in `verify_all.sh`.
 
+**Live system (2026-12-02):** the same Playwright suite passed against the deployed site and backend
+(`E2E_BASE_URL=https://countersign-credit.vercel.app npx playwright test`), 1 passed in 1.3 min: sign-up, a real analysis
+on the hosted backend, risk signals, ledger and Merkle proof, network, passport verify and tamper rejection, four-eyes
+decisions, portfolio, audit chain, landing page, private demo with role switch, and cross-tenant 404.
+
 Not covered yet: visual regression, a screen-reader accessibility audit, load testing, Safari.
