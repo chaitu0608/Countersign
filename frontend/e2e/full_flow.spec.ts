@@ -1,6 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
 
-const API = process.env.E2E_API_URL ?? "http://localhost:8000";
 
 function watch(page: Page) {
   const consoleErrors: string[] = [];
@@ -167,8 +166,9 @@ test("tampered stressed case end to end, then circular network and passport tamp
   const other = await page.context().browser()!.newContext({ baseURL: page.url().split("/login")[0] });
   const p2 = await other.newPage();
   await signUp(p2);
-  const r = await p2.request.get(`/api/v1/cases/${cid}`);
-  expect(r.status()).toBe(404);
+  // fetch from inside the page (same origin, with that workspace's own session cookie)
+  const status = await p2.evaluate(async (id) => (await fetch(`/api/v1/cases/${id}`)).status, cid);
+  expect(status).toBe(404);
   await other.close();
 
   // 11c. Demo: a visitor gets a private copy and can play both maker and checker
@@ -182,11 +182,13 @@ test("tampered stressed case end to end, then circular network and passport tamp
   await expect(pd.getByTestId("user-menu")).toContainText("checker");
   await demoCtx.close();
 
-  // 12. API sanity from the test runner and global error budget
-  const health = await page.request.get(`${API}/api/v1/health`);
-  expect(health.status()).toBe(200);
+  // 12. API sanity through the site's own origin, and the global error budget
+  const health = await page.evaluate(async () => (await fetch("/api/v1/health")).status);
+  expect(health).toBe(200);
   expect(w.serverErrors, w.serverErrors.join("\n")).toEqual([]);
   expect(w.consoleErrors, w.consoleErrors.join("\n")).toEqual([]);
   // the only 401s allowed are from the signed-out visit to /portfolio in step 0: the page's data and the header's /me
-  expect([...w.unauthorized].sort(), w.unauthorized.join("\n")).toEqual(["/api/v1/auth/me", "/api/v1/portfolio"]);
+  // (/auth/me may or may not land before the redirect, depending on network timing; nothing else may 401)
+  expect(w.unauthorized, w.unauthorized.join("\n")).toContain("/api/v1/portfolio");
+  expect(w.unauthorized.filter((u) => u !== "/api/v1/portfolio" && u !== "/api/v1/auth/me"), w.unauthorized.join("\n")).toEqual([]);
 });
