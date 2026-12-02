@@ -1,5 +1,5 @@
 "use client";
-import { SignalList } from "@/components/signal-list";
+import { SignalList, signalsFor } from "@/components/signal-list";
 import { AreaChart, BarChart } from "@tremor/react";
 import { useEffect, useState } from "react";
 import { BandBadge, CATEGORY_LABEL } from "@/components/band";
@@ -30,13 +30,27 @@ function Dashboard({ id }: { id: string }) {
     ...months.map((h) => ({ month: h.month, Actual: Math.round(h.nocf), P10: null as number | null, P50: null as number | null, P90: null as number | null })),
     ...[1, 2, 3].map((k) => ({ month: `+${k} mo`, Actual: null as number | null, P10: Math.round(r.forecast.p10_inr / 3), P50: Math.round(r.forecast.p50_inr / 3), P90: Math.round(r.forecast.p90_inr / 3) })),
   ];
+  // lead with a specific finding; the score summary is the fallback
+  const all = signalsFor(id, r);
+  const sig = [...all.filter((x) => x.source !== "Model estimate" || !x.title.startsWith("Credit readiness")), ...all.filter((x) => x.title.startsWith("Credit readiness"))];
+  const limit = r.stress_baseline.safe_sanction_limit_inr;
+  const tone = r.ews_band === "STABLE" ? "ok" : r.ews_band === "WATCHLIST" ? "watch" : "stress";
+  const headline = r.ews_band === "STABLE" ? "Looks lendable on cash flow." : r.ews_band === "WATCHLIST" ? "Lendable only after the checks below." : "Do not lend on this file as it stands.";
   return (
     <div className="space-y-4">
+      <div className={`border-l-2 bg-card px-4 py-3 ${tone === "ok" ? "border-ok" : tone === "watch" ? "border-watch" : "border-stress"}`} data-testid="bottom-line">
+        <div className="hud text-muted">Bottom line</div>
+        <p className="mt-1 text-[15px]"><b className={tone === "ok" ? "text-ok" : tone === "watch" ? "text-watch" : "text-stress"}>{headline}</b>{" "}
+          Real revenue is <span className="num">{lakh(m.true_operating_revenue_inr)}</span> of <span className="num">{lakh(m.gross_credits_inr)}</span> credited; stress-tested safe loan amount <span className="num">{lakh(limit)}</span>.
+          {sig[0] ? <> First check: <span className="text-ink">{sig[0].title.toLowerCase()}</span> ({sig[0].next.charAt(0).toLowerCase() + sig[0].next.slice(1)})</> : <> No warning signals fired.</>}
+        </p>
+        <p className="mt-1 text-[11.5px] text-muted">Decision support from synthetic-trained models; a maker recommends and a different checker decides.</p>
+      </div>
       <div className="grid gap-3 md:grid-cols-4">
-        <Kpi testId="kpi-revenue" label="True operating revenue" value={lakh(m.true_operating_revenue_inr)} sub={<>monthly <span className="num">{lakh(m.true_operating_revenue_monthly_inr)}</span> · gross credits <span className="num">{lakh(m.gross_credits_inr)}</span></>} />
-        <Kpi testId="kpi-dscr" label="Adjusted DSCR" value={fixed(m.adjusted_dscr, 2)} sub={<>EMI detected <span className="num">{inr(m.detected_emi_monthly_inr)}</span>/mo</>} />
-        <Kpi testId="kpi-score" label="Credit readiness (300–900)" value={String(r.score)} sub={<span className="flex items-center gap-1.5"><BandBadge band={r.ews_band} /> P(stress 12m) <span className="num">{pct(m.p_stress_12m)}</span></span>} />
-        <Kpi testId="kpi-integrity" label="Document integrity" value={`${m.document_integrity_score}/100`} sub={<>{r.pdf_forensics.forensic_flags.length} forensic flags · {m.abb_inr < 0 ? "avg overdraft" : "ABB"} <span className={m.abb_inr < 0 ? "num text-stress" : "num"}>{lakh(Math.abs(m.abb_inr))}</span></>} />
+        <Kpi testId="kpi-revenue" label="True operating revenue" meaning="Money from real sales only, after removing circular transfers and other non-trade credits." verdict={m.circular_credits_inr / Math.max(1, m.gross_credits_inr) > 0.1 ? { tone: "watch", text: `Only ${pct(m.true_operating_revenue_inr / Math.max(1, m.gross_credits_inr), 0)} of credits are real sales` } : { tone: "ok", text: "Credits are mostly real sales" }} value={lakh(m.true_operating_revenue_inr)} sub={<>monthly <span className="num">{lakh(m.true_operating_revenue_monthly_inr)}</span> · gross credits <span className="num">{lakh(m.gross_credits_inr)}</span></>} />
+        <Kpi testId="kpi-dscr" label="Adjusted DSCR" meaning="Cash left each month for every ₹1 of debt payments, including hidden informal EMIs. Lenders usually want 1.25 or more." verdict={m.adjusted_dscr >= 1.25 ? { tone: "ok", text: "Comfortable repayment cover" } : m.adjusted_dscr >= 1 ? { tone: "watch", text: "Thin repayment cover" } : { tone: "stress", text: "Cash does not cover debt payments" }} value={fixed(m.adjusted_dscr, 2)} sub={<>EMI detected <span className="num">{inr(m.detected_emi_monthly_inr)}</span>/mo</>} />
+        <Kpi testId="kpi-score" label="Credit readiness (300–900)" meaning="A summary of the file. Every point is explained in Score attribution below; it supports the decision, it does not make it." value={String(r.score)} sub={<span className="flex items-center gap-1.5"><BandBadge band={r.ews_band} /> P(stress 12m) <span className="num">{pct(m.p_stress_12m)}</span></span>} />
+        <Kpi testId="kpi-integrity" label="Document integrity" meaning="How likely the statement PDF is untouched, from font, metadata and balance checks. Below 80 needs a fresh statement." verdict={m.document_integrity_score >= 80 ? { tone: "ok", text: "No signs of editing" } : { tone: "stress", text: "Statement may have been edited" }} value={`${m.document_integrity_score}/100`} sub={<>{r.pdf_forensics.forensic_flags.length} forensic flags · {m.abb_inr < 0 ? "avg overdraft" : "ABB"} <span className={m.abb_inr < 0 ? "num text-stress" : "num"}>{lakh(Math.abs(m.abb_inr))}</span></>} />
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[1.2fr_1fr]">

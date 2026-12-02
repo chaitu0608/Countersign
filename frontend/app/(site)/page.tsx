@@ -4,7 +4,7 @@
 // of compliance. Copy rules: .agents/product-marketing.md.
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motionPaused, type SceneMode, type ScenePoint } from "@/components/site/ledger-scene";
-import { StoryFigure } from "@/components/site/story-figure";
+import { C as SERIES, StoryFigure } from "@/components/site/story-figure";
 import { api } from "@/lib/api";
 import type { Category, Showcase, ShowcaseFile } from "@/lib/types";
 import { lakh } from "@/lib/utils";
@@ -29,6 +29,7 @@ const STEPS = [
   ["Stress", "Capacity,", "under pressure.", ["Cash flow is forecast with an uncertainty band", "and stress-tested to a safe loan amount."]],
   ["Seal", "Signed once,", "checked anywhere.", ["Evidence goes into a signed Merkle tree; a maker", "recommends and a different checker confirms."]],
 ] as const;
+const CAT_COLOR: Partial<Record<Category, string>> = { OPERATING_REVENUE: SERIES.revenue, CIRCULAR_SELF_TRANSFER: SERIES.circular, SUPPLIER_COGS: SERIES.suppliers, STATUTORY_TAX_GST: SERIES.tax, INFORMAL_EMI_OBLIGATION: SERIES.emi, PROPRIETOR_PERSONAL_DRAWING: SERIES.drawings };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const WORDS = "A loan file should be checked the way an auditor checks books: every entry, against every other source, before money moves. Then sealed, so the next lender can check it again in a minute.".split(" ");
 
@@ -361,10 +362,14 @@ export default function Landing() {
             {ev && ff ? (
               <div className="grid border-t border-hairline desk:grid-cols-2">
                 <article data-reveal="in" className="flex min-w-0 flex-col border-b border-hairline px-gutter py-10 desk:px-12 desk:py-12 desk:border-r">
-                  <ChartHead k="A" title="Revenue vs circular" sub="Credits per month, ₹ lakh. Blue came back in a loop" />
+                  <ChartHead k="A" title="Revenue vs circular" sub="Credits per month, ₹ lakh: real revenue against money that came back in a loop" />
                   <div className="flex flex-1 flex-col justify-end">
                     <div className="mb-8 flex flex-wrap items-end gap-x-4 gap-y-1"><p className="font-heading text-[clamp(56px,7vw,104px)] font-medium leading-[0.9] tracking-[-0.04em] text-ink"><span className="tabular-nums">{circPct}%</span></p><p className="hud pb-2 text-ink">of credits<span className="block text-mute">were circular</span></p></div>
                     <AreaChart months={ev.months} />
+                    <div className="hud mt-4 flex flex-wrap gap-x-5 gap-y-2 text-ink" style={{ letterSpacing: "0.08em" }}>
+                      <span className="inline-flex items-center gap-2"><i className="inline-block" style={{ width: 10, height: 10, background: SERIES.revenue, borderRadius: 2 }} />Real revenue</span>
+                      <span className="inline-flex items-center gap-2"><i className="inline-block" style={{ width: 10, height: 10, background: SERIES.circular, borderRadius: 2 }} />Circular money</span>
+                    </div>
                   </div>
                 </article>
                 <article data-reveal="in" className="flex min-w-0 flex-col border-b border-hairline px-gutter py-10 desk:px-12 desk:py-12">
@@ -507,9 +512,9 @@ function AreaChart({ months }: { months: [string, { rev: number; circ: number }]
     <svg viewBox={`0 0 ${W} ${H}`} width="100%" className="block overflow-visible" role="img" aria-label="Monthly operating revenue and circular credits, in lakh rupees">
       {ticks.map((t) => { const yy = Bt - (t / top) * (Bt - T); return <g key={t}><line x1={L} x2={R} y1={yy} y2={yy} stroke={t ? "#26231F" : "#3A362F"} strokeWidth="1" shapeRendering="crispEdges" /><text x={L - 10} y={yy} dy="0.32em" textAnchor="end" fill="#8A8478" className="font-mono text-[10px] tracking-[0.08em]">{t}</text></g>; })}
       {months.map(([k], i) => (i % every === 0 ? <text key={k} x={x(i)} y="212" textAnchor="middle" fill="#8A8478" className="font-mono text-[10px] tracking-[0.1em]">{k.slice(2).replace("-", ".")}</text> : null))}
-      <path d={`${line("rev")}L${x(months.length - 1)},${Bt}L${L},${Bt}Z`} fill="rgba(236, 230, 216, 0.07)" className="reveal-cell" style={d(700)} />
-      <path d={line("rev")} fill="none" stroke="#ECE6D8" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" pathLength={1} className="draw-path" />
-      <path d={line("circ")} fill="none" stroke="#86B6F0" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" pathLength={1} className="draw-path" />
+      <path d={`${line("rev")}L${x(months.length - 1)},${Bt}L${L},${Bt}Z`} fill="rgba(0, 168, 136, 0.10)" className="reveal-cell" style={d(700)} />
+      <path d={line("rev")} fill="none" stroke={SERIES.revenue} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" pathLength={1} className="draw-path" />
+      <path d={line("circ")} fill="none" stroke={SERIES.circular} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" pathLength={1} className="draw-path" />
     </svg>
   );
 }
@@ -529,7 +534,7 @@ function Treemap({ shares }: { shares: { c: Category; pct: number }[] }) {
     <div className="flex flex-1 flex-col justify-end"><div className="relative w-full overflow-hidden" style={{ aspectRatio: "1.6" }} role="img" aria-label={shares.map((s) => `${CAT_LABEL[s.c]} ${s.pct.toFixed(0)}%`).join(", ")}>
       {cells.map((x, i) => (
         <div key={x.c} className="treemap-cell absolute" style={{ left: `${x.l}%`, top: `${x.t}%`, width: `${x.w}%`, height: `${x.h}%` }}>
-          <div className="absolute inset-0 border border-background" style={{ backgroundColor: x.c === "CIRCULAR_SELF_TRANSFER" ? "rgba(134, 182, 240, 0.45)" : `rgba(236, 230, 216, ${Math.max(0.035, 0.2 - i * 0.035).toFixed(3)})` }} />
+          <div className="absolute inset-0 border border-background" style={{ backgroundColor: CAT_COLOR[x.c] ?? "#4A463F", opacity: 0.85 }} />
           <div className="relative flex h-full flex-col justify-between overflow-hidden p-2.5"><span className="hud truncate text-ink">{CAT_LABEL[x.c]}</span><span className="font-heading text-[clamp(16px,1.8vw,26px)] font-medium leading-none tracking-[-0.02em] text-ink"><span className="tabular-nums">{x.pct.toFixed(0)}%</span></span></div>
         </div>
       ))}
