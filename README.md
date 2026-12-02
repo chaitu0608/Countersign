@@ -1,15 +1,76 @@
 # Countersign
 
-**Live demo: https://countersign-credit.vercel.app** · built by chaitu0608
+**The underwriting file a partner bank can verify.**
 
-Triangulated MSME cash-flow forensics, GST–bank reconciliation and co-lending underwriting.
-A lender uploads a bank statement (ReBIT Account Aggregator JSON, CSV or PDF) and GSTR-1/3B/2B returns. It gets back a categorized ledger,
-GST triangulation, circular-trading and PDF-tamper forensics, a 90-day cash-flow forecast, a stress-tested
-safe sanction limit, an explainable 300–900 score, a co-lending credit memo, and an Ed25519-signed Merkle passport
-that a partner bank can verify down to a single ₹1 change.
+**Live demo: [countersign-credit.vercel.app](https://countersign-credit.vercel.app)** · built by chaitu0608
 
-> **Everything here runs on synthetic data.** The metrics describe how well the method works on generated MSMEs,
-> not real-world accuracy. Regulatory facts and their verification status are in `RESEARCH_BRIEF.md`.
+Countersign reads a small business's bank statement and GST returns, works out how much of the money is real revenue,
+finds money sent in circles and loans repaid over UPI, checks the statement PDF for edits, stress-tests repayment,
+explains the score factor by factor, and seals the whole file so an NBFC's co-lending bank can check it to the rupee
+instead of redoing the work.
+
+> **Prototype on synthetic data.** Every borrower in the demo is invented. The results below describe how the method
+> performs on generated businesses, not real-world accuracy. Nothing here is certified or audited.
+
+![Real revenue separated from circular money](docs/screenshots/landing-separate.jpg)
+
+## Who it is for
+
+A large NBFC that lends to small businesses (MSMEs) and shares those loans with banks under the RBI co-lending rules.
+
+| Person | Uses Countersign to |
+|---|---|
+| Credit analyst (maker) | read a borrower's file in minutes and recommend approve, decline or refer |
+| Credit manager (checker) | confirm or return the recommendation; the system will not let the same person do both |
+| Partner bank | verify the sealed file instead of re-underwriting it |
+| Business or credit head | watch the book for early warnings, with every decision on record |
+
+## Try it in two minutes
+
+1. Open **[countersign-credit.vercel.app](https://countersign-credit.vercel.app)** and step through the four scenes:
+   *Read*, *Separate*, *Obligations*, *Seal*.
+2. Click **Try the demo workspace**. You get a private copy of four synthetic borrowers for 24 hours.
+3. Open **Vardhman Synthetics & Impex**. The *Bottom line* says what the file means and what to check first.
+4. Go to **Agents & decision**, recommend, then press **Act as checker** in the header and confirm.
+5. Open **Verifier**, verify the sealed file, then **Simulate tamper**: a one-rupee change is rejected and the
+   changed transaction is named.
+
+The *Start here* page in the app walks through the whole workflow. The free backend sleeps when idle; the first click
+after a pause can take about a minute.
+
+## How it works
+
+```
+ bank statement (AA JSON / CSV / PDF) + GSTR-1, 3B, 2B
+        │
+        ▼
+ ┌────────────────────────── ten analysis steps ──────────────────────────┐
+ │ read → label every transaction → match GST to bank → find circular loops │
+ │ → flag unusual days → check the PDF for edits → forecast cash (range)    │
+ │ → score 300–900 with exact reasons → stress-test → seal (Merkle + sign)  │
+ └──────────────────────────────────────────────────────────────────────────┘
+        │
+        ▼
+ risk signals with evidence → maker recommends → checker confirms → hash-chained audit log
+        │
+        ▼
+ sealed passport → the partner bank re-computes it; any change is rejected
+```
+
+| Step | What it does | Method |
+|---|---|---|
+| Read | parses Account Aggregator JSON, CSV or PDF statements and three GST returns | ReBIT AA schema, pdfplumber |
+| Label | sorts each transaction into revenue, suppliers, owner drawings, informal EMIs, tax or circular | MiniLM embeddings + behaviour and GST features → LightGBM, calibrated |
+| GST check | matches bank credits to declared sales; compares tax credit claimed with suppliers' filings | rapidfuzz matching, 3B vs 2B |
+| Loops | finds money that leaves and comes back to the business | counterparty graph, NetworkX cycles |
+| Anomalies | flags window dressing, bounced auto-debits, revenue cliffs | Isolation Forest + ECOD |
+| PDF check | looks for edits in the statement | fonts, metadata, revisions, balance continuity |
+| Forecast | next 90 days of cash as a low / likely / high range | LightGBM quantiles + conformal band |
+| Score | 300–900 readiness score; every point traced to a named factor | monotone LightGBM, exact TreeSHAP |
+| Stress | 5,000 scenarios to find a safe loan amount | Monte Carlo |
+| Seal | signs a fingerprint of every transaction and GST return | RFC 6962 Merkle tree, Ed25519 |
+
+![Case page with the bottom line](docs/screenshots/case-bottom-line.jpg)
 
 ## Measured results
 
@@ -31,68 +92,55 @@ Model version `ks2-05155146e417`, generated 2026-11-28T19:55:09. All data synthe
 | PDF forensics: tampered max / clean min score | 0 / 100 | 42 tampered, 218 clean PDFs |
 <!-- METRICS:END -->
 
-## What it does
+## Tech stack
 
-| Engine | Method | Where |
-|---|---|---|
-| Ingestion + PDF forensics | ReBIT AA / CSV / pdfplumber parsing; PyMuPDF metadata, `%%EOF` revisions, per-span font deviation, balance continuity, row cross-check against AA data | `backend/app/services/ingestion.py` |
-| Transaction disentangler | MiniLM-L6-v2 narration embeddings (SVD fit on train only) + behavioral and GST-triangulation features → LightGBM, isotonic calibration with entity-grouped folds | `backend/app/ml/categorizer.py`, `features.py` |
-| GST reconciler | rapidfuzz buyer matching of revenue credits to GSTR-1 invoices, ITC 3B vs 2B, filing discipline, > 45-day receivables | `backend/app/ml/reconciler.py` |
-| Graph + anomalies | NetworkX counterparty graph, ≤ 72 h matched-amount loops (`simple_cycles`), HHI; PyOD IForest + ECOD on daily aggregates | `backend/app/ml/forensics.py` |
-| Forecast, stress, score | LightGBM quantile P10/P50/P90 + split-conformal; Monte Carlo stress test; LightGBM score with exact SHAP points | `backend/app/ml/scoring.py` |
-| Passport | SHA-256 Merkle tree (RFC 6962 domain separation), Ed25519 (PyNaCl), inclusion proofs, tamper pinpointing | `backend/app/services/crypto.py` |
-| Credit memo | Co-lending CAM + KFS summary (JSON / Markdown) | `backend/app/services/credit_memo.py` |
+- **Frontend:** Next.js 14, React, Tailwind, Tremor charts, React Flow; hosted on Vercel.
+- **Backend:** FastAPI (Python 3.13), SQLAlchemy, Alembic, Postgres 16 or SQLite, Redis + ARQ worker for queues.
+- **ML:** LightGBM, scikit-learn, MiniLM sentence embeddings (PyTorch locally, ONNX on small hosts), NetworkX, PyMuPDF.
+- **Trust:** scrypt passwords, server-side sessions, per-lender isolation, four-eyes on the server, Ed25519 + Merkle
+  passports, hash-chained audit log.
+- **Hosting (free):** web on Vercel, API on Render's free plan with the demo pre-loaded.
 
-Frontend (Next.js 14, TypeScript strict, Tailwind, shadcn-style components, Tremor, TanStack Table, React Flow):
+## Run it yourself
 
-| Page | For |
-|---|---|
-| `/` Cases | Upload a borrower or run one of four demo MSMEs |
-| `/cases/[id]` Underwriting | Revenue, DSCR, score with SHAP points, forecast, Monte Carlo sliders, early warning, credit memo |
-| `/cases/[id]/ledger` Forensic ledger | Every transaction with ML category, exact contributions, matched invoice, in-browser Merkle check, PDF tamper card |
-| `/cases/[id]/network` GST & network | GSTR-3B vs bank, ITC 3B vs 2B, 45-day receivables, counterparty graph with circular loops |
-| `/cases/[id]/decision` Agents & decision | The ten analysis agents' trajectory; maker/checker decision; case audit log |
-| `/portfolio` | Early-warning watchlist across all borrowers |
-| `/console` | Type commands (`run stressed`, `why`, `stress churn=40`, `decide`, `tamper`, `memo`…) |
-| `/verify` | Partner-bank passport verifier with ₹1 tamper simulation |
-| `/audit` | Hash-chained log of every analysis and decision |
-| `/models` · `/readiness` · `/guide` | Model card, honest production-readiness register, glossary for credit teams |
+Needs Python 3.13 and Node 22 (or Docker).
 
-The browser never runs ML; it re-checks Merkle proofs with Web Crypto.
-
-Docs: [Whitepaper](docs/WHITEPAPER.md) · [API](docs/API.md) · [Models](docs/ML.md) · [Agents & how it was built](docs/AGENTS.md) ·
-[Security](docs/SECURITY.md) · [Deployment](docs/DEPLOYMENT.md) · [Research brief](RESEARCH_BRIEF.md) · [Architecture](ARCHITECTURE.md)
-
-## Use it
-
-**Hosted (nothing to install):** open https://countersign-credit.vercel.app → *Try the demo workspace* → follow *Start here*.
-The live backend runs on a free host that sleeps when idle; the first request after a pause can take about a minute.
-
-**Local, one command at a time** (Linux or macOS with Python 3.13 and Node 22):
 ```bash
-scripts/countersign setup      # Python env, frontend packages, models (trained models ship in the repo)
-scripts/countersign start      # database, API on :8000, web app on :3000, demo seeded
+git clone https://github.com/chaitu0608/countersign && cd countersign
+scripts/countersign setup     # Python env, frontend packages; trained models ship in the repo
+scripts/countersign start     # database, API on :8000, web app on :3000, demo seeded
+open http://localhost:3000
 scripts/countersign analyze backend/sample_bundles/circular_trading_textile   # analyse a folder from the terminal
 scripts/countersign stop
 ```
-**Docker:** `docker compose up -d --build`, then `docker compose exec api python -m backend.scripts.seed_demo`.
 
-**Checks:** `./scripts/verify_all.sh` runs training, tests, type checks, the build and the browser test.
+With Docker: `docker compose up -d --build`, then `docker compose exec api python -m backend.scripts.seed_demo`.
+
+Run every check (training gate, tests, type checks, build, browser test): `./scripts/verify_all.sh`.
+
+## Project layout
+
+```
+backend/    FastAPI app, ML engines, services (auth, demo, audit, crypto), tests, migrations, sample borrowers
+frontend/   Next.js site (app/(site)) and underwriting app (app/(app))
+deploy/     Render Dockerfile and Caddy TLS edge
+docs/       whitepaper, security, deployment, QA, product, scope and startup notes
+scripts/    countersign CLI, local stack, all-gates runner
+```
+
+## Documentation
+
+[Whitepaper](docs/WHITEPAPER.md) · [Security](docs/SECURITY.md) · [Deployment](docs/DEPLOYMENT.md) ·
+[QA](docs/QA.md) · [Product](docs/PRODUCT.md) · [Scope](docs/SCOPE.md) · [Founder notes](docs/STARTUP.md)
 
 ## Honest limits
 
-- Synthetic corpus: 60 bundles (40 train/val, 20 held-out test, disjoint entities), 4 flagship demos, and 200 extra
-  entities used only to train the credit score. The generator was hardened during development after leakage was
-  found: invoice-number notes leaked labels, circular partners always flowed both ways, and buyers never received money.
-  Genuine back-to-back trades and job-work counterparties were added as hard negatives. The categorizer's high scores
-  still reflect cleaner data than real statements.
-- Logins, lender isolation and four-eyes decisions are in place; SSO, MFA and a key vault are not. See `docs/SECURITY.md`.
-- The credit score is the weakest engine. Its target is a synthetic stress label drawn from the generator's latent risk,
-  and its grouped-CV ROC-AUC (table above) sits well below what a model that knew the latent risk could reach (≈ 0.86–0.92
-  on an earlier corpus version). The 20-entity test estimate is noisy; see its confidence interval.
-- The forecaster's P10–P90 coverage is below its 80% target on test entities.
-- Co-lending blended-rate formula, KFS/APR fields, the ReBIT `mode` enumeration and the GSTN JSON field names are
-  marked UNVERIFIED in `RESEARCH_BRIEF.md`. GSTR-1 buyer names use a Countersign enrichment field (`x_trdnm`).
-- Not legal, regulatory or credit advice. No real borrower data was used.
+- All data is synthetic. Accuracy on real borrower files is unknown until a pilot measures it.
+- The credit score is the weakest engine (grouped-CV ROC-AUC 0.78 on synthetic entities) and is over-confident at
+  its limits; it supports a decision and never makes one.
+- Not yet built: single sign-on, multi-factor login, a key vault for the signing key, a data-protection review.
+- Regulatory notes and their verification status are in `RESEARCH_BRIEF.md`. Not legal, regulatory or credit advice.
+
+---
 
 Built by chaitu0608.
